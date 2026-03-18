@@ -756,7 +756,715 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Bienvenida e instrucciones iniciales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Salud y logística de la clase</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Saludos y confirmación de audio y participantes: Indicación de levantar la mano o usar chat para preguntas. Profesor prepara materiales y casos para el fin de semana.</div>
+                  <div class="content-text">Organización del tiempo en clase: Decisión de avanzar teoría y dejar ejercicios prácticos para el final. Mención de revisar y enviar casos aplicativos (NLPs, Rossman ya descartado).</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=30" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:00:30)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Recolección de intereses y ejemplos de alumnos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Solicitud de realimentación sobre casos de interés: Profesor pide ideas para preparar casos prácticos relevantes.</div>
+                  <div class="content-text">Comentarios iniciales de participantes sobre sus contextos: Alumnos mencionan sectores: banca, mantenimiento, minería, consultoría.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=240" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:04:00)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Intervenciones y casos propuestos por estudiantes</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Caso: banca y warehouse</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Descripción del entorno bancario y repositorio de datos: Aplicativos envían datos a un Warehouse central (on-premise e híbrido). Migración progresiva a Microsoft Azure en muchos bancos.</div>
+                  <div class="content-text">Rol del nuevo empleado (data analyst): Necesidad de SQL, Python, pandas, y herramientas de análisis. Uso típico: aprobación de créditos, reportes y dashboards BI.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=323" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:05:23)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Caso: mantenimiento y datos de maquinaria</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Preguntas sobre origen y volumen de datos: Si los datos provienen de sistemas/maquinaria o entrada manual. Formatos comunes: SQL, Excel, dashboards BI.</div>
+                  <div class="content-text">Consideraciones prácticas: Importancia de entender cuánta información y cómo se alimenta.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=565" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:09:25)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.3</span>
+                  <span class="subsection-title">Caso: ventilación minera y calibración de caudales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Problema descrito: calibración manual y lenta de mediciones en mina: Mediciones en campo pasan a tablet Excel y luego a planos físicos. Toma hasta medio día y requiere ajustar caudales en múltiples planos.</div>
+                  <div class="content-text">Posibles soluciones tecnológicas sugeridas: Automatización con sensores, actuadores y redes neuronales. Propuesta de simulación o modelo que devuelva valores calibrados en Excel. Necesidad de más detalle sobre disponibilidad de datos para modelado.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=657" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:10:57)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Marco teórico: ciencia de datos, estadística empresarial y BI</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Principios de la ciencia de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tres principios fundamentales: Los datos deben ser buenos para obtener buenos resultados. Los datos no valen por sí mismos hasta que se activan y usan. Se requiere un pipeline de gestión de datos bien llevado.</div>
+                  <div class="content-text">Enfoque en utilidad y agilidad: Elegir la herramienta adecuada según problema (regresión simple vs. modelos complejos). Buscar soluciones eficientes que generen valor empresarial.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=1090" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:18:10)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Estadística empresarial y toma de decisiones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Relación entre estadística y ciencia de datos aplicada a decisiones: Estadística clásica (descriptiva e inferencial) orientada al negocio. Uso de KPIs y métricas empresariales como implementaciones prácticas.</div>
+                  <div class="content-text">Riesgos y buenas prácticas: Evitar que KPIs se conviertan en fines en sí mismos. Pensar y verificar pertinencia de métricas antes de medir. Evitar sesgos preanálisis y no manipular datos para justificar decisiones.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=1169" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:19:29)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.3</span>
+                  <span class="subsection-title">Business Intelligence y ciclo de vida del dato</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Rol del BI en analítica moderna: BI como herramienta para visualización y toma de decisiones basadas en datos. Demanda de profesionales en herramientas como Power BI y Tableau.</div>
+                  <div class="content-text">Ciclo de vida del dato y gestión del modelo: Pipeline: ingesta, almacenamiento, procesamiento, modelamiento, análisis y decisión. Gestión de ciclo de vida: implementar, evaluar, aprender, pivotar y renovar fuentes/modelos.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=1722" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:28:42)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Aplicaciones prácticas y ejemplos empresariales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Casos de uso clásicos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Detección de patrones y comportamiento de clientes (análisis de sentimiento/comportamiento): Enfocar en comportamiento que determina compra, más que solo sentimiento.</div>
+                  <div class="content-text">Análisis ABC y gestión de inventarios: Ejemplo aplicado a logística y rotación de stock.</div>
+                  <div class="content-text">Evaluación de campañas con análisis de varianza y BI avanzado: Uso de dashboards para seguimiento y decisiones tácticas.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=2211" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:36:51)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Caso bancario: segmentación y mejora de desembolsos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejemplo de implementación en Interbank (AWS/Azure): Resultados reportados: +35% en desembolsos y -50% en tiempos de ejecución.</div>
+                  <div class="content-text">Técnica aplicada: Combinación de regresión y clustering sobre variables como ingresos, edad y morosidad. Visualización en dashboards para decisiones de sectoristas. Ventaja: pasar de 3 segmentos tradicionales a decenas de perfiles con estrategias diferenciadas.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=2326" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:38:46)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Retail y pronóstico de inventarios</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Objetivo empresarial claro: pronóstico de rotación y reposición: Modelo de tesis reporta hasta 95% de precisión en pronóstico de inventarios.</div>
+                  <div class="content-text">Impacto en decisiones: Reposición, planificación de inventario y aprovechamiento del espacio en tienda. Importancia de definir primero qué quiere la empresa antes de modelar.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=2730" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:45:30)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Ejercicio práctico en Colab y uso de pandas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Preparación del ejercicio</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recursos a descargar y abrir: Cuaderno de Google Colab "Dashboard Ventas Clientes". Archivo CSV "ventas clientes simulado" para ejecutar en local.</div>
+                  <div class="content-text">Instrucciones para los alumnos: Crear copia del cuaderno, descargar CSV y abrir en Colab. Profesor comparte links y pide confirmar acceso.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=2891" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:48:11)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Manipulación y exploración de datos con pandas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Carga y limpieza inicial: Uso de pandas y funciones de Google Colab para subir archivos. Conversión de columnas de fecha con pd.to_datetime para estandarizar formatos.</div>
+                  <div class="content-text">Exploración y herramientas rápidas: Visualización del DataFrame: segmentos, regiones, producto, cantidad, precio unitario e ingreso total. Uso de hojas interactivas y gráficos recomendados por pandas para análisis rápido. Recomendación de experimentar con filtros y vistas antes de construir dashboards.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=3292" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:54:52)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Análisis interactivo y visualización estratégica en Colab</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Exploración rápida y estadísticas clave</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Flujo de trabajo de exploración: Cargar dataset, ojeada rápida a tablas y gráficos para identificar métricas relevantes. Selección de estadísticas: ventas totales, ticket promedio, clientes únicos.</div>
+                  <div class="content-text">Ejemplos de métricas calculadas: Ventas totales, ingreso total y conteo de clientes únicos. Agregaciones por segmento: suma, promedio y conteo para comparar corporativo, online y retail. Observación: ingresos similares entre segmentos; necesidad de incorporar costos transaccionales para análisis de rentabilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=3611" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:11)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Segmentación y comportamiento de clientes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de agrupaciones para segmentar: Uso de Group By por segmento e ingreso total para obtener suma, promedio y conteo.</div>
+                  <div class="content-text">Interpretación empresarial: Distinción entre maximizar ventas totales y maximizar ticket por cliente. Identificar clientes recurrentes vs. clientes únicos y diseñar acciones para retención. Uso de histogramas y bins para segmentar ticket promedio y detectar huecos o grupos.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=3663" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:01:03)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.3</span>
+                  <span class="subsection-title">Series temporales y visualización por mes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Generación de columna 'mes' a partir de fecha: Conversión a periodo mensual (freq 'M') para serializar y ordenar series temporales.</div>
+                  <div class="content-text">Visualizaciones y uso práctico: Gráficos de ventas por mes para identificar estacionalidad (ej.: picos en noviembre/diciembre, caídas en julio). Importancia de elegir la granularidad adecuada (mes vs. serie lineal) según objetivo de negocio.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=4016" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:06:56)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Modelamiento, simulación y pensamiento estratégico</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Pipeline y enfoque previo al modelado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Orden recomendado del pipeline: Conocer y explorar los datos antes de modelar: almacenamiento, integración, limpieza, procesamiento y modelamiento. Riesgo de aplicar modelos complejos sin entender la data y el negocio.</div>
+                  <div class="content-text">Principios de decisión: No dejarse engañar por los datos; validar fuentes y evitar justificar decisiones con manipulación de estadísticas.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=4186" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:09:46)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Modelos determinísticos vs. probabilísticos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Diferencia conceptual: Modelos determinísticos: basados en leyes físicas y ecuaciones (ej.: calefactores, intercambiadores), predecibles mediante ecuaciones diferenciales y simuladores como MATLAB/Simulink. Modelos probabilísticos: basados en distribuciones y incertidumbre humana (ej.: teoría de colas, comportamiento del consumidor).</div>
+                  <div class="content-text">Aplicaciones típicas: BI suele emplear modelos probabilísticos por la variabilidad humana. En contextos de máquinas o procesos físicos, los modelos deterministas son apropiados. Es posible combinar ambos enfoques según el problema.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=5361" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:29:21)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.3</span>
+                  <span class="subsection-title">Herramientas y técnicas de simulación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Métodos clásicos y modernos: Árboles de decisión para visualización de opciones. Monte Carlo para simulaciones con muchas corridas y análisis de incertidumbre. Análisis What-If para explorar alternativas operativas y estratégicas.</div>
+                  <div class="content-text">Ejemplos de uso empresarial: Simulación de rentabilidad ante cambios de precio, selección de portafolios, dimensionamiento de personal en temporadas, evaluación de impacto en RRHH.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=5596" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:33:16)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Casos de simulación aplicada y ejercicios</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Estudios y papers relevantes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aplicación a producción minera y series temporales: Uso de modelos estadísticos y series temporales para pronosticar producción por minerales y departamentos.</div>
+                  <div class="content-text">Nowcasting y Machine Learning (01:57:04): Nowcasting del PBI con ML usando variables no estructuradas y dashboards dinámicos. Reportes de papers que muestran reducción del error predictivo ~20-25% al comparar ML con métodos tradicionales.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=5801" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:36:41)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Ejercicio: simulación de estrategias de precios</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estructura del ejercicio en Colab: Archivos: cuaderno Colab y CSV con productos, costo unitario, precio base y demanda base. Cálculos: ingreso base = precio base * demanda base; utilidad base = (precio base - costo unitario) * demanda base.</div>
+                  <div class="content-text">Construcción de la simulación: Generar precios simulados (p. ej. ±10%), aplicar elasticidad lineal o funciones distintas para demanda simulada. Calcular ingreso y utilidad simulados y comparar con base mediante gráficos scatter para ver correlaciones. Recomendación: extraer parámetros de elasticidad y variaciones de datos históricos para mayor realismo.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=6138" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:42:18)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Visualización estratégica y diseño de dashboards</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Balance entre exploración y explicación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dualidad en el dashboard: Exploración: permitir cambiar gráficos, investigar correlaciones y analizar distribuciones. Explicación: destacar variables explicativas y facilitar toma de decisiones rápidas.</div>
+                  <div class="content-text">Consejos de diseño: Partir de la explicación hacia la exploración: lo más relevante debe estar visualmente resaltado. Mantener dashboards prácticos y no sobrecargados; priorizar utilidad y rapidez en la toma de decisiones. Aplicar storytelling y storyboard para narrar con datos y estructurar la presentación (inicio, desarrollo, conclusiones).</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=6755" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:52:35)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Dashboard estratégico y aplicaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Usos ejecutivos y ejemplos: Reportes ejecutivos dinámicos, estrategias de comunicación para decisiones y visualización de KPIs interdependientes. Análisis de riesgo visualizado y nowcasting operacional.</div>
+                  <div class="content-text">Ejercicio práctico final: Cuaderno "visualización estratégica y toma de decisiones" con KPIs simulados de ventas, finanzas y RRHH. Construcción de dashboards interactivos con Python (Plotly, Seaborn) para priorizar decisiones basadas en evidencia y facilitar monitoreo estratégico del desempeño organizacional.</div>
+                  <div class="content-text">Tipos de visualizaciones recomendadas para KPIs: Series de línea para evolución temporal por área. Gráficos de caja para comparación entre áreas. Mapas de calor para indicadores de riesgo por área.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=6966" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:56:06)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Decisiones bajo incertidumbre y simulación aplicada</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Recursos y preparación de cuadernos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Materiales compartidos y uso práctico: Tres recursos: cuaderno general de visualización estratégica, archivo CSV con datos simulados y link para copiar cuaderno en Colab. Recomendación: descargar CSV, mover a carpeta personal y crear copia del cuaderno para ejecutar.</div>
+                  <div class="content-text">Carga y revisión de KPIs simulados: Agrupar KPIs promedio por área (finanzas, logística, marketing, operaciones, recursos humanos, ventas). Probar visualizaciones rápidas: líneas, marcadores escalonados y gráficos por mes para ver dinámica.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=7206" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:06)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Distinción entre incertidumbre y riesgo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Conceptos clave para la toma de decisiones: Riesgo: probabilidad conocida y su impacto (probabilidad × impacto). Incertidumbre: desconocimiento de la probabilidad; mayor confianza o desconocimiento afecta la certeza de predicciones.</div>
+                  <div class="content-text">Estrategias para manejar incertidumbre: Estrategias robustas: diseñadas para funcionar pase lo que pase; suelen ser más costosas. Estrategias adaptativas: dinámicas y flexibles, cambian según evolución del entorno. Identificar variables sensibles y aplicar análisis de sensibilidad para entender efecto de variaciones.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=7465" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:04:25)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.3</span>
+                  <span class="subsection-title">Ejemplos y analogías aplicadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejemplos históricos y militares para ilustrar estrategias: Robustas: apoyos masivos en la Segunda Guerra Mundial como ejemplo de defensa por volumen y logística. Adaptativas: tácticas que cambian según la reacción del adversario, aplicable a decisiones empresariales en entornos volátiles.</div>
+                  <div class="content-text">Aplicaciones comerciales: Planeamiento en entornos volátiles, selección de proveedores, estrategias de marketing bajo incertidumbre. Simulación de impacto operativo ante cambios en políticas de mantenimiento y su efecto en operaciones.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=7561" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:06:01)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Análisis de sensibilidad y recursos para profundizar</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Concepto y campos relacionados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Análisis de sensibilidad como parte de modelamiento y simulación: Aplicable a simulaciones, conservación de portafolios y evaluación de variables críticas. Rama: model and simulation; intersección con BI cuando se usa para decisiones empresariales.</div>
+                  <div class="content-text">Métodos y alcance: Desde análisis simple (variar ±% una variable) hasta análisis comprensivos con múltiples variables y tablas grandes. Uso en identificar variables más influyentes y su rango de variación aceptable.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=8116" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:15:16)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Referencias y herramientas recomendadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Autores y recursos clave: Andrea Saltelli: referencia definitiva en análisis de sensibilidad, con textos introductorios y avanzados. Otros recursos: libros y papers sobre Global Sensitivity Analysis y compilaciones académicas.</div>
+                  <div class="content-text">Estrategia de aprendizaje: Buscar literatura específica en modelamiento y simulación con enfoque en sensibilidad. Apoyarse en resúmenes y herramientas modernas (p. ej. prompts a modelos de lenguaje) para acelerar la familiarización con textos técnicos.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=8316" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:18:36)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="12">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">12</span>
+              <span class="section-title">Ejercicio práctico: decisiones de inversión con simulación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.1</span>
+                  <span class="subsection-title">Preparación del ejercicio y ejemplos de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estructura del dataset de proyectos: Proyectos simulados con inversión inicial, costo operativo, ingreso estimado, riesgo país y VAN/ROI estimados. Tamaño del ejercicio: 100 proyectos para evaluar una cartera.</div>
+                  <div class="content-text">Estadísticas descriptivas iniciales: Uso de pandas describe() para conteo, promedio, desviación estándar, mínimos, cuartiles y máximos. Identificación preliminar de proyectos viables con base en VAN y ROI estimados.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=8523" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:22:03)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.2</span>
+                  <span class="subsection-title">Implementación de simulación aleatoria</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Generación de variaciones mediante distribuciones: Uso de np.random.normal para simular variaciones en ingreso y costo operativo con media y desviación estándar definidas. Ajuste del ingreso y costo según históricos para mayor realismo.</div>
+                  <div class="content-text">Cálculo de métricas ajustadas: Obtener VAN ajustado y ROI ajustado a partir de ingresos y costos simulados. Visualizaciones comparativas: scatter (VAN estimado vs. VAN ajustado) e histogramas (distribución de ROI ajustado).</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=8703" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:25:03)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.3</span>
+                  <span class="subsection-title">Selección bajo incertidumbre y análisis de resultados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Interpretación y toma de decisiones: Seleccionar proyectos viables con VAN y ROI ajustados positivos. Observación típica: muchos proyectos con ROI negativo; solo una fracción resultará viable tras incorporar incertidumbre.</div>
+                  <div class="content-text">Uso de simulación para priorizar inversiones: Comparar selección basada solo en estimados vs. selección que incorpora incertidumbre. Recomendación: extraer parámetros de distribución de datos históricos y realizar múltiples corridas para robustez.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=8935" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:28:55)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="13">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">13</span>
+              <span class="section-title">Cierre y próximos pasos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">13.1</span>
+                  <span class="subsection-title">Resumen de aprendizajes y próximos temas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recapitulación de ideas clave: Conocer los datos como paso previo imprescindible, elegir modelos según problema (determinístico vs probabilístico) y equilibrar exploración con explicación en visualización. Incorporar análisis de incertidumbre y sensibilidad antes de la toma de decisiones.</div>
+                  <div class="content-text">Próxima clase: Introducción a machine learning y herramientas avanzadas de simulación aplicadas a BI. Proyecto con datos reales que recorra todo el pipeline y aumente nivel de exigencia.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=7134" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:58:54)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">13.2</span>
+                  <span class="subsection-title">Logística final y cierre de sesión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Acciones finales y recursos compartidos: Links a notebooks y archivos CSV para prácticas de simulación y visualización estratégica. Formulario de asistencia y canales de contacto para dudas sobre el diplomado.</div>
+                  <div class="content-text">Despedida y agradecimientos: Cierre de la sesión, recordatorio de envío de ejemplos por WhatsApp y disponibilidad para consultas posteriores.</div>
+                  <a href="https://www.youtube.com/watch?v=2u-ZZqxdqWA&start=9077" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:31:17)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

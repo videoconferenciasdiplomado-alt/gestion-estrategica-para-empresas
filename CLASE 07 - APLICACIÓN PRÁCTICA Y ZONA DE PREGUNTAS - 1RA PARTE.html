@@ -756,7 +756,723 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Conceptos generales de Data Science y Big Data</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Solicitud de preferencia y formato de repaso</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Profesor pregunta qué desean repasar: teoría, Colab, Orange u otros cuadernos: Se decide repasar todo y recuperar cuadernos para no repetir.</div>
+                  <div class="content-text">Enfoque de la sesión como clase de repaso con participación de estudiantes: Sesión condensada que resume todo el módulo y se comparte material y cuadernos después. Profesor añadirá notas y ejemplos adicionales a la plataforma para práctica.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=781" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:13:01)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Definición y relación con estadística</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Data Science como evolución de la estadística aplicada para administrar datos: Incluye método científico, teoría de datos y analítica aplicada.</div>
+                  <div class="content-text">Big Data como paradigma técnico reciente por grandes volúmenes de datos: Cambia capacidades de adquisición, procesamiento y actuación sobre datos.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=948" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:15:48)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.3</span>
+                  <span class="subsection-title">Componentes y disciplinas que alimentan Data Science</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ciencia básica: matemática aplicada, estadística y ciencias de la computación: Constituyen la teoría y fundamentos metodológicos.</div>
+                  <div class="content-text">Parte aplicada: Analytics, ingeniería y tecnologías de datos (visualización, infraestructura): Machine Learning presentado como módulo avanzado y recurso cuando otras técnicas fallan.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=1145" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:19:05)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Principios y ética en el trabajo con datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Tres principios fundamentales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Calidad de datos (garbage in, garbage out): Si los datos son erróneos o mal obtenidos, los resultados serán inútiles.</div>
+                  <div class="content-text">Valor de los datos: hay que darles valor mediante procesamiento y acción: Analogía: minería de datos—el mineral no vale hasta ser procesado.</div>
+                  <div class="content-text">Contexto: sin contexto los datos “mienten en silencio”: Entender origen, recolección y propósito antes de interpretar.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=1213" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:20:13)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Manipulación y verificación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Riesgo ético de manipular datos para probar una hipótesis: No manipular por razones éticas y de fiabilidad.</div>
+                  <div class="content-text">Necesidad de mirar más allá de visualizaciones bonitas (Power BI, Orange): Ver detrás de análisis estadísticos para detectar engaños.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=1284" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:21:24)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Herramientas y tecnologías clave</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Plataformas Big Data líderes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Hadoop y Spark como tecnologías más populares para Big Data: Amazon, Databricks, Flink y otras plataformas emergentes también relevantes.</div>
+                  <div class="content-text">Selección según aplicación: usar ecosistema de AWS o Databricks si se adopta esa plataforma: Hadoop/Spark si se desea flexibilidad y uso genérico.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=1408" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:23:28)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Hadoop: concepto y aplicaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Computación distribuida orientada a Big Data con HDFS, YARN y MapReduce: HDFS para distribución de archivos; YARN para gestión de recursos; MapReduce como técnica.</div>
+                  <div class="content-text">Aplicaciones recomendadas: datos distribuidos (ej. sensores en minería), control ambiental, datos históricos: Ventajas: ahorro de costos, tolerancia a fallos; Desventajas: no ideal para tiempo real y requiere implementación técnica.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=1548" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:25:48)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.3</span>
+                  <span class="subsection-title">Apache Spark: concepto y aplicaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Marco de trabajo para procesamiento distribuido, optimizado para streaming y velocidad: Compatible con Python (PySpark), Java, Scala; incluye librerías de Machine Learning.</div>
+                  <div class="content-text">Usos típicos: streaming en tiempo real, detección de fraude, respuestas rápidas a tendencias comerciales: Ventaja principal: procesamiento muy rápido en línea; requiere memoria y configuración avanzada.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2156" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:35:56)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Recursos, prácticas y evaluación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Herramientas de práctica y aprendizaje</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Kaggle para datasets y práctica en Machine Learning; practicar con ejercicios y competiciones: Uso de datasets grandes (ej. encuestas censales en Kaggle) para practicar carga, limpieza y análisis.</div>
+                  <div class="content-text">Recomendación de profesionalizarse en una tecnología específica (Apache, AWS, Databricks): Enfocarse en un ecosistema según aplicaciones laborales.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2981" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:49:41)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Preparación para examen y preguntas frecuentes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Expectativa de preguntas sobre tecnologías líderes (Hadoop, Spark) y conceptos vistos: Comprensión de ventajas/limitaciones y casos de uso será evaluada.</div>
+                  <div class="content-text">Consejos: leer documentación de APIs, usar ChatGPT para buscar APIs y prompts adecuados: Profesor proporcionará material complementario y cuadernos para práctica; completar formulario de asistencia tras la clase.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=1413" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:23:33)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Ejemplos de aplicaciones y casos de uso</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Minería y plantas de procesamiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de Hadoop/Spark para analizar sensores distribuidos en mina y gestionar control ambiental: Integración directa con DCS/PLCs para análisis distribuido y reportes regulatorios.</div>
+                  <div class="content-text">Ejemplo histórico: procesar fotos aéreas antiguas mediante Machine Learning para extraer información geológica: Datos no estructurados (imágenes) requieren técnicas avanzadas de ML.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=1705" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:28:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Comercio, finanzas y detección de fraude</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Spark para análisis en línea de transacciones, detección de fraude y scoring rápido en fintech: Segmentación de clientes y marketing reactivo usando streaming para capturar tendencias.</div>
+                  <div class="content-text">Yahoo Finance como ejemplo de fuente de datos financieros mediante librería Python: Leer documentación y usar librerías específicas para importar series temporales.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2212" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:36:52)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Python, librerías y práctica en Colab</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Pandas y estructura de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Pandas como estándar para manipular DataFrames en Python: DataFrame es estructura central para leer, filtrar, agrupar y visualizar datos.</div>
+                  <div class="content-text">Funciones comunes: read_excel, groupby, display: Útil tanto en Colab como en entornos locales (VS Code).</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2014" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:33:34)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">PySpark y similitudes con Pandas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">PySpark usa sesiones y DataFrames similares a Pandas, con funciones análogas (show, groupBy): Se importa sesión Spark y funciones de agregación para crear DataFrames distribuidos.</div>
+                  <div class="content-text">Diferencia principal radica en el origen y volumen de datos (Spark para datos en línea/streaming).</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2469" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:41:09)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.3</span>
+                  <span class="subsection-title">Recomendaciones de uso de asistentes IA</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Utilizar ChatGPT o Gemini para explicar y mejorar código: Consejos para maximizar consultas cuando se tiene acceso limitado a versiones Pro/Plus: preguntar bien, evitar saludos innecesarios y formular solicitudes completas. Enviar al asistente enlace al dataset (ej. Kaggle) y pedir ejemplos de código para tareas concretas en Pandas o PySpark.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2113" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:35:13)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Privacidad, seguridad y normativas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Principios de privacidad y protección de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Anonimización como paso obligatorio antes de procesar datos personales: Eliminar identificadores y obtener consentimiento cuando sea necesario.</div>
+                  <div class="content-text">Protección de datos sensibles y enfoque de "ponerse en los zapatos del atacante": Considerar amenazas internas y externas (cibercriminales internacionales y locales).</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2566" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:42:46)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Buenas prácticas de seguridad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Implementar controles para proteger activos y prevenir fugas desde dentro: Monitoreo de logs y control de accesos como medidas prácticas.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2658" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:44:18)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Recolección de datos y fuentes</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Métodos de recolección y ejemplos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Fuentes comunes: Excel, SQL, APIs, web scraping, registros de logs, sensores IoT (MQTT): Verificar primero existencia de API o servidor OPC antes de hacer scraping.</div>
+                  <div class="content-text">APIs y JSON como formato estándar de intercambio: Ejemplos: OpenMeteor, Yahoo Finance; algunas API requieren registro y API Key (NewSapi.org).</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2721" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:45:21)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">IoT, OPC y MQTT</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de servidores OPC (KepServer) para extraer datos de SCADA/PLCs en automatización y minería: Permiten volcar datos a Excel, SQL o aplicaciones Python.</div>
+                  <div class="content-text">MQTT como protocolo líder para IoT y recolección en tiempo real: Muy usado en escenarios industriales para transmisión fiable de datos.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=2811" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:46:51)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.3</span>
+                  <span class="subsection-title">Web scraping y herramientas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Librerías Python: requests y BeautifulSoup para extracción de páginas web: requests es más simple y se integra bien con Pandas; BeautifulSoup es más potente pero complejo.</div>
+                  <div class="content-text">Recomendar comprobar APIs oficiales antes de recurrir a scraping: Cuando no hay APIs locales, el scraping puede ser una alternativa para datos nacionales o específicos.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=3053" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:50:53)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Exploración, limpieza e imputación de datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Flujo de trabajo inicial</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Secuencia: limpieza, imputación, exploración y luego construcción de la aplicación: Imputación de valores faltantes y manejo de outliers antes del análisis.</div>
+                  <div class="content-text">Ejercicios prácticos: imputación y diagnóstico rápido de calidad de datos: Aplicable tanto en horas como en otros intervalos temporales según variable.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=3828" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:03:48)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Técnicas y herramientas para exploración</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Análisis descriptivo con Pandas y visualizaciones para entender qué está pasando: Usar scatter plots, agrupaciones y estadísticos básicos.</div>
+                  <div class="content-text">Análisis diagnóstico mediante clustering para detectar agrupamientos multivariados: Clustering permite agrupar en más dimensiones que la simple correlación lineal.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4511" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:15:11)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Gestión del ciclo de datos y arquitecturas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Tipos de almacenamiento y formatos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Archivos comunes: CSV, JSON, Parquet: CSV para registros antiguos; JSON muy usado; Parquet optimizado para análisis en Pandas/Spark.</div>
+                  <div class="content-text">Bases de datos relacionales y no relacionales; sistemas centralizados y distribuidos: MongoDB para datos no estructurados como imágenes geológicas.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=3871" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:04:31)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Procesos y orquestación de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Proceso de gestión de datos en cinco partes: ingesta, almacenamiento, procesamiento, consulta y orquestación: Ingesta: captar y recuperar datos; Almacenamiento: data lakes y cloud (ej. Azure Data Lake). Procesamiento: Spark y Hadoop; Consulta: Hive, Trino o Presto; Orquestación: pipelines modernos para automatizar flujos.</div>
+                  <div class="content-text">Arquitecturas: Lambda para batch/híbrido y Kappa para streaming: Decisión según si predominan datos históricos o streaming en tiempo real.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=3999" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:06:39)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Análisis predictivo y prescriptivo</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Progresión analítica: descriptivo a prescriptivo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Análisis descriptivo: qué está pasando (exploración, gráficos en Pandas): Primer paso para cualquier pipeline analítico.</div>
+                  <div class="content-text">Análisis diagnóstico: por qué está pasando (correlaciones y clustering): Correlación tradicional y métodos multivariados más avanzados.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4415" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:13:35)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Herramientas predictivas y prescriptivas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Análisis predictivo: regresiones tradicionales y Machine Learning moderno: Modelos comunes: regresión lineal/logística, árboles, random forest, series temporales.</div>
+                  <div class="content-text">Análisis prescriptivo: recomendaciones para la acción; creciente automatización con IA: IA permite que parte del prescriptivo sea automatizado, pero la interpretación humana sigue siendo clave.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4544" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:15:44)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="12">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">12</span>
+              <span class="section-title">Métodos comunes en Machine Learning y casos avanzados</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.1</span>
+                  <span class="subsection-title">Métodos prácticos y frecuentes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Técnicas útiles para la mayoría de casos: árboles de clasificación, random forest, clustering, series de tiempo, reglas de asociación: Para el 99% de proyectos estas técnicas son suficientes.</div>
+                  <div class="content-text">Modelos y técnicas adicionales: PCA, SVD, análisis de sentimientos, analítica de texto y redes sociales: Análisis de texto y redes sociales son valiosos para marketing y obtención de insights de clientes.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4631" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:17:11)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.2</span>
+                  <span class="subsection-title">Aplicaciones avanzadas y recomendaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Analítica de texto y redes sociales para extraer valor en marketing: Permiten obtener señales valiosas para empresas comerciales con gran presencia digital.</div>
+                  <div class="content-text">Cuando técnicas simples no funcionan, recurrir a Machine Learning más complejo: Machine Learning puede resolver problemas difíciles, pero requiere diseño y validación rigurosa.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4664" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:17:44)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="13">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">13</span>
+              <span class="section-title">Actividades prácticas y ejercicios finales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">13.1</span>
+                  <span class="subsection-title">Ejercicios asignados y demo de APIs</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejercicios para obtener API Keys y usar APIs variadas (Yahoo Finance, OpenMeteo, NewSapi): Se dejó lista de APIs para macroeconomía, criptomonedas, movilidad e imágenes.</div>
+                  <div class="content-text">Recomendación: probar con demo de bolsas locales o instituciones nacionales cuando existan APIs: En caso de no encontrar API, usar scraping o endpoints dummy para pruebas.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=3700" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:01:40)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">13.2</span>
+                  <span class="subsection-title">Trabajo con datasets grandes y uso de asistentes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Carga y análisis de datasets grandes (ej. encuestas en Kaggle ~15 MB) para ejercicios de diagnóstico y extracción de insights: Formular hipótesis, responder preguntas y practicar con Pandas; usar ChatGPT/Gemini para obtener código y orientación.</div>
+                  <div class="content-text">Resultado esperado: convertir hallazgos en recomendaciones claras y defendibles frente a la gerencia: Preparar la comunicación de la recomendación y priorizar acciones.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4723" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:18:43)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="14">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">14</span>
+              <span class="section-title">De hallazgos a decisiones y recomendaciones estratégicas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">14.1</span>
+                  <span class="subsection-title">De patrones a priorización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Proceso: encontrar patrones, extraer hallazgos y priorizar qué información usar para decisiones: Priorizar decisiones de mayor impacto y redactar recomendaciones basadas en datos.</div>
+                  <div class="content-text">Ejemplo práctico: plantear hipótesis sobre encuestas y censos, segmentar por etnicidad, empleo, región: Realizar preguntas concretas para guiar el análisis y obtener resultados accionables.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4834" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:20:34)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">14.2</span>
+                  <span class="subsection-title">Toma de decisiones y reducción de incertidumbre</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Objetivo principal del Big Data y Data Mining: reducir la incertidumbre para mejorar decisiones estratégicas: Decisiones estratégicas deben tener alto impacto en valor o en el funcionamiento de la empresa.</div>
+                  <div class="content-text">Cuatro B de Big Data: Volumen, Variedad, Velocidad y Veracidad: Tener cuidado con veracidad al interpretar resultados para decisiones estratégicas.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4285" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:11:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">14.3</span>
+                  <span class="subsection-title">Materiales y soporte posterior</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Profesor añadirá notas del curso, cuadernos de Colab y códigos a la plataforma: Compartirá material para práctica y revisión sin necesidad de extraerlo del video.</div>
+                  <div class="content-text">Recordatorio de canales de consulta y formulario de asistencia: Contacto disponible para dudas y soporte posterior.</div>
+                  <a href="https://www.youtube.com/watch?v=yZhTi8soX5c&start=4938" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:22:18)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

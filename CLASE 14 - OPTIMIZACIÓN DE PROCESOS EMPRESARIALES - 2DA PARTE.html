@@ -756,7 +756,492 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y objetivo de la tarea</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Descripción general de la tarea</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Objetivo: desarrollar un análisis predictivo sobre churn en una empresa de telecomunicaciones: Predecir la columna Churn (1 = fuga, 0 = retenido). Entregar exploración, limpieza, división entrenamiento/prueba e interpretación de coeficientes.</div>
+                  <div class="content-text">Dataset provisto: datos de clientes de telco con ~158–190k filas y ~20 columnas: El profesor sube y carga el archivo en el entorno para trabajar en clase. Confirmación en clase de ~185k filas tras limpieza y selección.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=601" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:10:01)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Preparación inicial y librerías</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Importar librerías estándar para análisis y ML: pandas y numpy para manipulación de datos. matplotlib y seaborn para visualización. sklearn (model selection, modelado, métricas) para machine learning. joblib para serializar el modelo; streamlit y otras librerías para crear un reporte interactivo.</div>
+                  <div class="content-text">Cargar y visualizar el dataframe para entender tipos y dimensiones: Uso de .info(), .describe(), .shape para panorama inicial. Confirmar columnas seleccionadas y tipos antes del preprocesado.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=849" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:14:09)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Exploración de la variable objetivo y visualizaciones</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Análisis de Churn y proporciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Conteo de valores de churn mostrando desequilibrio: Aproximadamente 160k clientes fugados y 29k retenidos según el transcript. Interpretación: alrededor 84% fugados, 15% retenidos (proporciones indicativas).</div>
+                  <div class="content-text">Presentación en texto y formato más legible con print para comunicar cifras: Verificación posterior a particionado para mantener proporciones en conjuntos.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=1204" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:20:04)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Visualizaciones básicas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Gráfico de torta (pie) para mostrar proporción de fugados vs retenidos: Etiquetas y colores (ej. red/green) para diferenciar categorías.</div>
+                  <div class="content-text">Gráficas por categorías (countplot): Uso de seaborn.countplot para explorar distribución por tecnología u otras variables. Revisar nulos en categorías antes de graficar para evitar sesgos.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=1429" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:23:49)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Agrupaciones y visualizaciones por categoría</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Análisis por tipo de tecnología</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Agrupar (group by) churn por tipo de tecnología para comparar fugas vs retenidos: Uso de value_counts y groupby para obtener conteos por categoría. Visualizar con barras para ver distribución tecnológica de churn. Tratar nulos en la categoría antes de graficar.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=1567" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:26:07)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Otros cortes categóricos y gráficos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de countplot para mostrar distribución por categorías relevantes: Añadir título, etiquetas de ejes y leyenda para claridad.</div>
+                  <div class="content-text">Revisar y limpiar categorías con valores nulos antes de interpretar resultados: Consolidar categorías poco frecuentes o eliminar columnas irrelevantes.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=1912" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:31:52)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Limpieza de datos y preprocesado</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Tratamiento de nulos y columnas irrelevantes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Detección de nulos: ejemplo con ~5.600 nulos en una columna (city/state): Opciones: eliminar filas con nulos, imputar o filtrar columnas afectadas.</div>
+                  <div class="content-text">Eliminación de columnas que no aportan al modelo: Identificación de columnas identificadoras (custom ID, teléfono, DNI) y eliminación porque no aportan predictivamente.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=1897" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:31:37)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Transformaciones y filtrado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Reemplazos y limpieza puntual de columnas sensibles: Ejemplo: normalizar columna DNI/Customer reemplazando valores inapropiados.</div>
+                  <div class="content-text">Guardar dataframe final tras eliminar columnas y nulos: Resultado esperado: dataframe reducido listo para análisis de correlación y modelado. Confirmación en clase: dataframe final con ~185k filas y variables seleccionadas.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=2086" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:34:46)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Análisis exploratorio avanzado y selección de variables</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Matriz de correlación y mapa de calor (Pearson y Spearman)</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Calcular correlación Pearson para ver relaciones lineales entre variables: Visualizar con heatmap para identificar variables relacionadas con churn.</div>
+                  <div class="content-text">Calcular correlación Spearman para captar relaciones no lineales: Comparar ambos para decidir variables candidatas al modelo.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=2398" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:39:58)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Interpretación de correlaciones y selección de predictores</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Identificación de variables con mayor correlación con churn: Tiempo de vida del cliente (life days) muestra correlación moderada (~0.10). Tipo de tecnología presenta correlaciones más fuertes en ejemplos (ej. 0.41 / 0.71 en Spearman). Total de llamadas y precio del plan aparecen como candidatos evidentes.</div>
+                  <div class="content-text">Decisiones prácticas sobre eliminación o inclusión: Quitar variables con correlación muy baja (ej. device 0.008, city/state 0.01). Conservar variables con evidencia de relación (techno, plan, minutos, llamadas).</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=2520" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:42:00)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Preparación de matrices X e y y separación de datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Definición de variable objetivo y predictores</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">y: columna churn (target): Crear y_data o variable equivalente que contenga solo churn.</div>
+                  <div class="content-text">X: todas las demás columnas predictoras seleccionadas: Excluir explícitamente la columna churn al formar X. Confirmar tipos y transformaciones (one-hot, escalado) necesarias.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=3374" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:56:14)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">División entrenamiento/prueba y verificación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Separar en entrenamiento y prueba usando train_test_split: En clase se usa 70% entrenamiento y 30% prueba (seed=74 opcional). Ejemplo: ~129k filas en train y ~55k en test tras split.</div>
+                  <div class="content-text">Comprobar shapes y consistencia para evitar fugas de información: Verificar que las proporciones de la variable objetivo se mantengan razonables entre conjuntos.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=3694" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:01:34)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Modelado, evaluación y serialización</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Regresión logística como baseline y entrenamiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Modelo inicial: regresión logística como baseline para clasificación de churn: Importar LogisticRegression, crear instancia y entrenar con X_train, y_train. Confirmar que el modelo se ajustó correctamente y manejar errores de llamada al modelo.</div>
+                  <div class="content-text">Generación de predicciones sobre X_test: Obtener predicciones binarias y probabilidades (predict_proba) para análisis de umbral.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=3872" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:04:32)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Métricas y evaluación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Métricas usadas: accuracy_score, f1_score, precision, recall, confusion_matrix: Calcular accuracy y F1; en clase se observa accuracy alto (~91%) pero revisar por desbalance.</div>
+                  <div class="content-text">Interpretación de resultados y cautela: Un accuracy alto puede deberse al desbalance de clases; focalizar en recall/F1 para clase minoritaria. Evaluar coeficientes del modelo para entender dirección y magnitud del efecto de predictores.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=4090" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:08:10)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.3</span>
+                  <span class="subsection-title">Serializar y guardar el modelo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de joblib para guardar el modelo entrenado en formato .pkl: Guardar en una carpeta dedicada (ej. telco_modelo) para reutilización y despliegue.</div>
+                  <div class="content-text">Descargar o distribuir el archivo .pkl para facilitar pruebas y demos sin necesidad de reentrenar.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=4511" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:15:11)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Implementación de un demo interactivo / reporte</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Creación de un dashboard con Streamlit y inputs de usuario</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Construir una página web sencilla para ingresar datos de un cliente y mostrar predicción: Añadir título, sidebar con inputs numéricos (ej. días como cliente, minutos, llamadas). Validaciones: rangos mínimos/máximos, redondeo y formato para porcentajes.</div>
+                  <div class="content-text">Formar un DataFrame a partir de inputs del usuario para pasar al modelo: Aplicar mismas transformaciones (one-hot, escalado) que en el pipeline de entrenamiento.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=5384" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:29:44)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Resultado interactivo y presentación de probabilidades</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Mostrar predicción binaria (1 fuga / 0 retención) y probabilidad asociada entre 0 y 1: Mostrar porcentaje con dos decimales y mensaje condicional (probable que se fugue / probable que se quede).</div>
+                  <div class="content-text">Ejemplo: si cliente tiene pocos días y bajo uso, el demo muestra mayor probabilidad de churn: Recalcar que es un reporte interactivo y útil para visualización rápida por stakeholders.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=6655" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:50:55)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.3</span>
+                  <span class="subsection-title">Despliegue, hosting y consideraciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Opciones de hosting: URLs temporales (streamlit sharing, ngrok) o despliegue en dominio propio: Entregar URL al cliente para revisión del dashboard; considerar opciones de hosting según requisitos.</div>
+                  <div class="content-text">Motivos para usar modelo serializado localmente: Facilitar uso por terceros sin necesidad de alojar procesos de entrenamiento; ahorrar recursos de cómputo.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=5582" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:33:02)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Buenas prácticas finales y entregables</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Documentación del pipeline y reproducibilidad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Documentar pasos: limpieza, selección de variables, transformaciones, split, modelado y evaluación: Incluir versiones de dataframe final, script de entrenamiento y archivo .pkl del modelo.</div>
+                  <div class="content-text">Recomendación de controles de calidad: confirmar particiones, revisar nulos y tipificaciones antes de entregar.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=2595" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:43:15)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Alcance de la tarea y recomendaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tarea requerida: crear modelo de regresión logística, entrenarlo, interpretar resultados y entregar análisis: El demo y visualización son complementarios; foco principal en modelo y su interpretación.</div>
+                  <div class="content-text">Consideraciones prácticas: manejar desbalance (resampling o ponderación) si fuera necesario: Conservar consistencia entre transformaciones usadas en entrenamiento y en el demo interactivo.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=7027" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:57:07)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Soporte técnico y activación de entornos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Tutorial y asistencia en Windows para activar entornos virtuales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Profesor ofrece un pequeño tutorial en Windows para activar el entorno virtual: Explica que lo pasará al grupo al día siguiente porque no dispone de Windows en su equipo actual.</div>
+                  <div class="content-text">Instrucciones claves para activar el entorno virtual en Windows: Comando típico: Scripts\activate en la carpeta del entorno virtual. Recomendaciones sobre instalación de paquetes y manejo de dependencias antes de ejecutar el notebook.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=7201" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:01)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Organización y próximos pasos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Pausa breve anunciada y reanudación de la segunda parte para activar entornos virtuales y continuar: Instrucciones para activar entorno virtual en Windows (Scripts\activate) y manejo de paquetes.</div>
+                  <div class="content-text">Próxima sesión programada: siguiente jueves para completar la última parte y resolver dudas finales.</div>
+                  <a href="https://www.youtube.com/watch?v=K2vXilEWit8&start=4754" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:19:14)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

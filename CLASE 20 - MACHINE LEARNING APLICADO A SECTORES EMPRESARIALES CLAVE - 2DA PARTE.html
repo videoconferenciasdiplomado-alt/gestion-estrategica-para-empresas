@@ -756,7 +756,438 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Bienvenida y conceptos generales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Presentación y logística</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Saludo inicial y presentación de la asesora académica: Indicación de uso del chat de Meet para consultas. Invitación a participar con micrófono en pausas.</div>
+                  <div class="content-text">Despedida y cierre de la clase: Mensajes finales de agradecimiento repetidos por participantes al cierre (02:00:00-02:08:45). Confirmación de próxima clase (día jueves) y cierre formal por el profesor.</div>
+                  <div class="content-text">Entrega de materiales y enlaces de la clase: Diapositivas y carpeta con cuadernos de Colab. Links a cuadernos específicos y dataset de Kaggle.</div>
+                  <div class="content-text">Herramientas recomendadas para prácticas: Uso preferente de Python en Colab (Pandas, NumPy, Scikit-Learn). Orange como herramienta didáctica alternativa.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=193" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:03:13)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Herramientas y cuándo usarlas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Relación entre estadística, data analytics y data science: Diferencia principal: volumen de datos y capacidad computacional. ML y deep learning como herramientas modernas para big data.</div>
+                  <div class="content-text">Aplicaciones típicas de redes neuronales y deep learning: Detección de patrones no evidentes por humanos (data mining). Modelos de lenguaje y modelos predictivos para distintos fines.</div>
+                  <div class="content-text">Principio de matching herramienta-aplicación: Elegir la técnica adecuada según objetivo y cantidad de datos.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=471" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:07:51)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Pipeline, tableros y orquestación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Pipeline y uso en decisiones estratégicas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estructura general del pipeline: digitalización → almacenamiento → preprocesamiento → modelamiento → dashboards → toma de decisiones: Modelamiento puede ser ML/redes neuronales u otros métodos. Dashboards sirven para situación actual y toma rápida de decisiones.</div>
+                  <div class="content-text">Tablero 4.0: integración de modelos ML entre datos y visualización: Permite simulación de escenarios futuros y uso como timón operativo.</div>
+                  <div class="content-text">Niveles de decisión: estratégico, táctico y operacional: Pipeline aplicable a los tres niveles; dashboards más útiles en nivel operacional.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=862" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:14:22)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Orquestación y ciclo de vida de modelos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Orquestación del flujo de datos y automatización de decisiones: Diferencia entre orquestación y automatización RPA: control con pinzas. Riesgo de decisiones automáticas sin contexto humano (ej. selección de personal).</div>
+                  <div class="content-text">Ciclo de vida de datos y modelos: Datos y modelos se vuelven obsoletos; necesitan actualización y reentrenamiento. Orquestación necesaria en procesos con flujo constante (mantenimiento predictivo, cadenas logísticas). Monitoreo continuo evita compras o reposiciones erróneas por modelos desactualizados.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=965" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:16:05)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Aplicaciones por sector: Recursos Humanos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Casos de uso y valor estratégico</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Predicción de rotación (churn/attrition): Variables típicas: edad, salario, desempeño, satisfacción, histórico. Resultado: planificación de retención o reemplazo.</div>
+                  <div class="content-text">Evaluación de desempeño y objetividad: Uso de KPIs y datos para reducir subjetividad en evaluaciones. Aplicación de modelos y reglas de negocio para métricas objetivas.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=1591" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:26:31)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Aplicaciones avanzadas y datos no estructurados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Procesamiento de lenguaje natural y análisis de sentimientos: Extraer información de correos, evaluaciones 360 y feedback textual. Uso de modelos de lenguaje para objetivar comentarios cualitativos.</div>
+                  <div class="content-text">Contratación inteligente (matching) y selección: Entrenar modelos con perfiles históricos de éxito para recomendar candidatos. Requiere grandes cantidades de datos y adaptación a la cultura de la empresa.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=2046" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:34:06)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.3</span>
+                  <span class="subsection-title">Consideraciones sobre volumen de datos y modelado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Requisitos de datos y reglas empíricas: No existe una regla universal; depende de la aplicación y tipo de datos. Recomendaciones prácticas: dividir en entrenamiento/prueba/validación.</div>
+                  <div class="content-text">Reglas orientativas mencionadas en clase: Regla académica: ~10 a 100 datos por variable predictora. Experiencia práctica: mínimo recomendable ~500 en aplicaciones humanas; menos puede funcionar en máquinas homogéneas.</div>
+                  <div class="content-text">Ejemplos prácticos de éxito con conjuntos pequeños: Mantenimiento predictivo con 100-400 registros de máquinas similares mostró buenos resultados.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=2413" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:40:13)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Ejemplo práctico y ejecución en Python</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Dataset y preparación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dataset de "bajo desempeño" compartido para la práctica: Variables: horas en tareas clave, errores semanales, puntualidad, capacitaciones, carga laboral, evaluación previa, target "bajo desempeño".</div>
+                  <div class="content-text">Instrucciones para cargar y preprocesar en Colab: Descargar CSV desde Kaggle, cargar en Colab con Pandas. Separar X (predictoras) e y (target).</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=3409" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:56:49)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Escalado y partición de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de StandardScaler para variables predictoras: Fit sobre X de entrenamiento y transformación antes de modelar.</div>
+                  <div class="content-text">División de datos para entrenamiento, prueba y validación: Práctica común 80-20 para entrenamiento/prueba y reservar segmento para validación externa. Importancia de validar para evitar sesgos y sobreajuste.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=3579" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:59:39)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Evaluación de modelos y métricas prácticas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Entrenamiento, splits y parámetros comunes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Prácticas de particionado y reproducibilidad: Split 80-20 o 80/10/10 para entrenamiento/prueba/validación; random_state = 42. Ajuste de épocas (20, 40, 80) y número de capas (2-3 densas) según complejidad.</div>
+                  <div class="content-text">Evaluación con múltiples métricas: Precisión, recall, F1-score y support para clasificación. Interpretación según caso: recall crítico en mantenimiento predictivo; precisión más relevante en predicción de rotura de stock y abandono.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=3600" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:00)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Matrices de confusión y recomendaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de matriz de confusión para diagnosticar errores: Verdaderos positivos/negativos deben ser mayores; falsos positivos/negativos menores. Ajustar épocas, arquitectura o preprocesamiento cuando la matriz lo indique.</div>
+                  <div class="content-text">Umbrales prácticos de desempeño</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=3679" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:01:19)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Aplicaciones por sector: Operaciones, Manufactura y Logística</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Casos de uso y herramientas clásicas versus ML</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Predicción de fallas y mantenimiento predictivo: Sensores IoT y SCADA/DCS generan datos masivos para modelos (MLP, LSTM, autoencoders). En mantenimiento, recall prioriza detectar todas las fallas potenciales.</div>
+                  <div class="content-text">Optimización de cadena de suministro y rotura de stock: Problemas de programación lineal, heurísticas y Flow Shop cubren muchos casos clásicos. Empezar con soluciones simples (regresión, programación lineal, Monte Carlo); usar ML cuando la complejidad lo justifique.</div>
+                  <div class="content-text">Automatización y orquestación en logística: Automáticamente decidir proveedores, reabastecimiento y rutas en sistemas con alto volumen de ítems. Requiere monitoreo constante para evitar decisiones no deseadas por modelos obsoletos.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=4285" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:11:25)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Ejemplo práctico: predicción de rotura de stock</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dataset "Rotura de stock simulado" y preprocesamiento: Variables: demanda últimos días, inventario actual, tiempo de reposición, variabilidad, tipo de producto, riesgo binario. Separación de variables categóricas y numéricas; uso de OneHotEncoder y StandardScaler con ColumnTransformer.</div>
+                  <div class="content-text">Modelo y evaluación: MLP secuencial (3 capas densas, activaciones ReLU y sigmoidea), Adam, binary crossentropy. Métrica prioritaria: precisión (importante predecir bien para poder reaccionar y evitar la rotura). Mejora con más épocas y ajuste de hiperparámetros; matriz de confusión usada para validar equilibrio entre positivos y negativos.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=5109" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:25:09)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Aplicaciones por sector: Marketing y Experiencia del Cliente</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Predicción de abandono y análisis de sentimiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Modelos para churn de clientes y e-learning: Predicción temprana de abandono, análisis automático de encuestas y comentarios con NLP. Integración con dashboards operativos para acción inmediata por gerentes de ventas.</div>
+                  <div class="content-text">Modelos recomendados y gestión del ciclo de vida: MLP como "vieja confiable" y LSTM para datos secuenciales o series temporales. Importancia de reentrenar frecuentemente porque los datos de clientes cambian rápido.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=5551" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:32:31)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Ejemplo práctico: abandono de clientes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dataset "abandono clientes" y ejecución rápida: Variables: tiempo de cliente en meses, tickets de reclamos, satisfacción, frecuencia de uso, target abandono. Todas numéricas: split 80-20, MLP de tres capas, 20-80 épocas, evaluación con precisión y matriz de confusión.</div>
+                  <div class="content-text">Interpretación y ajustes: Precisión como métrica relevante; experimentar con épocas y arquitectura para reducir falsos negativos/positivos.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=6031" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:40:31)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Automatización de decisiones y sistemas adaptativos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Decisiones automáticas con pinzas y feedback loop</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Reglas fijas vs sistemas adaptativos integrados en tiempo real: Sistemas adaptativos aprenden del entorno y se retroalimentan (feedback loop). Beneficio: reducen dependencia de expertos en decisiones repetibles; permiten actuar sobre variables multivariadas y dinámicas.</div>
+                  <div class="content-text">Riesgos y necesidad de calibración: Sin monitoreo y orquestación adecuados, un modelo adaptativo puede tomar decisiones inapropiadas. Ejemplo: reposición automática que sigue pidiendo items que ya no se venden.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=6289" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:44:49)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Ejemplos de decisiones automáticas en operaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ajuste automático de velocidad de producción: Variables: inventario actual, demanda proyectada, capacidad disponible, operarios, consumo energético, riesgo de fallas. Modelo puede recomendar velocidad óptima para maximizar eficiencia sin sobrecargar máquinas ni operarios.</div>
+                  <div class="content-text">Otras aplicaciones automáticas: Precios dinámicos y recomendaciones de precios, clasificación de órdenes por prioridad, rutas logísticas en tiempo real. Integración con MES, ERP, interfaces de usuario y dashboards para ejecución y monitoreo.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=6433" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:47:13)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Evaluación de regresión y modelos para producción</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Predicción de velocidad óptima y métricas de regresión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Métricas clásicas para modelos de regresión en operaciones: MAE, RMSE y R2 para evaluar ajuste y desempeño predictivo. Visualización de velocidad observada vs predicha para validar linealidad y precisión.</div>
+                  <div class="content-text">Comparación con métodos clásicos: En algunos casos la programación lineal puede superar o igualar a MLP; comparar enfoques y elegir más robusto para el problema específico.</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=6849" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:54:09)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Próximas clases y recursos adicionales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Materiales compartidos y continuidad: Cuadernos Python y datasets simulados disponibles; se continuará con casos aplicativos al inicio de la siguiente clase. Posible comparación entre modelos clásicos y MLP en próximas sesiones.</div>
+                  <div class="content-text">Preguntas, contacto y modalidad de entrega: Profesor ofreció contacto y disponibilidad para consultas vía WhatsApp; recordatorio del link de grabación y próxima clase (fecha/hora indicada).</div>
+                  <div class="content-text">Consideraciones prácticas finales: Implementar dashboards (Power BI, Tableau, Excel) y explorar despliegue en la nube para casi-tiempo real según capacidad (Google Cloud u otras).</div>
+                  <a href="https://www.youtube.com/watch?v=_6Oc_7ZWnLo&start=7003" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:56:43)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

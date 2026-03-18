@@ -756,7 +756,409 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y apertura</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Saludos y logística inicial</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Saludo a los asistentes y disculpa por la demora: Se espera la conexión de participantes y se anuncia envío de material. Invitación a esperar unos minutos antes de empezar.</div>
+                  <div class="content-text">Referencias a material adicional y recursos: Mención de que se compartirá el archivo mediante Macarena. Comentario sobre enviar diapositivas y código por el chat. Indicación final de que se pasará el código completo y el material al grupo tras la sesión.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=210" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:03:30)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Objetivo de la clase y repaso</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Repaso breve de la sesión anterior y del plan de la clase: Se anuncia un ejercicio práctico basado en el dataset Titanic. Objetivo: crear un modelo predictivo desde cero para predecir supervivencia.</div>
+                  <div class="content-text">Explicación del flujo de trabajo que seguirán: EDA (análisis exploratorio), limpieza de datos, modelado y guardado del modelo. Indicación de que el modelo se exportará para uso en otras máquinas. Nota sobre herramientas: uso combinado de Colab y Visual Studio Code para ejecución y edición de código.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=324" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:05:24)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Fundamentos de Inteligencia Artificial y aprendizaje</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Definición y jerarquía de IA</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">IA como campo que busca crear sistemas con tareas de inteligencia humana: Machine Learning como subcampo que permite aprender de datos. Deep Learning como rama más profunda de aprendizaje automático.</div>
+                  <div class="content-text">Mención breve de otras áreas afines: Referencia a "Builderry" mencionada en la charla.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=404" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:06:44)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Tipos de aprendizaje en Machine Learning</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aprendizaje supervisado: uso de datos con etiquetas: Ejemplos: reconocimiento de imágenes, filtrado de spam, clasificación y regresión. Modelos típicos: regresión lineal, regresión logística, árboles de decisión, random forest, redes neuronales.</div>
+                  <div class="content-text">Aprendizaje no supervisado: detección de patrones sin etiquetas: Objetivos: clustering, detección de estructuras ocultas, segmentación de clientes. Ejemplos y técnicas: K-means, PCA, Apriori, detección de anomalías para fraude.</div>
+                  <div class="content-text">Aprendizaje por refuerzo: ensayo y error con recompensas: Concepto: agente prueba acciones y maximiza recompensa sin datos etiquetados. Ejemplos: robots aprendiendo a evitar obstáculos, vehículos que aprenden en simulaciones. Métodos mencionados: Q-Learning.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=472" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:07:52)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Ejercicio práctico: dataset Titanic y EDA</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Presentación del dataset y variables</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Descripción de columnas principales en el DataFrame Titanic: PassengerId, Survived (0/1), Pclass, Name, Sex, Age, SibSp, Parch, Ticket, Fare, Cabin, Embarked. Observación de valores nulos en Age y Cabin.</div>
+                  <div class="content-text">Discusión sobre qué variables son predictoras vs. irrelevantes: Ejemplo: Name y Ticket probablemente irrelevantes para predecir supervivencia. Variables relevantes: sexo, edad, clase, tarifa, acompañantes.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=1119" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:18:39)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Análisis exploratorio con pandas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de métodos .info() y .describe() para entender estructura y estadística: .info(): filas, columnas, tipos de datos, valores no nulos y memoria. .describe(): media, desviación estándar, mínimos, cuartiles, máximos para columnas numéricas.</div>
+                  <div class="content-text">Observaciones extraídas del EDA: Edad: 714 valores no nulos, media ≈ 29 años, mediana 28, rango amplio (bebés y ancianos). Fare: media ≈ 32, valores extremos hasta 512. Survived: aproximadamente 38% sobrevivieron. Pclass: promedio ~2.3, más pasajeros en terceras clases.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=1819" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:30:19)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Limpieza de datos y preparación para modelado</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Identificación y tratamiento de valores nulos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Cálculo de nulos por columna y su impacto: Age: 177 nulos; Cabin: 687 nulos; otros con pocos o ningún nulo. Discusión sobre eliminar filas vs. imputar valores.</div>
+                  <div class="content-text">Estrategias propuestas y consideraciones: Rellenar con media, mediana o moda según la variable. Eliminar columnas irrelevantes (ej. Name, Ticket) si no aportan a la predicción. Evitar eliminar muchas filas cuando el porcentaje de nulos es alto (pérdida de datos).</div>
+                  <div class="content-text">Imputación práctica mostrada en clase: Creación de columna Age2 rellenada con la media para preservar filas. Verificación posterior de nulos y ajuste iterativo.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=2743" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:45:43)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Análisis de distribución y variables categóricas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Conteo de valores para variables no numéricas con value_counts(): Sexo: 577 hombres y menor cantidad de mujeres dentro de 891 pasajeros. Survived: distribución que muestra mayor número de fallecidos que sobrevivientes.</div>
+                  <div class="content-text">Interpretación de resultados en contexto histórico: Protocolo "mujeres y niños primero" como factor explicativo para la supervivencia. Cruce de variables (por ejemplo Sex vs. Survived) para entender correlaciones.</div>
+                  <div class="content-text">Visualizaciones para comunicar insights: Barras para mostrar conteos absolutos de sobrevivientes/no sobrevivientes. Gráficos de pastel para representar proporciones (61% fallecidos vs 38% sobrevivientes). Uso de etiquetas y porcentajes para facilitar comunicación con stakeholders.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=3112" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:51:52)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Preparación final antes de modelar</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Definición de la variable objetivo y selección de features: Target: Survived (0/1). Selección de predictores: Pclass, Sex, Age, Fare, SibSp, Parch, Embarked (según disponibilidad y limpieza).</div>
+                  <div class="content-text">Nota sobre requisitos del modelado: Los algoritmos de ML no aceptan valores vacíos; imputación y codificación necesarias. Guardado del modelo entrenado para reutilización en otras máquinas.</div>
+                  <div class="content-text">Precaución sobre sesgos y balance de clases: Evitar sesgar el modelo hacia el grupo mayoritario al entrenar. Considerar técnicas de balanceo si la distribución fuera muy desbalanceada.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=3539" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:58:59)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Transformaciones y codificación de variables</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Creación y uso de variables derivadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Generación de variables binarias y contadores desde filtros: Ejemplo: creación de series "sobrevivientes" filtrando Survived == 1 y contando filas. Uso de estos recuentos para cálculos porcentuales y gráficas.</div>
+                  <div class="content-text">Beneficios didácticos de filtrar manualmente: Entender cómo funcionan filtros en pandas y reutilizar variables para insights y visualizaciones.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=3805" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:03:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Agrupaciones y análisis cruzado por género y edad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Cálculo de conteos y porcentajes por combinaciones: De las 342 personas supervivientes, 233 son mujeres y 109 hombres; equivalente a ~70% de supervivientes siendo mujeres. Interpretación: evidencia cuantitativa del efecto "mujeres y niños primero".</div>
+                  <div class="content-text">Creación de bins o categorías de edad: Ejemplo práctico: transformar edad en menores/ mayores de 18 para simplificar análisis. Uso de estas categorías para cruzar con supervivencia y generar insights accionables.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=4691" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:18:11)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.3</span>
+                  <span class="subsection-title">Label encoding y normalización de categorías</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Conversión de texto a números para modelos: Ejemplo práctico: crear columna sex2 con 1 para masculino y 0 para femenino. Razonamiento: los modelos requieren representaciones numéricas; no es una jerarquía social, es técnica.</div>
+                  <div class="content-text">Aplicación a otras columnas categóricas: Posibilidad de aplicar encoding a Embarked o Pclass según el caso. Alternativas: one-hot encoding si hay más de dos categorías.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=5182" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:26:22)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Visualización y comunicación de resultados</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Gráficos de barras y pastel para contar y comparar</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de plt.bar para mostrar números absolutos de sobrevivientes y no sobrevivientes: Configuración de títulos, etiquetas y anotaciones para claridad.</div>
+                  <div class="content-text">Uso de gráfico de pastel para mostrar proporciones: Facilita la comunicación: de cada 10 pasajeros, 6 murieron y 4 sobrevivieron (aprox.). Reforzamiento visual del impacto del evento y ayuda a contar una historia con datos.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=4131" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:08:51)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Buenas prácticas en presentaciones gráficas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Añadir etiquetas, porcentajes y títulos claros: Evitar sobrecargar con detalles innecesarios en el primer análisis. Priorizar rapidez y claridad cuando se presenta a gerencia.</div>
+                  <div class="content-text">Reutilizar variables creadas para múltiples visualizaciones: Variables binarias y recuentos permiten generar barras, pasteles y comparar segmentos fácilmente.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=4315" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:11:55)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Flujo final hacia modelado y siguientes pasos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Consolidación del dataset para entrenamiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Eliminación de columnas irrelevantes y consolidación de features: Columnas candidatas a eliminar: Name, Ticket, Cabin (por muchos nulos). Mantener columnas predictoras limpias y codificadas.</div>
+                  <div class="content-text">Verificación final de nulos y formatos: Asegurar que no queden valores nulos antes de entrenar. Revisar tipos y escalado necesario. Demostración práctica de eliminación (drop) de columnas en sesión, con pasos para verificar existencia y errores comunes al dropear.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=6182" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:43:02)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Consideraciones para el modelado y despliegue</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Preparación del dataset para algoritmos de clasificación: Normalización/estandarización si procede; encodings aplicados. Guardado del pipeline y del modelo para uso en otras máquinas.</div>
+                  <div class="content-text">Ética y comunicación de resultados: Revisar sesgos potenciales y documentar limitaciones del modelo. Presentar métricas y visualizaciones que soporten las decisiones de negocio.</div>
+                  <div class="content-text">Logística y continuity de la enseñanza: Plan para continuar la sesión suspendida por problemas de conexión en la siguiente clase. Recomendación de usar Colab combinado con Visual Studio Code para reproducibilidad y facilidad de edición.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=6961" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:56:01)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Cierre y comunicaciones finales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Problemas técnicos y decisiones de seguimiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Incidencias de conexión durante la clase afectaron la ejecución de código: Mensajes de error intermitentes al dropear columnas y al ejecutar celdas. Intentos de corregir desde Visual Studio y trasladar ejecución a Colab.</div>
+                  <div class="content-text">Acuerdo para posponer la continuación del modelado a la siguiente clase: Profesor verificará su conexión y enviará el código completo al grupo. Sugerencia de revisar la instalación de Visual Studio por parte de los alumnos para facilitar la integración.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=7202" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:00:02)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Despedida y tareas administrativas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Instrucciones finales y agradecimientos: Profesor agradece la paciencia y promete compartir el código y materiales. Solicitud de completar el formulario de asistencia que será compartido.</div>
+                  <div class="content-text">Canales de contacto y soporte: Indicación de números y vías de comunicación en pantalla para dudas sobre cursos o diplomados. Recordatorio de que la sesión fue cumplida y cierre formal de la clase.</div>
+                  <div class="content-text">Mensaje final: Agradecimientos a los asistentes y despedida con buenas noches. Notificación de que el grupo de la clase recibirá el material en minutos tras la sesión.</div>
+                  <a href="https://www.youtube.com/watch?v=EPy-fke8aj8&start=7648" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:07:28)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

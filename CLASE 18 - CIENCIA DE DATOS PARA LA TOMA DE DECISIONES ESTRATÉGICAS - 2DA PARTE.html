@@ -756,8 +756,480 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y propósito del dashboard</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Concepto y objetivo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">El dashboard debe profundizar en entornos competitivos dinámicos: Diseñado para reaccionar rápido y soportar toma de decisiones ejecutivas. Se usará simulación y modelos para escenarios estratégicos complejos.</div>
+                  <div class="content-text">Enfoque práctico de la clase: demostrar pipeline y código básico con pandas: Datos simulados inicialmente; luego aumentar grado de realismo. Preparación para usar herramientas más comerciales en futuras sesiones.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=6" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:00:06)</span> </a>
+                </div>
+              </div>
+            </div>
 
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Rol del dashboard en el pipeline de digitalización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">El dashboard se sitúa en la fase de toma de decisiones y orquestación: Integra captura, integración, almacenamiento y modelos de inferencia. Afecta cómo se consultan y analizan los datos; importancia de la visualización.</div>
+                  <div class="content-text">Objetivo final: automatizar el proceso para completar la digitalización: Incluir modelo de inferencia ML y Big Data para dinamizar el tablero. Evitar repetición manual de código; dejar visualizaciones y procesos automáticos.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=197" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:03:17)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Evolución histórica y características del Cuadro de Mando Integral</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Historia, herramientas y KPIs clásicos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Orígenes: dashboards estáticos (PowerPoint) y dinámicos con Excel y OPC/Kep Server: Excel podía conectarse a servidores OPC para lecturas en tiempo real de PLCs. Evolución hacia tableros más dinámicos y frecuentes actualizaciones.</div>
+                  <div class="content-text">Selección de KPIs como núcleo del diseño: KPIs deben ser útiles; riesgo de que se conviertan en fin y no en medio. Problemas culturales en su aplicación práctica (cumplimiento sin cuestionamiento).</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=698" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:11:38)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Las cuatro dimensiones del CMI aplicadas al dashboard</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Financiera: cómo nos ven los accionistas: Indicadores: retorno de inversión, rentabilidad, utilidad neta u operativa. Considerar también indicadores tributarios o regulatorios según contexto.</div>
+                  <div class="content-text">Clientes: percepción y experiencia del cliente: KPIs: NPS, tasa de reclamos, recompra, satisfacción.</div>
+                  <div class="content-text">Procesos: ejecución interna y operación: KPIs: eficiencia operativa, tiempos de entrega, mantenimiento, indicadores SCADA o de planta. Doble perspectiva: percepción cliente vs. medición interna de supervisores.</div>
+                  <div class="content-text">Aprendizaje y crecimiento: proyección y mejora futura: KPIs históricos y de evolución, capacitación y habilidades del personal.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=1144" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:19:04)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Dashboard 4.0: componentes tecnológicos y aplicaciones</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Requisitos tecnológicos para ser 4.0</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tres condiciones esenciales: tiempo real, Big Data y Machine Learning: Tiempo real: IoT o APIs para datos en vivo o casi en vivo. Big Data: capacidad para almacenar y procesar grandes volúmenes históricos. Machine Learning: modelos de inferencia para procesar y predecir rápidamente.</div>
+                  <div class="content-text">Implementación en la nube recomendada: Escalabilidad y acceso a potencia para entrenamiento y despliegue de modelos. Alternativa: servidores propios si la empresa invierte.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=1580" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:26:20)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Integración avanzada: RPA, agentes IA y automatización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">RPA como complemento para automatizar tareas repetitivas y retroalimentar la máquina: Beneficio: completa procesos y ahorra trabajo operativo. Riesgos: diseño inicial imperfecto puede ocultar problemas de datos.</div>
+                  <div class="content-text">Agentes IA y aprendizaje robótico para que el sistema aprenda del operador: Posibilidad de cerrar el ciclo: dashboard → acción humana → aprendizaje automático. Futuro: alertas y acciones automatizadas más precisas.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=424" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:07:04)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Diseño práctico y ejemplo aplicado al retail</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Metodología de diseño y fases recomendadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Empezar definiendo qué quiere la empresa; esto determina ejes estratégicos y KPIs: Preguntas guía: ¿cómo nos ven accionistas, clientes, procesos y aprendizaje? Elegir KPIs alineados con objetivos; priorizar utilidad sobre estética.</div>
+                  <div class="content-text">Enfoque por fases (MVP): recolección básica → ML predictivo → automatización y semáforos: Validar KPIs antes de automatizar o replicar dashboards existentes. Si ya existe un dashboard bien pensado, se puede migrar; si no, diseñar desde cero.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=2734" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:45:34)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Ejemplo práctico: CMI Retail simulado y KPIs seleccionados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dataset y cuaderno en Google Colab preparados para simulación: Variables simuladas: tiendas A-D, margen de utilidad, tiempo de entrega, NPS, capacitación. Uso de pandas y bibliotecas de visualización para construir el tablero.</div>
+                  <div class="content-text">Relación entre indicadores y decisiones operativas: Ejemplo: aumentar capacitación puede mejorar NPS pero aumentar tiempos de entrega a corto plazo. Simulación y modelado permiten visualizar trade-offs y tomar decisiones (p. ej. modular mantenimiento vs. entrega).</div>
+                  <div class="content-text">Alertas inteligentes y aplicaciones concretas: Mantenimiento predictivo: detección de anomalías en sensores y alertas tempranas. Comercial: alertas de pérdida de clientes y análisis de sentimiento en redes para prever comportamientos.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=3055" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:50:55)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Visualización, análisis descriptivo y gráficos aplicados</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Inspección de datos y estadística descriptiva</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Primer vistazo con análisis descriptivo (df.describe): Promedio, mínimos, cuartiles, desviación estándar y máximos por indicador. Permite identificar tiendas por encima o debajo de promedios (ej. margen entre 20 y 39, promedio 29).</div>
+                  <div class="content-text">Interpretación de indicadores y direccionalidad: Definir si cada KPI debe maximizarse o minimizarse (ej. margen y capacitación maximizar; tiempo de entrega minimizar). Tener claro el objetivo condiciona el tipo de visualización a usar.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=3677" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:01:17)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Tipos de gráficos y su aplicabilidad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Gráficos temporales y de barras para tendencias y comparaciones por tienda: Líneas para series históricas por tienda; barras para comparar el momento actual.</div>
+                  <div class="content-text">Gráficos compuestos para comparar múltiples KPIs: Radar/“telaraña” para ver promedios normalizados por tienda y múltiples KPIs en una sola vista. Requiere normalización 0–1 para comparar KPIs con diferentes escalas. Adecuado para pocos KPIs (p. ej. 4); se vuelve difícil con muchos KPIs. Boxplots como alternativa para mostrar media, mediana, rango y outliers. Útil cuando la normalización o lectura del radar no es clara.</div>
+                  <div class="content-text">Recomendaciones de diseño: Elegir visualizaciones dinámicas y que muestren histórico; evitar sobrecargar con demasiados KPIs en un solo gráfico. Considerar estilo y diseño (styling) como medio para mejorar comprensión; usar guías clásicas de visualización.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=3739" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:02:19)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Agrupación, normalización y vistas resumen</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Agrupación de KPIs y normalización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Agrupar KPIs por tienda y calcular promedios históricos para comparar tiendas: Normalizar columnas restando mínimo y dividiendo por (máximo - mínimo) para escala 0–1. Normalización necesaria para radar o comparaciones multivariables.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=3872" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:04:32)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Gráficos resumen y limitaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso del gráfico radar como vista única para comparar tiendas en margen, NPS, tiempo de entrega y capacitación: Aplicable para ver diferencias de forma rápida; interpretar área y colores. Limitaciones: difícil de leer con muchos KPIs o problemas de normalización; tamaño de tienda puede sesgar interpretación.</div>
+                  <div class="content-text">Alternativa: conjunto de boxplots o múltiples gráficos comparativos: Cuatro boxplots muestran media, mediana, mínimos y máximos de forma clara. Mejor para usuarios no familiarizados con radares.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=3975" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:06:15)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Simulación estratégica y escenarios</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Dashboard como simulador y máquina del tiempo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">El dashboard digital permite simular estrategias alternativas y comparar resultados prospectivos: Usarlo para proyectar hacia adelante o atrás, acelerar o ralentizar el tiempo, y comparar estrategias. Permite evaluar consecuencias de decisiones sin riesgo real (simuladores tipo aviación/carreras).</div>
+                  <div class="content-text">Requisitos para simulación estratégica: Decisiones viables y metas medibles integradas en KPIs del dashboard. Capacidad de crear y comparar escenarios manualmente o mediante código; guardar resultados para comparación.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=4815" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:20:15)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Modelos predictivos y análisis de sensibilidad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Necesidad de incorporar un modelo predictivo en el dashboard: Puede ser desde regresión simple hasta ML/Deep Learning según complejidad y datos.</div>
+                  <div class="content-text">Análisis de sensibilidad para evaluar escenarios (optimista, pesimista, realista): Ambos componentes (modelo predictivo y análisis de sensibilidad) son esenciales. Monte Carlo y métodos clásicos siguen siendo útiles junto a ML.</div>
+                  <div class="content-text">Selección de técnica según naturaleza del problema: Modelos determinísticos → algoritmos de optimización (genéticos, grid search). Modelos estocásticos → Monte Carlo para evaluar distribuciones de resultados.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=5251" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:27:31)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Aplicaciones prácticas de simulación y ejemplos financieros</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Casos de uso y testing de impacto</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Evaluación de estrategias de precios, lanzamientos y combinaciones de productos: Ejemplo: optimizar combinaciones y precios de paquetes de bebidas mediante pruebas y modelos multivariables.</div>
+                  <div class="content-text">Evaluación de fusiones y adquisiciones, expansión y proyectos de inversión: Incorporar sinergias operativas, riesgos legales y costos ocultos en la simulación. Riesgo de decisiones basadas en intuición sin datos; importancia de análisis riguroso.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=5580" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:33:00)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Monte Carlo y ejercicio orientado a finanzas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Simulación de rentabilidad bajo distintos portafolios (bonos, acciones, cripto): Dataset histórico simulado con media y desviación estándar por activo. Monte Carlo con 1,000 escenarios de 12 meses usando distribuciones normales. Métricas de comparación: rentabilidad esperada, riesgo (volatilidad) y probabilidad de pérdida.</div>
+                  <div class="content-text">Visualización de resultados en dashboard: Histogramas de retornos simulados, boxplots comparativos y cálculo de probabilidad de pérdida por activo. Mostrar en una sola vista para apoyar decisiones de asignación de activos.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=6084" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:41:24)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Principios de integridad y riesgos del análisis</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Precauciones metodológicas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Riesgo de manipular datos para confirmar hipótesis propias: Importancia de honestidad en el análisis y de basar decisiones en datos reales y procesos bien construidos.</div>
+                  <div class="content-text">Validación del pipeline de datos: Garantizar adquisición, procesamiento e inferencia correctos antes de confiar en simulaciones. Un pipeline defectuoso produce simulaciones engañosas.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=5525" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:32:05)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Extensión a riesgos macro y adaptación de modelos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Incorporar riesgos macro (dólar, petróleo, inflación, regulación) en escenarios para planificación financiera robusta: Modelos deben actualizarse con rapidez ante eventos atípicos; combinar modelos clásicos y ML según convenga.</div>
+                  <div class="content-text">KPI emergente: costo de no retención y otros indicadores novedosos: Explorar y probar nuevos KPIs para medir impactos no evidentes en la operación o finanzas.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=5873" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:37:53)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Herramientas, ejercicios futuros y casos sectoriales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Herramientas y estilo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de Python/Colab y ORANGE para casos prácticos: ORANGE como alternativa visual para mostrar flujo y modelos; Colab para código reproducible.</div>
+                  <div class="content-text">Importancia del styling y guías clásicas de visualización: Presentación y diseño afectan la comprensión; recomienda lectura de textos clásicos de visualización.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=6377" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:46:17)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Casos sectoriales y próximos ejercicios</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Sectores a desarrollar en próximas clases: retail e-commerce, sector financiero, recursos humanos, manufactura y logística: Cada caso con especificidad práctica (ej. mantenimiento predictivo para manufactura/minas).</div>
+                  <div class="content-text">Ejercicio planeado: simulación de portafolios (finanzas) y caso principal más realista en Python/Colab: Casos adicionales: velocidad de abandono de clientes, rotura de stock, scoring crediticio, mantenimiento predictivo.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=6681" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:51:21)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.3</span>
+                  <span class="subsection-title">Organización y seguimiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Envío de material, formularios de asistencia y grupo directo de aceleración de la sesión: Invitación a los alumnos para pensar en aplicación sectorial antes de la siguiente clase.</div>
+                  <div class="content-text">Próxima sesión: mayor especificidad por sector y más tiempo para desarrollar ejercicios prácticos: Incorporación de feedback de alumnos y desarrollo de casos más realistas y completos.</div>
+                  <a href="https://www.youtube.com/watch?v=LqVbnKN6Ar8&start=6840" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:54:00)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">
         <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/LOGO%20BLANCO%20CANVA-mIKMypQ452RzmXVMUadb6mnvPaejXD.png" alt="EDUMIN Logo" class="footer-logo" />

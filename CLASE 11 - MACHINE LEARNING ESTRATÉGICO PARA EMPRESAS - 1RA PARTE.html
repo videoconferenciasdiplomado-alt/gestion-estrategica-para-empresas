@@ -756,7 +756,610 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Preprocesamiento y análisis exploratorio</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Presentación y lectura del CSV</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Inicio de la clase y carga del dataset Titanic desde un CSV: Comentario de que parte de la exploración no se escuchará. Se muestra el proceso inicial de análisis de datos.</div>
+                  <div class="content-text">Preparación inicial del dataset: Sustitución de valores: 0 para no sobrevivientes. Clasificación por género y edad (menores de edad, mujeres). Imputación de datos y eliminación de columnas no útiles.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=91" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:01:31)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Limpieza de datos y estructura del DataFrame</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Revisión de nulos y verificación de columnas: Columna Edad sin nulos tras imputación. Eliminación de columnas irrelevantes mediante drop.</div>
+                  <div class="content-text">Concepto de drop y inplace: drop genera copia a menos que inplace=True. Importancia de sobreescribir la tabla cuando se limpia.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=138" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:02:18)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.3</span>
+                  <span class="subsection-title">Variables numéricas y categóricas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Identificación de estructuras numéricas (floats) y categóricas: Validación de tipos para modelado.</div>
+                  <div class="content-text">Relación entre preprocesamiento y modelos predictivos: Necesidad de preparar la data antes de aplicar modelos estadísticos.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=196" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:03:16)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Selección de variables usando correlación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Concepto de correlación y ejemplos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Definición de correlación entre variables: Ejemplo: metros cuadrados vs precio de casa (correlación positiva). Rango de correlación entre -1 y 1, con 0 sin relación.</div>
+                  <div class="content-text">Tipos de correlación y su interpretación: Positiva: ambas variables aumentan. Negativa: una aumenta mientras la otra disminuye. Cercanía a 0 implica poca o nula influencia.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=417" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:06:57)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Aplicación práctica al dataset Titanic</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Cálculo y visualización de la matriz de correlación (heatmap): Uso de función corr() para obtener correlaciones. Lectura del mapa identificando el target 'Survive'.</div>
+                  <div class="content-text">Interpretación de correlaciones entre columnas: PassengerId correlaciona ~0 con Survive → descartada. Pclass ~0.33 con Survive; Sex tiene correlación negativa fuerte (~-0.54). Otras columnas: SibSp, Parch, Fare con valores bajos/moderados.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=970" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:16:10)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.3</span>
+                  <span class="subsection-title">Elección de umbrales y estadísticos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estadístico por defecto: Pearson (requiere distribución normal): Explicación breve de distribución normal y la "campana". Relevancia de verificar normalidad para usar Pearson.</div>
+                  <div class="content-text">Alternativa: Spearman para datos no normales: Puede mejorar pequeñas correlaciones en datos no gaussianos.</div>
+                  <div class="content-text">Umbral práctico en el ejercicio: Se propone conservar variables con correlación ≥ 0.10. En entornos laborales, umbrales más altos (p. ej. 0.60–0.75) según volumen de datos.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=1312" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:21:52)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Reducción final de variables y entrada al modelado</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Resultado del filtrado y variables predictoras</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Reducción de columnas tras preprocesado: Se pasó de ~12–15 columnas iniciales a 8, y luego a 4 predictoras + target.</div>
+                  <div class="content-text">Variables finales seleccionadas: Predictoras: Pclass, Parch, Fare, Sex (codificada). Target: Survive. Eliminadas: PassengerId y columnas con correlación cercana a 0.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=2019" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:33:39)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">División de datos: X, y y partición train/test</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Separación de atributos y target: X: dataframe con variables predictoras (891 filas, 4 columnas). y (idata): columna Survive (891 filas, 1 columna).</div>
+                  <div class="content-text">Propósito de la división: Preparar para entrenamiento y evaluación del modelo supervisado (regresión logística).</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=2195" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:36:35)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.3</span>
+                  <span class="subsection-title">Motivación para dividir en entrenamiento y prueba</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Evitar overfitting: no entrenar con el 100% de los datos: Si el modelo memoriza la data, fallará con datos nuevos.</div>
+                  <div class="content-text">Reglas prácticas para porcentajes: Recomendación común: mayor % para entrenamiento, menor para validación. Ejemplos: 80% train / 20% test; alternativas 70/30, 67/33 según contexto.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=2520" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:42:00)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.4</span>
+                  <span class="subsection-title">Implementación técnica de train/test split</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de train_test_split de scikit-learn: Importar la función y aplicarla sobre X e y.</div>
+                  <div class="content-text">Parámetros clave de la función: test_size: porcentaje para validación (p. ej. 0.20). random_state: semilla para reproducibilidad (a menudo se usa el año).</div>
+                  <div class="content-text">Resultado: cuatro variables: X_train, X_test, y_train, y_test con proporciones acordadas en filas y columnas.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=3445" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:57:25)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Entrenamiento del modelo y generación de predicciones</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Aleatoriedad y semilla (random_state)</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Selección aleatoria de filas para train/test: La partición debe hacerse al azar para evitar sesgos por orden de filas.</div>
+                  <div class="content-text">Función del random_state: Fija la selección aleatoria para obtener las mismas particiones en ejecuciones futuras. Útil cuando se reinicia el entorno (p. ej. Google Colab) y se desea reproducibilidad. Cualquier número sirve; práctica común: usar el año como semilla.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=3618" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:18)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Creación y entrenamiento del modelo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Importar la clase de regresión logística de scikit-learn: No se "crea" la regresión desde cero; se instancia la clase ya implementada.</div>
+                  <div class="content-text">Instanciación del modelo y fit: model = LogisticRegression() crea un objeto que contiene la clase. model.fit(X_train, y_train) entrena usando los datos de entrenamiento. La función fit recibe X_train (712 filas, 4 columnas con 80% de los datos) y y_train.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=3834" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:03:54)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Predicciones y estructura de salidas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Generación de predicciones con model.predict(X_test): Resultado: array de unos y ceros que indican supervivencia.</div>
+                  <div class="content-text">Contexto de uso: X_test contiene el 20% restante con las mismas 4 columnas. Las predicciones comparan si la persona sobrevive o fallece según el modelo.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=4075" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:07:55)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Evaluación de modelos: métricas y matriz de confusión</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Matriz de confusión y clasificación de errores</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tipos de resultados en la matriz: Verdadero positivo: predicho positivo y es positivo. Falso positivo: predicho positivo, realidad negativa. Verdadero negativo: predicho negativo y es negativo. Falso negativo: predicho negativo, pero en realidad es positivo.</div>
+                  <div class="content-text">Uso práctico: Comparar predicción vs realidad fila a fila para obtener la matriz.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=4882" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:21:22)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Métricas: accuracy, precision, recall, F1-score</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Accuracy: Calcula (total verdaderos positivos + verdaderos negativos) / total general. Métrica general de acierto global.</div>
+                  <div class="content-text">Precision: Verdaderos positivos / (verdaderos positivos + falsos positivos). Indica cuán fiables son las predicciones positivas.</div>
+                  <div class="content-text">Recall: Verdaderos positivos / (verdaderos positivos + falsos negativos). Mide la capacidad de detectar positivos reales.</div>
+                  <div class="content-text">F1-score: Media armónica entre precision y recall. Útil cuando se busca balance entre precision y recall.</div>
+                  <div class="content-text">Interpretación y práctica: Se suelen usar accuracy y F1-score en conjunto. Ejemplo en clase: Accuracy ~78%, F1-score ~70% — valores aceptables para ejercicio práctico. Grandes discrepancias entre métricas (p. ej. Accuracy alto y F1 muy bajo) alertan problemas en el modelo.</div>
+                  <div class="content-text">Umbrales en producción: En empresas, los umbrales dependen del COE o área de analítica; por ejemplo, exigir >89% para modelos críticos. En ejercicios educativos, se acepta ~70% como objetivo razonable.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=4968" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:22:48)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.3</span>
+                  <span class="subsection-title">Implementación de métricas con scikit-learn</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Importar funciones desde sklearn.metrics: accuracy_score, f1_score entre otras.</div>
+                  <div class="content-text">Comparación de datos: accuracy = accuracy_score(y_test, predictions). f1 = f1_score(y_test, predictions).</div>
+                  <div class="content-text">Interpretación de resultados impresos: Evaluar ambos valores y considerar la naturaleza del problema y el balance de clases.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=5191" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:26:31)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Despliegue del modelo y creación de reportes web</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Guardado y serialización del modelo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de joblib para exportar el modelo entrenado: joblib.dump(model, 'modelo.pkl') guarda el modelo en formato .pkl. Recomienda guardar siempre en .pkl para facilitar carga posterior.</div>
+                  <div class="content-text">Ventaja: Permite reutilizar el modelo sin reentrenarlo y facilitar su despliegue.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=5553" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:32:33)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Creación de una aplicación simple con Streamlit</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Streamlit como herramienta para desplegar modelos: Framework en Python orientado a crear aplicaciones web interactivas con pocas líneas.</div>
+                  <div class="content-text">Elementos de la app para Titanic: Título: Predicciones Titanic. Widgets de entrada: selección de clase (1,2,3), número de padres/hijos, fare, género. Procesado de inputs y creación del DataFrame de entrada. Botón para ejecutar la predicción y mostrar resultado (sobrevive/no sobrevive).</div>
+                  <div class="content-text">Flujo técnico: Cargar modelo .pkl con joblib.load. Convertir inputs a la misma estructura usada en model.fit. Mostrar resultados e interacción visual sencilla.</div>
+                  <div class="content-text">Aplicabilidad laboral: En muchas empresas se entrega el modelo como una app web (Streamlit u otra), o se entrega código según la preferencia del cliente. Roles: científicos de datos crean el modelo; ingenieros de ML despliegan en producción (contenedores, servidores, Docker).</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=5778" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:36:18)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Conceptos avanzados y tipos de modelos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Clasificación supervisada vs no supervisada</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Supervisado: Aprende con datos etiquetados (p. ej. spam/no spam, churn sí/no). Objetivo: asignar etiquetas correctas a nuevas observaciones.</div>
+                  <div class="content-text">No supervisado (clustering): Descubre patrones y grupos sin etiquetas predefinidas. Uso común en segmentación de clientes y análisis de comportamiento.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=6327" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:45:27)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Algoritmos de clasificación comunes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Máquinas de vectores de soporte (SVM): Útiles para fronteras claras y pueden usar kernels para no linealidad.</div>
+                  <div class="content-text">Árboles y ensemble (Random Forest): Construyen múltiples árboles y combinan resultados por votación para mejorar robustez.</div>
+                  <div class="content-text">K-Nearest Neighbors (KNN): Clasifica según las etiquetas de los vecinos más cercanos.</div>
+                  <div class="content-text">Redes neuronales y regresión logística: Regresión logística como punto de partida común en empresas. Redes y otros modelos según complejidad del problema.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=6493" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:48:13)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Aplicaciones empresariales, buenas prácticas y recomendaciones de carrera</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Casos de uso empresarial</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aplicaciones típicas de clasificación: Detección de fraude en transacciones. Aprobación de créditos. Churn prediction (abandono de clientes). Clasificación de sentimiento en comentarios.</div>
+                  <div class="content-text">Aplicaciones de clustering: Segmentación de mercado, personalización de campañas, análisis de comportamiento de usuarios. Ejemplo práctico en redes sociales: compra y venta de datos para segmentar audiencias políticas y dirigir mensajes específicos.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=6442" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:47:22)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Buenas prácticas y consideraciones de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Volumen y calidad de datos impactan la performance: Ejercicio con CSV pequeño puede dar métricas moderadas; en producción se usan datasets mucho mayores (MB a TB).</div>
+                  <div class="content-text">Elección de herramientas y plataformas: Cambios en herramientas (Cloudera, Databricks, Hadoop, Spark) no cambian la lógica del pipeline, pero sí la implementación y despliegue.</div>
+                  <div class="content-text">Recomendaciones profesionales: Prepararse para distintos roles: data scientist, data engineer, ML engineer. Aprender despliegue y herramientas de nube facilita inserción laboral. Probar distintos ejemplos y practicar con notebooks y apps interactivas.</div>
+                  <div class="content-text">Consejos sectoriales: En banca predominan modelos supervisados (regresión logística) para scoring, fraude y consumo. En marketing predominan técnicas no supervisadas (clustering) para segmentación y campañas. Trabajar en banca puede ofrecer mayor disponibilidad de datos y oportunidades de aprendizaje por rotación de personal.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=5483" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:31:23)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.3</span>
+                  <span class="subsection-title">Recursos, herramientas y aprendizaje continuo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Libros y materiales recomendados: Recomendaciones de lecturas en Python, RPA y Big Data.</div>
+                  <div class="content-text">Herramientas técnicas mencionadas: Google Colab para desarrollo, Visual Studio Code para entornos locales. joblib para serializar modelos, Streamlit para aplicaciones rápidas.</div>
+                  <div class="content-text">Consejos de carrera: Experimentar con distintos proyectos, evitar demasiados trabajos simultáneos, especializarse según interés (modelo vs despliegue).</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=4306" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:11:46)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Clustering: algoritmos, visualización y ejemplos prácticos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Uso de clustering en marketing y política</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejemplo real de uso de datos comprados para segmentación política: Compra de datos y posterior microsegmentación para publicar mensajes que refuercen prejuicios o preferencias. Clustering permite agrupar según patrones socioeconómicos y socioculturales para dirigir campañas.</div>
+                  <div class="content-text">Ética y responsabilidad: Riesgos de manipulación y la necesidad de considerar límites y regulación al usar datos personales.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=7214" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:14)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Algoritmos de clustering: K-Means y DBSCAN</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">K-Means: Usuario especifica número de clústeres. Inicia con centroides y asigna puntos al centroide más cercano. Recalcula centroides iterativamente hasta convergencia. Óptimo cuando clústeres son aproximadamente esféricos y con distribución similar.</div>
+                  <div class="content-text">DBSCAN: Basado en densidad; no requiere número de clústeres a priori. Detecta clústeres de forma arbitraria y outliers explícitos. Requiere parámetros como epsilon y mínimo de puntos para definir densidad. Útil para detectar formas no esféricas (p. ej. media luna) y outliers.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=7646" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:07:26)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.3</span>
+                  <span class="subsection-title">Visualización, escalabilidad y práctica en Colab</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Visualización: Ilustra separación entre clústeres y permite identificar outliers y formas de grupos. Widgets interactivos en Colab/Streamlit ayudan a ajustar número de clústeres y ver resultados dinámicamente.</div>
+                  <div class="content-text">Escalabilidad y eficiencia: K-Means suele ser más eficiente en grandes volúmenes y alta dimensión; DBSCAN puede ser costoso según densidad y distribución. Selección del algoritmo depende de la forma de los clústeres, densidad y tamaño de datos.</div>
+                  <div class="content-text">Práctica y reproducibilidad: Uso de semilla (random_state) para reproducir resultados de K-Means. Ejercicios propuestos en Colab permiten modificar parámetros y observar efectos en agrupamientos.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=7831" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:10:31)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Ejercicios, prácticas y tareas para la siguiente clase</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Prácticas asignadas y datasets recomendados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejercicio Telcom para churn prediction: Data similar a la de telecomunicaciones para modelar propensión a fuga de clientes. Seguir el flujo del ejercicio Titanic para preprocesar, seleccionar variables, entrenar y evaluar un modelo de regresión logística.</div>
+                  <div class="content-text">Práctica adicional de clustering: En la siguiente clase se mostrará código de K-Means (camins) y ejemplos reales para reforzar teoría.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=8212" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:16:52)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Orientación final y cierre de la sesión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Organización y comunicación: Compartir materiales y formulario de asistencia en el grupo de la clase. Disponibilidad del profesor para dudas y contacto mediante números en pantalla.</div>
+                  <div class="content-text">Cierre y próximos pasos: Compromiso de continuar con ejemplos prácticos de clustering en la siguiente clase. Recordatorio de practicar el ejercicio enviado y utilizar los recursos compartidos para afianzar conceptos.</div>
+                  <a href="https://www.youtube.com/watch?v=FJxL3UqJg94&start=8305" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:18:25)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

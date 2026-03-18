@@ -756,7 +756,519 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y fundamentos del aprendizaje automático</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Interacción en clase y dinámica</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Formas de participar: levantar la mano, activar micrófono o usar chat: El profesor estará pendiente de preguntas por cualquiera de esos medios.</div>
+                  <div class="content-text">Inicio de la clase y objetivo general: Se comparte pantalla y se hará un repaso rápido para introducir TensorFlow en predicciones.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=162" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:02:42)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Supervisado vs No supervisado y recomendación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Clasificación como aprendizaje supervisado con datos etiquetados: Ejemplo: banco entrenando con histórico de préstamos (atributos como edad, ingresos) y etiqueta (aprobado/rechazado).</div>
+                  <div class="content-text">Clustering como aprendizaje no supervisado para descubrir patrones sin etiquetas: Ejemplo: agrupar clientes según comportamiento de compra sin categorías previas.</div>
+                  <div class="content-text">Sistemas de recomendación mezclan ambos enfoques: Usan datos de usuario (supervisado) y similitud entre ítems/productos (no supervisado).</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=252" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:04:12)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Algoritmos de clasificación, métricas y selección de modelos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Tipos de algoritmos y ejemplos aplicados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Regresión logística: probabilidad mediante función sigmoide y optimización por máxima verosimilitud o cross-entropy: Aplicación típica en medicina para clasificar tumores benignos vs malignos.</div>
+                  <div class="content-text">Árboles de decisión: secuencia de preguntas que maximizan ganancia de información en cada nodo: Uso en marketing y segmentación por reglas simples interpretables.</div>
+                  <div class="content-text">Random Forest: conjunto de árboles entrenados con bootstrap y selección aleatoria de variables: Reduce sobreajuste respecto a un solo árbol; robusto para scoring crediticio.</div>
+                  <div class="content-text">Máquinas de vectores de soporte (SVM): maximizar margen entre clases, kernels para datos no lineales: Adecuadas en alta dimensión, pero lentas con grandes volúmenes.</div>
+                  <div class="content-text">Redes neuronales: capas de nodos que captan patrones no lineales complejos: Requieren grandes cantidades de datos y potencia de cómputo; usadas en diagnóstico por imagen y reconocimiento facial.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=465" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:07:45)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Evaluación y trade-offs</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Métricas: accuracy, precision, recall, F1-score y su interpretación según coste de errores: Ejemplo: en riesgo crediticio prefieren alto recall para capturar clientes riesgosos aunque baje precision.</div>
+                  <div class="content-text">Elección del algoritmo depende de tamaño de datos, necesidad de interpretabilidad, tiempo de entrenamiento y precisión deseada: Considerar sobreajuste y escalabilidad en entornos empresariales.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=514" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:08:34)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Clasificación práctica y conceptos de clustering</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Preparación y ejecución de modelos clásicos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Librerías usadas: NumPy, sklearn (train_test_split, KNeighborsClassifier), métricas (accuracy_score, classification_report): Carga del dataset Iris, observación de shape y balance de clases.</div>
+                  <div class="content-text">Preprocesamiento necesario para datos reales: Imputación, normalización y tratamiento de desbalance antes de entrenar modelos.</div>
+                  <div class="content-text">Uso de características (ancho y largo de pétalo) para predecir especie: Visualización y explicación práctica del ajuste y evaluación del modelo.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=963" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:16:03)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">K-means, DBSCAN y jerárquico</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">K-means: selección de k centroides, asignación por cercanía y recalculo iterativo hasta convergencia: Pros: rápido y fácil; Contras: asume formas convexas y no detecta ruido.</div>
+                  <div class="content-text">DBSCAN: clustering por densidad usando EPS y minPts; distingue core, border y noise points: Aplicación en detección de anomalías como fraudes bancarios (puntos aislados considerados ruido).</div>
+                  <div class="content-text">Clustering jerárquico: cada punto inicia como su propio cluster y se fusionan iterativamente: Útil para explorar estructuras en forma de árbol invertido.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=1187" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:19:47)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Aplicaciones de clustering y sistemas de recomendación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Aplicaciones empresariales y ejemplos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso en supermercados para agrupar productos por compra conjunta y diseñar campañas específicas: Visualización de clústeres y centroides en 2D para interpretación.</div>
+                  <div class="content-text">En banca para detectar patrones de fraude agrupando transacciones normales y aislando anomalías: Ajuste del número de clusters y evaluación con métricas como "elbow" o silhouette.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=1556" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:25:56)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Tipos: filtrado colaborativo, basado en ítems y contenido</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Filtrado colaborativo basado en usuarios: usuarios con valoraciones similares reciben recomendaciones mutuas: Ejemplo: si A y B valoran películas X e Y de forma similar y B valora Z, sugerir Z a A.</div>
+                  <div class="content-text">Filtrado colaborativo basado en ítems: recomendar ítems similares según comportamiento conjunto de usuarios: Ventaja: escala mejor que por usuarios; desventaja: requiere mucha data.</div>
+                  <div class="content-text">Recomendación basada en contenido: usa metadatos (género, director, reparto) para sugerir ítems similares: Limitación: poca diversidad de recomendaciones.</div>
+                  <div class="content-text">Sistemas híbridos (ej. Netflix): combinan contenido y filtrado colaborativo para mayor robustez y precisión: Incremento de complejidad técnica y necesidad de equipos más grandes.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=1898" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:31:38)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Implementación de recomendadores y buenas prácticas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Transformación y métricas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Conversión de tablas de usuario-ítem a matrices dispersas y cálculo de similitudes optimizadas: Herramientas en C para acelerar cálculos en sistemas reales con millones de filas.</div>
+                  <div class="content-text">Interacción y prueba con widgets y visualizaciones para ajustar valoraciones: Métricas comerciales: lift en e-commerce, incremento en ticket promedio y consumo en streaming.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=2215" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:36:55)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Consejos para aprendizaje y despliegue</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Para principiantes: entender la lógica de cada método con datos pequeños y métricas simples (accuracy, precision, recall): Practicar con datasets en Kaggle como Titanic e Iris para consolidar conceptos.</div>
+                  <div class="content-text">Para avanzados: profundizar en selección de hiperparámetros (k en KNN, k-means), métricas más robustas y escalabilidad: Vincular resultados de modelos a métricas de negocio (ahorro por reducción de churn, incremento de ticket por recomendador).</div>
+                  <div class="content-text">Evitar sobreajuste y priorizar comprensión de limitaciones del modelo sobre seguir modas de algoritmos: Usar pipelines escalables y herramientas de monitorización en producción (TensorBoard, TensorFlow Serving).</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=2324" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:38:44)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Introducción y casos de uso de TensorFlow y Keras</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">¿Qué es y para qué sirve?</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">TensorFlow como framework open source creado por Google para construir y entrenar redes neuronales: Compatible con Python y pensado para prototipado y despliegue en producción (móviles, servidores, navegadores).</div>
+                  <div class="content-text">Keras como API de alto nivel que simplifica definición y entrenamiento de modelos: Facilita pipelines de datos, capas de preprocesamiento, callbacks y monitorización con TensorBoard.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=2501" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:41:41)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Visión por computador y despliegue</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Clasificación de imágenes (ej. perros vs gatos), detección de objetos y CAPTCHA: Requiere normalización de píxeles, batching, aumentos de datos y división entreno/prueba.</div>
+                  <div class="content-text">Ventajas: API sencilla, multiplataforma, escalabilidad y soporte para modelos preentrenados (TensorFlow Hub): Desventaja: curva de aprendizaje pronunciada y ecosistema amplio que puede resultar complejo para novatos.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=2605" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:43:25)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Flujo práctico con imágenes y proyecto perros/gatos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Preparación de datos y preprocesamiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Organización de carpetas en entrenamiento y validación, subida de imágenes descomprimidas a Drive para uso en Colab: Mantener estructura y nombres consistentes para evitar errores de carga.</div>
+                  <div class="content-text">Lectura y procesamiento con librerías: OS, cv2, NumPy, pickle, tqdm y drive.mount: cv2 para leer y redimensionar imágenes; pickle para serializar matrices; tqdm para barras de progreso.</div>
+                  <div class="content-text">Normalización y conversión a escala de grises; resize a 50x50 como compromiso entre velocidad y calidad: Explicación de por qué un tamaño uniforme y escala de grises facilitan el entrenamiento y reducen dimensionalidad.</div>
+                  <div class="content-text">Creación de dataset codificado y balanceado con etiquetas (0/1) para perro/gato: Pipeline de funciones para lectura, compresión, normalización y serialización que alimentan el entrenamiento.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=3214" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:53:34)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Proceso detallado de preparación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Lectura foto por foto, etiquetado 0=gato, 1=perro, recorte al mismo tamaño, mezclado aleatorio para evitar sesgo y guardado con pickle</div>
+                  <div class="content-text">Pickle como contenedor PKL que serializa X (imágenes) e Y (etiquetas) para reproducibilidad y evitar relecturas del disco</div>
+                  <div class="content-text">Reducción de dimensiones: por ejemplo de 7500 a 2500 por imagen al convertir a escala de grises y resize</div>
+                  <div class="content-text">Normalización dividiendo por 255 para valores en [0,1], mejora estabilidad del gradiente y evita explosiones/vanishing gradients</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=3214" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:53:34)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Construcción, entrenamiento y evaluación del modelo con imágenes</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Construcción y entrenamiento del modelo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Definición de la red neuronal en Keras y entrenamiento con batches y épocas: Uso de batch size (ej. 32) y número de epochs; mini-batches para estabilidad y monitorización del fitting.</div>
+                  <div class="content-text">Monitorización del entrenamiento con métricas y gráficos: Registro de loss y accuracy en entrenamiento y validación; uso de callbacks para logging en TensorBoard.</div>
+                  <div class="content-text">Serialización y guardado del modelo entrenado en formato H5: H5 guarda arquitectura, pesos, optimizadores y el historial de entrenamiento; permite reusar sin reentrenar al cerrar Colab.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=4192" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:09:52)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Evaluación y pruebas con imágenes nuevas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Evaluación objetiva en conjunto de validación para verificar generalización: Medición de accuracy; revisión de casos confusos y ajuste de umbrales de decisión (por ejemplo <=0.4 gato, >=0.6 perro).</div>
+                  <div class="content-text">Pipeline para subir imagen de usuario y clasificación en tiempo real: Conversión a BN, resize, normalización y reshape para que el modelo prediga; manejo de incertidumbre y decisiones adicionales cuando la confidence es baja.</div>
+                  <div class="content-text">Ejemplos de la clase: pruebas con imágenes fuera de distribución (capibara, elefante, pollo) y análisis de errores: Errores debidos a datos insuficientes o sesgos en el dataset; la solución pasa por más imágenes y mejor representatividad.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=4262" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:11:02)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Visualización, TensorBoard y explicación de resultados</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Monitorización en tiempo real y diagnóstico</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">TensorBoard permite ver gráficamente el progreso del entrenamiento como si "ver subirse un pastel en el horno": Visualiza métricas, loss, accuracy, histogramas de pesos y logs generados durante el entrenamiento.</div>
+                  <div class="content-text">Beneficios: diagnóstico de sobreajuste, puntos de estancamiento y benchmarking entre sesiones: Facilita experimentación distribuida y comparación entre runs en Colab sin depender del terminal local.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=4860" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:21:00)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Interpretabilidad y aplicaciones prácticas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Posibilidad de generar mapas de calor (heatmaps) para ver qué partes de la imagen usa el modelo al predecir: Aplicable a marketing para detectar qué elementos de un post atraen más la atención del usuario.</div>
+                  <div class="content-text">Uso empresarial: proyectos con marketing para optimizar call to action y diseño de imágenes según patrones visuales detectados por ML: Proyectos reales mencionados: análisis de interacción en publicaciones y detección de patrones que mejoran conversión.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=6015" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:40:15)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Consideraciones finales sobre datos, rendimiento y despliegue</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Datos y mejora del modelo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Más datos y diversidad aumentan la eficacia del modelo; datasets pequeños limitan rendimiento (ej. accuracy ~64%): Recolectar más fotos y clases, balancear posiciones y poses para reducir errores en ejemplos reales.</div>
+                  <div class="content-text">Ejemplos: modelos que confunden animales inusuales debido a falta de ejemplos representativos: Solución: aumentar y diversificar dataset, aplicar augmentations y revisar etiquetado.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=5912" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:38:32)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Guardado, portabilidad e integración</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Guardar modelo en H5 permite reutilizarlo, portar a TensorFlow Lite y desplegar en móvil o servidores: Serializa arquitectura, pesos y optimizadores; evita pérdida de entrenamiento al cerrar Colab.</div>
+                  <div class="content-text">Recomendación operativa: cerrar y volver a abrir entorno para evitar inconsistencias por sesiones persistentes en Colab: Evita errores cuando el modelo parece comportarse diferente por cargas parciales o memoria.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=5792" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:36:32)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Casos avanzados y continuación del curso</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Proyectos y recursos adicionales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recomendación de practicar con Titanic y perros/gatos para consolidar conceptos: Aplicar lo aprendido en problemas reales y experimentar con hiperparámetros y pipelines.</div>
+                  <div class="content-text">Compartir códigos y proyectos: algunos códigos comerciales no pueden compartirse, pero habrá ejemplos públicos y un código adicional sobre detección de Ébola que sí se compartirá: Integración futura con Azure Machine Learning y continuación sobre TensorFlow en próximas clases.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=6317" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:45:17)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Cierre y tareas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Invitación a probar los modelos, validar resultados y enviar feedback: Completar formulario de asistencia y mantener contacto para dudas sobre cursos y diplomados.</div>
+                  <div class="content-text">Próxima sesión: profundizar en despliegue, explicabilidad y aplicaciones empresariales avanzadas: Practicar, experimentar y recopilar datos para mejorar modelos; revisar código compartido por el profesor.</div>
+                  <a href="https://www.youtube.com/watch?v=M8dLZ1icgog&start=6401" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:46:41)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

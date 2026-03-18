@@ -756,7 +756,465 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y objetivos de la clase</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Definición y propósito del análisis predictivo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Análisis predictivo como predicción del futuro usando datos del pasado: Reduce la incertidumbre en decisiones de negocio. Fórmula conceptual: datos históricos + algoritmos = predicciones útiles.</div>
+                  <div class="content-text">Ejemplos generales para ilustrar el concepto: Tienda que usa patrón estacional (diciembre) para gestionar inventario. Clima y ventas (paraguas si siempre llueve en abril). Generación de series sintéticas para clase: ventas mensuales con temporada de lluvia para ejemplificar estacionalidad.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=445" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:07:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Insights prácticos y su utilidad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Definición de insight como hallazgo accionable en los datos: Traduce descubrimientos en acciones concretas.</div>
+                  <div class="content-text">Ejemplos específicos de insights: Cafetería: más ventas los lunes → preparar más café. Dulcería: más ventas de chocolate en días fríos → ajustar stock. Identificación de clientes que permanecen por precio pese a mala experiencia → estrategia de retención focalizada.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=576" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:09:36)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Métodos comunes y ejemplos aplicados</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Árboles de decisión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Concepto y funcionamiento básico: Serie de preguntas binarias que conducen a una predicción o decisión.</div>
+                  <div class="content-text">Ejemplos de uso en negocio: Scoring crediticio para aprobar o denegar préstamos según ingresos, estado civil, ocupación. Clasificación de abandono en telecomunicaciones: edad, facturación, quejas → predicción de churn. Visualización del árbol para comunicar a no expertos y explorar reglas como: si factura < 100 entonces se queda.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=730" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:12:10)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Regresiones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Idea central de regresión como relación entre variables: Dibujo de una línea entre variables para estimar impacto.</div>
+                  <div class="content-text">Aplicaciones y limitaciones: Relación gasto en anuncios vs ventas. No siempre cuantifica exactamente "cuánto más" sin un modelo bien especificado. Regresión logística para objetivos binarios (compró/no compró, sobrevive/no sobrevive).</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=904" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:15:04)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.3</span>
+                  <span class="subsection-title">Redes neuronales y otros métodos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso en problemas complejos y clasificación de tallas o predicción de demanda: Retail: reducir devoluciones por tallas usando redes neuronales.</div>
+                  <div class="content-text">Casos donde se prefieren redes neuronales por su capacidad para patrones no lineales: Tema reservado para próxima clase con mayor profundidad y ejemplos prácticos.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=1530" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:25:30)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Ciclo de vida de un proyecto predictivo y buenas prácticas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Etapas del ciclo de vida</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Fases típicas: idea, planeamiento, ejecución, monitoreo/seguimiento y cierre: Modelado con herramientas como SQL, Python, Excel según preferencia. Demo práctica: desde generación de datos sintéticos hasta evaluación y visualización en notebook.</div>
+                  <div class="content-text">Importancia de validación y umbrales de desempeño: Validar con datos nuevos; métricas de desempeño y umbrales según empresa (ej. 60–90% según contexto).</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=1100" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:18:20)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Calidad de datos y errores comunes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Relevancia de datos limpios para predicciones fiables: Datos incorrectos generan insights erróneos.</div>
+                  <div class="content-text">Errores frecuentes y sobrecarga de variables: Inclusión de variables irrelevantes o datos sucios (ej. edades imposibles, registros atípicos). Recomendación práctica: filtrar outliers, normalizar targets binarios (0/1) y limpiar antes de análisis o reportes. Advertencia sobre confianza ciega en IA: generar código y prompts línea por línea para entender resultados y evitar errores.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=1254" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:20:54)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Casos reales, implementación práctica y demostración en Python</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Casos de reducción de riesgos por sector</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Sector financiero: reducción de morosidad con árboles de decisión: Ejemplo: pasar de 15% a 7% impagos, ahorro de 5 millones anuales.</div>
+                  <div class="content-text">Retail y logística: predicción de tallas y demanda para optimizar stock y envíos: Hospitales: predicción de pacientes en riesgo (diabetes) para reducir riesgos.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=1460" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:24:20)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Demo práctica y entorno</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Herramientas y librerías recomendadas para ejercicios: Python, pandas (pd), NumPy (np), scikit-learn, matplotlib, plotly, ipywidgets para interactividad. Preferencia por Google Colab por accesibilidad y entorno reproducible; ajuste de widgets para Colab.</div>
+                  <div class="content-text">Flujo del notebook de ejemplo: Cargar dataset CSV, manipular DataFrame con pandas, convertir categóricas a numéricas. Generación de datos sintéticos mensuales (enero 2023–diciembre 2024) con variable de temporada (lluvia) y ventas simuladas.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=1707" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:28:27)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Ejemplo de regresión logística interactiva</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Elección de regresión logística para variable objetivo binaria (compró/no compró): Uso de función sigmoide para obtener probabilidades.</div>
+                  <div class="content-text">Preparación de datos y partición entrenamiento/prueba: Split aleatorio (ej. 80% train / 20% test), random_state para reproducibilidad (42). Importancia de entrenar con suficiente porcentaje (sugerido 70–80% para train).</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=2572" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:42:52)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Parámetros de entrenamiento, evaluación y resultados finales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Entrenamiento, parámetros y evaluación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Configuración de modelo y iteraciones: Número de iteraciones (max_iter) para garantizar convergencia (ej. 100 por defecto, 1000 para asegurar).</div>
+                  <div class="content-text">Interpretación de salida y uso de widgets: Mostrar probabilidad de compra y predicción binaria para un cliente con edad, ingreso e historial. Widgets interactivos permiten experimentar cambios en tiempo real y ver impacto en probabilidad. Métricas alternativas: R-score/R-cuadrado para regresiones, Accuracy/AUC para clasificación, y métricas tipo "accuracy" adaptadas al contexto.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=3272" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:54:32)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Resultados y recomendaciones prácticas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de modelos con datasets más grandes mejora robustez de probabilidades: Datos limpios y cantidad de registros incrementan precisión.</div>
+                  <div class="content-text">Integración de salidas en reportes interactivos: Combinar HTML y widgets para presentar resultados a stakeholders. Exportar resultados a Power BI o Excel para dashboards y ETL.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=3535" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:58:55)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Ejemplos adicionales y herramientas didácticas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Generación de datasets sintéticos y lógica de negocio</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Creación de series temporales mensuales con estacionalidad para demostrar efectos de temporada: Extraer mes de fecha, crear variable binaria temporada (ej. diciembre–febrero = 1) y usar distribuciones normales para simular ventas. En temporada lluvia: media 1200, sd 100; fuera de temporada: media 800, sd 80 (valores de ejemplo). Redondeo de ventas y conversión de categorías a enteros para modelado.</div>
+                  <div class="content-text">Manipulación de data con lambda y funciones vectorizadas para facilitar generación y reproducibilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=3720" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:02:00)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Uso de RandomForest y manejo de outliers</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">RandomForest como método no lineal que combina muchos árboles para mejorar precisión y reducir sobreajuste: Robustez frente a outliers y no linealidades; selección aleatoria de subconjuntos de datos y variables.</div>
+                  <div class="content-text">Interpretación práctica de reglas y trade-offs: Ejemplo: cliente con muchas quejas pero baja factura puede permanecer por motivos económicos; modificar facturación en el árbol cambia la predicción.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=4115" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:08:35)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.3</span>
+                  <span class="subsection-title">Visualización y widgets para exploración</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Widgets (sliders, selectores) para ajustar hiperparámetros como profundidad máxima del árbol y ver efecto en reglas: Profundidad baja = reglas simples; profundidad alta = reglas complejas que combinan edad, quejas y factura.</div>
+                  <div class="content-text">Librerías para dibujar árboles y la documentación asociada (plot_tree/plotly) para explicar resultados a audiencias no técnicas.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=4500" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:15:00)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Ejemplos prácticos adicionales: churn y retail</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Ejemplo churn telecomunicaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dataset pequeño de ejemplo: edad, años como cliente, factura mensual, número de quejas, abandono (0/1): Normalizar target y variables categóricas; mantener datos numéricos para modelos econométricos.</div>
+                  <div class="content-text">División de datos: 70–80% entrenamiento y 20–30% prueba dependiendo de tamaño muestral: RandomState para reproducibilidad; ajustar porcentaje según tamaño del dataset sintético.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=4765" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:19:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Ejemplo retail y devolución por tallas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Simulación de muestras (n≈200) con atributos: prenda, color, talla, probabilidad de devolución: Visualización de puntos reales vs predichos; análisis de variables que más impactan en devolución (color, intensidad).</div>
+                  <div class="content-text">Complejidad del problema y plan de extender en clase siguiente para redes neuronales.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=5365" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:29:25)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Recursos, aprendizaje y recomendaciones profesionales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Dónde practicar y aprender más</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recomendaciones prácticas: practicar en YouTube con creadores en India, Rusia o Israel; páginas y libros especializados en Deep Learning y regresiones: Empezar con Excel → Power BI → SQL → Python como ruta sugerida para analistas.</div>
+                  <div class="content-text">Compromiso del profesor de compartir enlaces, libritos y datasets para práctica (ej. archivo de telecomunicaciones para tarea).</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=5806" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:36:46)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Consejos de carrera y herramientas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">No es obligatorio ser ingeniero de sistemas para trabajar en data; perfiles diversos pueden integrarse si dominan herramientas y fundamentos: Recomendación: especializarse en máximo dos tecnologías (ej. Python y Power BI). En banca e industria minera se valora Python; en PYME y reporting rápido, Excel/Power BI son útiles.</div>
+                  <div class="content-text">Habilidades clave: limpieza de datos, normalización, selección de variables y justificación técnica en entrevistas.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=6661" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:51:01)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Cierre, tareas y siguientes pasos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Tareas y ejercicios propuestos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Próxima clase: revisión desde cero de un caso práctico (Titanic) con mapa de calor, limpieza, train/test, y explicación paso a paso: Entregar ejercicio de abandono (churn) usando dataset proporcionado; practicar limpieza, normalización y modelado.</div>
+                  <div class="content-text">Profesor compartirá grabación, archivos Excel y enlaces con material adicional para seguir practicando.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=6439" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:47:19)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Mensaje final y recomendaciones de estudio</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Insistencia en la práctica continua: estudiar, practicar y experimentar con el código propio: Evitar dependencia total de generadores automáticos; entender línea por línea para interpretar resultados y evitar errores.</div>
+                  <div class="content-text">Clausura de la sesión y disponibilidad para dudas posteriores; se compartirá la grabación y el material de la clase.</div>
+                  <a href="https://www.youtube.com/watch?v=5N2zAGNt2ZQ&start=6984" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:56:24)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

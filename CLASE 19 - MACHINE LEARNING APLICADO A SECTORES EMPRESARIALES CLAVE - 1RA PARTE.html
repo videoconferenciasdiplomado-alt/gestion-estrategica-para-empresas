@@ -756,7 +756,411 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y objetivos del dashboard</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Qué permite un dashboard estratégico</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Interfaz visual para presentar información clave: Muestra datos históricos y permite simulación de escenarios hacia el futuro. Puede incluir proyecciones con modelos predictivos y alertas inteligentes. Las alertas no siempre requieren procesamiento en tiempo real; en algunos casos es suficiente el monitoreo periódico y llamadas de seguimiento al cliente.</div>
+                  <div class="content-text">Tipos de datos en dashboards: Históricos (hacia atrás) y escenarios/proyecciones (hacia adelante). Datos en tiempo real para operaciones productivas (ej. SCADA, bases de datos). En scoring crediticio puede monitorizarse al cliente tras la concesión del préstamo para detectar señales de riesgo.</div>
+                  <div class="content-text">Finalidad principal: Facilitar la toma de decisiones estratégicas y operativas con agilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=26" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:00:26)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Tipos de dashboards y audiencia</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dashboard operativo: Monitoreo en tiempo real, típico para áreas de operaciones.</div>
+                  <div class="content-text">Dashboard táctico: Para jefaturas de área, gráficos más reducidos y orientados a mandos medios.</div>
+                  <div class="content-text">Dashboard estratégico: Para directivos, mapa de KPIs y seguimiento de alto nivel. Elección del diseño depende del nivel de usuario y la acción requerida.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=112" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:01:52)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Diseño, niveles organizativos y enfoque práctico</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Jerarquía operacional/táctica/estratégica y origen militar</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Niveles y escala temporal/área: Operativo: áreas o talleres específicos; táctico: departamentos; estratégico: toda la operación. Comparación con niveles militares (subtáctico, táctico, operacional, estratégico).</div>
+                  <div class="content-text">Implicaciones para el diseño: Cada nivel requiere herramientas y visualizaciones adaptadas a su alcance y horizonte temporal.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=177" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:02:57)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Enfoque práctico del curso y diseño para múltiples niveles</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Motivación práctica: Se construyen dashboards operacionales y tácticos además de los estratégicos. Importancia de controlar todos los niveles para empoderar la toma de decisiones cerca de la operación. Se recomiendan ejercicios con datasets reales en futuras clases para enfrentar problemas típicos de producción de datos.</div>
+                  <div class="content-text">Consecuencia en la práctica docente: Ejemplos y cuadernos enfocarán tanto en visualizaciones estratégicas como en operativas/tácticas.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=325" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:05:25)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Ejemplo: dashboard y modelo de rotación de empleados</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Dataset y variables simuladas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estructura del dataset simulado: Variables: edad, antigüedad, nivel de satisfacción, horas por semana, salario, departamento, región y renunció (target). Renuncio = 1, No renuncio = 0.</div>
+                  <div class="content-text">Propósito del ejemplo: Visualizar distribuciones, indicadores y explorar subgrupos antes de entrenar el modelo de inferencia.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=571" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:09:31)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Visualización exploratoria y análisis inicial</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de boxplots e histogramas para comparar grupos: Comparación de salario por departamento entre quienes renunciaron y no. Edad y patrón de renuncia: mayor tasa al inicio (22-23 años) y variaciones a lo largo de edades.</div>
+                  <div class="content-text">Observaciones sobre variables predictivas: Salario parece tener relación con la rotación en varios departamentos. Nivel de satisfacción se concentra en valor medio (3) y no muestra correlación clara en la simulación. Posible creación de índices (horas promedio vs salario) para enriquecer features.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=1066" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:17:46)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.3</span>
+                  <span class="subsection-title">Preparación de datos y modelo de clasificación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Selección de features y preprocesamiento: X: edad, antigüedad, satisfacción, horas/semana, salario; Y: renunció. Escalado con StandardScaler y split train/test (ej. test_size 0.2, random_state 42).</div>
+                  <div class="content-text">Modelo y evaluación: Uso de clasificadores (ej. MLPClassifier / MLP en Keras) con fit y predicción (y_pred). Métricas: precisión, recall, F1, support; énfasis en F1 para balancear clases. Inspección de matriz de confusión para falsos positivos/negativos y trade-offs operativos. En RR.HH. el impacto de FN y FP puede variar: por ejemplo en rotación un falso positivo (predecir renuncia cuando no ocurre) es menos crítico que en mantenimiento predictivo donde un falso negativo (no detectar fallo) puede ser peligroso.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=1351" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:22:31)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Aplicaciones sectoriales y ejemplos prácticos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Machine Learning aplicado: sectores y casos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Sectores mencionados por alumnos y aplicabilidad: Financiero: scoring crediticio, detección de fraude, análisis de riesgo, segmentación de cartera. Recursos humanos: rotación de empleados y predicción de abandono. Mantenimiento predictivo: predicción de fallas en operaciones y construcción/izajes. Retail/logística: predicción de ventas, optimización de inventarios, personalización.</div>
+                  <div class="content-text">Motivo de uso de redes neuronales: Capturan relaciones no lineales y patrones ocultos que modelos tradicionales podrían no detectar. Comparar siempre desempeño frente a modelos clásicos y usar ML sólo si aporta ventaja comprobable.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=1833" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:30:33)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Ejemplo retail: personalización y optimización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aplicaciones concretas en retail: Personalización de la experiencia del cliente y sistemas de recomendación (embeddings, autoencoders). Predicción de ventas por producto/tienda/semana y series temporales con redes neuronales. Optimización de inventarios y planificación de demanda para evitar rotura de stock.</div>
+                  <div class="content-text">Rentabilidad y visibilidad: Optimización de inventarios y evitar faltantes como fuente de ahorro y mejora de ingresos. Pricing dinámico en ventas online como herramienta de aumento de ingresos (cuestiones éticas mencionadas).</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=2118" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:35:18)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Ejemplo retail: flujo del cuaderno y dataset</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Preparación del cuaderno y dataset de ventas: Variables: id tienda, id producto, fecha, día de la semana, promoción, precio, tipo de tienda (rural/urbano), mes, ventas, cantidad. División en variables numéricas y categóricas; tratamiento y codificación de categóricas (mes como categoría).</div>
+                  <div class="content-text">Pipeline típico para predicción de ventas: Ingesta, almacenamiento, integración, preprocesamiento (encoders, scalers), modelado (ML/DL), consulta/analysis y toma de decisiones. Evaluación con MAE y RMSE; comparación real vs predicho mediante scatter plots y análisis de loss por épocas para redes neuronales.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=2670" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:44:30)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Desarrollo práctico de modelos y evaluación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Herramientas y librerías</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tecnologías mencionadas: Pandas, seaborn, plotly/plotly.express para gráficos; scikit-learn para preprocesado y clasificadores. TensorFlow/Keras para redes neuronales y Deep Learning; consideración de cuándo usar cada herramienta. Orange como herramienta visual para experimentación rápida y comparación de modelos sin programar.</div>
+                  <div class="content-text">Recomendación de manejo: Conocer y comparar herramientas; importar librerías según el entorno (Colab, VSCode).</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=2793" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:46:33)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Entrenamiento, pérdida y diagnóstico</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Entrenamiento de redes neuronales: Redes densas secuenciales, entrenamiento por épocas y visualización del loss (MSE, MAE). Expected behavior: loss de entrenamiento y validación deben disminuir con las épocas.</div>
+                  <div class="content-text">Diagnóstico y ajustes: Si loss no baja o sube, revisar datos y arquitectura; probar más épocas, cambiar batch size o modelo. Métricas adicionales para regresión: MAE y RMSE; para clasificación: precisión, recall, F1, matriz de confusión. Cuidado con sobreentrenamiento: aumentar épocas puede bajar la matriz de confusión hasta cierto punto y luego empeorar el FN.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=3149" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:52:29)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.3</span>
+                  <span class="subsection-title">Evaluación práctica y límites de los ejemplos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Interpretación de resultados en ejemplos simulados: En datasets simulados suele converger rápido; en datos reales aparecen retos de preprocesamiento y calidad. Visualizaciones comparativas (ventas reales vs predichas) y uso de métricas para comparar modelos.</div>
+                  <div class="content-text">Importancia del preprocesamiento: Conversión de categóricas a numéricas, limpieza y manejo de errores son la parte más laboriosa del pipeline. Imputación de datos: borrar, imputar promedio o valor definido según contexto para no corromper dataset.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=3342" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:55:42)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Casos prácticos adicionales y herramientas visuales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Scoring crediticio: flujo y consideraciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejemplo MLP para scoring crediticio: Predictores típicos: edad, ingreso mensual, antigüedad laboral, número de pagos atrasados, deuda actual. Target binario: aprobado 0-1; podría extenderse a target continuo (scoring).</div>
+                  <div class="content-text">Pipeline y evaluación: Cargar CSV, separar X e Y, escalar, split 80-20, entrenar red secuencial en Keras (capas densas, activación, compilar, fit por 20-50 épocas). Evaluación con precisión y matriz de confusión; ajustar épocas, features y arquitectura según resultados. Monitoreo post-concesión: aunque no siempre necesario en tiempo real, el seguimiento periódico puede detectar señales tempranas de impago para acciones preventivas.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=3607" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:00:07)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Recursos Humanos: aplicaciones prácticas y mitigación de sesgos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aplicaciones en RR.HH.: Predicción de riesgo de renuncia usando edad, antigüedad, satisfacción, horas promedio y salario. Clasificación de candidatos por probabilidad de éxito en un cargo y análisis objetivo de desempeño. Uso de NLP y modelos de lenguaje para extraer datos de currículos y alimentar modelos de matching.</div>
+                  <div class="content-text">Ética y sesgos: Reducir la intuición pura en selección para evitar sesgos inconscientes. Ejemplos prácticos de cómo eliminar sesgos (p. ej. audiciones a ciegas en orquestas) aplicables a RR.HH. Integración de datos numéricos, texto, encuestas y categóricos en dashboards inteligentes para visualizar engagement y clima laboral.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=4655" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:17:35)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.3</span>
+                  <span class="subsection-title">Manufactura y logística: mantenimiento predictivo y SCM</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aplicaciones en manufactura y logística: Mantenimiento predictivo: detectar fallas antes de que ocurran usando datos de sensores. Gestión de cadena de suministro (SCM): optimización de rutas y niveles de inventario.</div>
+                  <div class="content-text">Modelos y límites: Modelos de series temporales y detección de anomalías para datos sensoriales; MLPs para clasificación de condiciones de operación. Comparar ML con modelado clásico de optimización: ML aporta cuando la cadena es compleja y existen patrones no lineales. Importancia del volumen y calidad de datos (GIGO): grandes volúmenes de sensores permiten explotar ML, pero la data debe ser real y suficiente.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=5105" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:25:05)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Ejercicios prácticos con Orange y datasets reales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Uso de Orange para mantenimiento predictivo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Flujo visual en Orange: Widgets ordenados por pipeline: importación de CSV, inspección (Data Table), imputación, selección de columnas, sampler (80-20), modelos y evaluación (Test & Score, matriz de confusión). Permite probar múltiples modelos rápidamente (GLM, Random Forest, KNN) y comparar matrices de confusión y ROC.</div>
+                  <div class="content-text">Ajustes rápidos y experimentación: Selección de features para probar impacto; cambiar parámetros de modelos (ej. número de árboles en Random Forest). Atención al hecho de que datasets simulados pueden dar resultados optimistas; con datos reales aparecerán problemas de limpieza y ruido.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=5995" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:39:55)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Caso práctico: mantenimiento predictivo con datos reales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dataset real sugerido para práctica: Datos típicos: identificador, tipo de máquina (categoría), temperatura del aire, temperatura del proceso, RPM, torque, desgaste de herramienta y target de fallo. Metadata útil y limpieza previa: convertir categorías a numéricas, imputar valores atípicos y revisar ranges razonables.</div>
+                  <div class="content-text">Recomendación para alumnos: Buscar datasets relacionados con su sector en repositorios (link provisto en el chat) y traer preguntas sobre problemas encontrados en la siguiente clase. Practicar con el cuaderno provisto y el dataset real para experimentar exploración, limpieza, modelado y evaluación.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=6865" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:54:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.3</span>
+                  <span class="subsection-title">Siguientes pasos y recursos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recomendaciones: Trabajar con datasets reales en próximas clases para enfrentar problemas reales de limpieza, imputación y ajuste de modelos. Usar herramientas visuales como Orange para aprendizaje rápido y librerías (Pandas, scikit-learn, TensorFlow/Keras) para implementación reproducible.</div>
+                  <div class="content-text">Comunicaciones y materiales: Grabación de la sesión y material compartido por el grupo de clase; completar programa de asistencia y contactarse por dudas. Practicar buscando datasets afines al propio sector y preparar consultas para la siguiente clase.</div>
+                  <a href="https://www.youtube.com/watch?v=eyWEJ1so9TU&start=7035" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:57:15)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

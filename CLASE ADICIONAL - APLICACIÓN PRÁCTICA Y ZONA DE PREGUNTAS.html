@@ -756,7 +756,531 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y logística de la sesión</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Presentación y normas de la clase</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Saludo y presentación del moderador Junior Medina: Indica que es asesor académico y que las preguntas pueden hacerse por chat, levantar la mano o activar micrófono. Se comunica que se silenciarán micrófonos durante la sesión.</div>
+                  <div class="content-text">Transición al profesor Carlos Gorett y comienzo formal: Profesor comparte pantalla y anuncia el tema pendiente: minería de procesos. Menciona scripts para activar entorno virtual en Visual Studio Code.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=605" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:10:05)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Cierre de la sesión y recomendaciones finales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Profesor comparte todos los códigos de ejemplo y anima a practicar con logs sintéticos y ajustes de umbrales.</div>
+                  <div class="content-text">Mensaje motivacional: insistir en la práctica constante, evitar procrastinación y enfrentar problemas directamente para mejorar habilidades técnicas.</div>
+                  <div class="content-text">Logística final: se indicará la grabación de la sesión, se compartirá formulario de asistencia y números de contacto para consultas (atención diplomados).</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=7647" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:07:27)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Fundamentos de Process Mining y logs</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Definición y propósito de la minería de procesos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">La minería de procesos usa datos reales de sistemas para analizar y optimizar procesos empresariales: Permite identificar cuellos de botella, mejorar eficiencia y apoyar decisiones.</div>
+                  <div class="content-text">Se basa en el análisis de registros (logs) de eventos con timestamps: Los logs muestran qué hace cada caso (cliente/pedido) y en qué orden.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=685" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:11:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Ejemplos y analogías de logs</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejemplo en marketing: leads en formato XML como logs: Logs contienen case id, actividad (nombre) y timestamp.</div>
+                  <div class="content-text">Diferencia entre percepción y realidad operativa: La minería de procesos revela pasos reales, repeticiones y fricciones no evidentes.</div>
+                  <div class="content-text">Formatos y prácticas de log: Formatos: XES/XML para conjuntos pequeños, CSV/SQL para extracción ETL, y para Big Data streaming con Kafka. Buenas prácticas: estandarizar formatos, documentar umbrales usados y organizar eventos (actor, rol, timestamp, coste).</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=734" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:12:14)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Redes de Petri y teoría aplicada</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Conceptos básicos de redes de Petri</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Elementos: P (lugares), T (transiciones), marcas/fichas y arcos: Un lugar contiene fichas; una transición requiere consumo de fichas según los arcos.</div>
+                  <div class="content-text">Dinámica: disparo de transiciones actualiza el marcado M: Fórmula explicada con ejemplo de mochila y regla que quita y agrega fichas.</div>
+                  <div class="content-text">Interpretación práctica: Initial marking y final marking representan inicio y fin de casos; el fitness mide cuánto encaja el plano (PetriNet) con lo ocurrido.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=806" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:13:26)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Propiedades y aplicaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Propiedades dinámicas mencionadas: alcanzabilidad, vivacidad, acotamiento y conservación: Permiten analizar si un proceso puede continuar, detectar deadlocks y controlar recursos.</div>
+                  <div class="content-text">Extensiones y simulación: Colored/Stochastic/Time-aware Petri nets para simular fábricas, logística y decisiones en sistemas complejos. Uso de Q-Learning sobre simuladores basados en Petri para optimizar rutas y reducir costes (ej. combustible).</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=1095" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:18:15)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Algoritmos de descubrimiento y herramientas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Alpha Miner y ejemplo e-commerce</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Alpha Miner descubre modelos sin bucles a partir de logs convertidos a formato PM4: Flujo típico: orden → pago → envío → entrega.</div>
+                  <div class="content-text">Proceso técnico y limitaciones: Flujo técnico: cargar CSV con pandas, renombrar columnas, convertir a event log con pm4py, aplicar AlphaMiner y calcular fitness. Alpha Miner funciona bien en logs limpios y predecibles; es didáctico pero frágil ante ruido y trazas desordenadas.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=1200" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:20:00)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Inductive/Heuristic/Heuristic Miner y manejo de ruido</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Inductive Miner: divide recursivamente en patrones (secuencia, selección, paralelismo, bucles): Variante infrequent filtra comportamientos raros mediante parámetro epsilon (p. ej. 0.02–0.05).</div>
+                  <div class="content-text">Heuristic Miner: usa heurísticas basadas en frecuencias y dependencias para construir grafo: Maneja datos ruidosos e incompletos, transforma el grafo heurístico a PetriNet. Parámetros clave: dependency threshold, AND/OR thresholds, loop thresholds.</div>
+                  <div class="content-text">Comparativa práctica: Alpha: simple, para procesos controlados y sin ruido. Inductive: detecta paralelismos y bucles, escalable; variante infrequent para ruido. Heuristic: robusto ante ruido, usa métricas de dependencia y umbrales para relaciones frecuentes.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=2162" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:36:02)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Validación, métricas y detección de desviaciones</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Fitness, precisión y trazas desviadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Fitness mide cuántas trazas del log pueden ser reproducidas por el modelo: Fitness = 1.0 significa modelo reproduce todas las trazas sin penalización.</div>
+                  <div class="content-text">Precisión y generalización: Precisión: proporción del comportamiento del modelo que realmente aparece en el log; baja precisión si el modelo inventa caminos. Generalización: capacidad del modelo para aceptar variaciones legítimas no vistas antes; modelos rígidos fallan ante cambios.</div>
+                  <div class="content-text">Paradoja y equilibrio de métricas: No es posible optimizar fitness, precisión, generalización y simplicidad al mismo tiempo; el ajuste de umbrales busca equilibrio (ej. umbral medio ~75% banca, ~85% empresas).</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=1656" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:27:36)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Métricas heurísticas de dependencia</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Fórmula de dependencia cuantifica la direccionalidad entre A y B: Cuenta ocurrencias A→B y B→A, suavizado con +1 en denominador para evitar división por cero.</div>
+                  <div class="content-text">Interpretación de valores: cerca de 1 indica fuerte dependencia A→B; cerca de 0 indica débil; negativo indica B precede más a A.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=3005" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:50:05)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.3</span>
+                  <span class="subsection-title">Replay y F-measure</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Replay: técnica para reproducir trazas sobre un PetriNet y calcular fitness mediante replays: Se usan funciones de pm4py (replay/evaluation) para automatizar cálculo.</div>
+                  <div class="content-text">F-Measure (FM Score) equilibra fitness y precisión: Automatiza la búsqueda de umbrales que optimicen balance entre reproducir trazas y evitar caminos falsos.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=4384" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:13:04)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Ventajas, limitaciones y casos de uso</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Ventajas y limitaciones de Alpha e Inductive Miner</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ventajas: simplicidad, salida conformal en Petri, transparente y apto para enseñanza.</div>
+                  <div class="content-text">Inductive Miner detecta paralelismos y bucles y es escalable.</div>
+                  <div class="content-text">Limitaciones: sensibilidad al ruido, generación de lugares inútiles, estructura rígida y dependiente de parámetros.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=2030" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:33:50)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Casos aplicados y resultados reales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Retail / supermercado: 3 millones de órdenes y bucle oculto de verificación de stock: Inductive Infrequent detectó bucle redundante; tras corrección se redujo 13% de quiebres de stock.</div>
+                  <div class="content-text">Operador de telecomunicaciones: 500.000 tickets de soporte, thresholds dependency 0.7 y AND 0.9: Heuristic Miner halló paso de escalado redundante; tiempo de resolución reducido de 18 a 11 horas.</div>
+                  <div class="content-text">Ejemplo práctico cafetería: Dataset sintético: pedido → preparación → entrega; Alpha Miner mostró bajo fitness por ruido; Heuristic Miner alcanzó ~99% de trazas explicadas usando umbrales adecuados.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=2587" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:43:07)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Flujo práctico, transformación de datos y herramientas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Fases de procesamiento y transformación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Fases generales: cálculo de matriz de frecuencias, cómputo de métricas, filtrado por umbrales, construcción del grafo y transformación a PetriNet: ETL: extraer, transformar (mapear timestamps, renombrar columnas) y cargar en formato de event log (pm4py).</div>
+                  <div class="content-text">Buenas prácticas de preparación de datos: Validación: chequear orden cronológico, eliminar duplicados y nulos con pm4py. Enriquecimiento: añadir atributos, generar variaciones artificiales para análisis. Almacenamiento: elegir formato según escala (XML/XES para pequeño, CSV/SQL o Kafka para Big Data).</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=3235" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:53:55)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Herramientas y visualización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Herramientas destacadas: Disco, Celonis, ProM, Selenus: Funcionalidades: sliders para ajustar umbrales, mapas térmicos de rutas, video-animación del flujo, PQL para filtros dinámicos, plugins configurables.</div>
+                  <div class="content-text">Impacto de interfaces interactivas: Permiten explorar umbrales en tiempo real y documentar valores usados para reproducibilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=4737" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:18:57)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Umbrales, estrategias de ajuste y automatización</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Estrategias para seleccionar umbrales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estrategia iterativa: partir de umbrales altos (p. ej. dependency 0.9) y bajarlos progresivamente hasta cubrir porcentaje objetivo de casos (p. ej. 90%): Recomendaciones sectoriales: banca ~75%–85% según objetivo; retail puede usar valores reducidos para enfocarse en flujo principal.</div>
+                  <div class="content-text">Enfoque por dominios críticos: retener excepciones regulatorias (p. ej. KYC en banca con tolerancia baja).</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=4247" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:10:47)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Automatización y pipelines</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Objetivo: crear pipelines que detecten nuevos CSV, generen reportes, inicien flujos correctivos o envíen alertas automáticamente: Componentes: scripts para ingestión (pandas + pm4py), generación de logs sintéticos, envío de correos con credenciales de aplicación, y disparo de procesos automáticos.</div>
+                  <div class="content-text">Beneficios de la automatización: Detección de desviaciones en tiempo real, generación de reportes, aprendizaje continuo y ahorro de tiempo en ajuste de umbrales mediante FM Score automatizado.</div>
+                  <div class="content-text">Implementación práctica y demo de automatización (02:00:00): Simulador de logs sintéticos que genera registros por pedido indicando inicio, actividad, recurso y fin. Uso de librerías: pm4py para minería, pandas para tablas, plotly para gráficos interactivos y smtplib/email para envío automatizado de reportes. Elementos de código: generación aleatoria de recursos (agentes), fechas de inicio configurables, almacenamiento de eventos en datasets y envío por correo con imágenes/archivos adjuntos. Beneficios observados: reducción de costos, disminución de reprocesos y aumento de eficiencia operativa mediante reportes automáticos y acciones correctivas.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=6740" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:52:20)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Integración con Machine Learning y tendencias</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Extracción de features y modelos predictivos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Pipeline de extracción de features: secuenciales (tiempos entre eventos), agregados (conteos, promedios) y contextuales (atributos del caso): Estos features alimentan modelos de ML para predicción de incumplimientos, fraudes o rendimiento operativo.</div>
+                  <div class="content-text">Casos predictivos: Banca: predicción de incumplimiento y detección de fraude (KYC), reducción de riesgo mediante historial y modelos ML. Logística: Q-Learning sobre simuladores de Petri para optimizar rutas y costes.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=5647" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:34:07)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Tendencias de investigación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Streaming Process Mining: integración con Apache/Kafka para análisis en tiempo real sobre Big Data.</div>
+                  <div class="content-text">Explainable AI + Process Mining: explicabilidad para stakeholders y toma de decisiones.</div>
+                  <div class="content-text">Digital Twins, Transformers y Differential Privacy: simulación, modelos avanzados y protección de datos.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=6703" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:51:43)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Ejemplos prácticos y ejercicios en clase</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Demo paso a paso con pm4py</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Creación de dataset sintético de cafetería, conversión CSV → event log con pm4py y ejecución de Alpha y Heuristic Miner: Renombrado de columnas a case id, concept:name y time:timestamp; conversión a formato interno de pm4py.</div>
+                  <div class="content-text">Resultados observados: Alpha Miner mostró bajo fitness por trazas desordenadas (actividades fuera de orden y bucles). Heuristic Miner, con umbrales adecuados, reprodujo ~99% de las trazas y mostró mayor robustez ante ruido.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=5942" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:39:02)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Validación y análisis de resultados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Cálculo de métricas: fitness mediante replays, impresión de métricas por algoritmo: Interpretación: fitness bajo indica que el modelo no explica trazas reales; umbrales y heurísticas mejoran ajuste en presencia de ruido.</div>
+                  <div class="content-text">Recomendaciones prácticas: Usar Alpha para procesos simples y limpios (PYME), Heuristic o Inductive con infrequent para procesos ruidosos o a escala. Documentar parámetros y validar con y sin filtros (conformance checking) para comprobar robustez.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=6197" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:43:17)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Buenas prácticas operativas finales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Validación, enriquecimiento y almacenamiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Validación: Verificar orden cronológico, eliminar duplicados y chequear consistencia temporal con pm4py.</div>
+                  <div class="content-text">Enriquecimiento: Añadir atributos contextuales, generar escenarios adicionales para pruebas y extracción de features.</div>
+                  <div class="content-text">Almacenamiento: Guardar logs en formatos adecuados y documentar reglas y thresholds para reproducibilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=5399" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:29:59)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Documentación, réplica y participación en la comunidad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Documentar valores de umbrales y reglas para permitir replicación y auditoría: Guardar scripts y configuraciones usadas en pipelines automatizados.</div>
+                  <div class="content-text">Práctica y competencia: Participar en challenges (p. ej. VPI / Kegel) para practicar con datasets reales y mejorar habilidades.</div>
+                  <a href="https://www.youtube.com/watch?v=TJD6aMdbXSo&start=6583" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:49:43)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

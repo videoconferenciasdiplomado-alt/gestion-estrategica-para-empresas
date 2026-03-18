@@ -756,7 +756,692 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción, objetivos y formato de la clase</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Propósito de la sesión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Explicar el rol del análisis de datos en decisiones estratégicas: Enfoque práctico y teórico mixto para introducir siguientes cursos del diplomado. Uso de Python/Pandas y Google Colab para ejercicios aplicados.</div>
+                  <div class="content-text">Objetivos específicos: Comprender fundamentos del análisis estratégico de datos. Aplicar técnicas básicas de Data Analytics sobre datos demográficos reales. Interpretar resultados mediante visualizaciones y generar recomendaciones accionables.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=397" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:06:37)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Organización y herramientas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Metodología y herramientas empleadas: Un único cuaderno en Google Colab para todo el ejercicio práctico. Python y Pandas para manipulación; Orange para práctica visual. Recomendación de usar ChatGPT como apoyo para ampliar ejercicios.</div>
+                  <div class="content-text">Datos y caso de estudio: Dataset: censo de empleo y demografía de Estados Unidos. Datos estructurados significativos para prácticas educativas.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=428" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:07:08)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Fundamentos del análisis estratégico de datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Principios básicos y contexto</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tres principios fundamentales al trabajar con datos: Calidad de los datos: consistencia y confiabilidad. Accionabilidad: resultados que permiten tomar medidas. Contexto: entender el origen y significado de cada variable.</div>
+                  <div class="content-text">Relación con Data Science y Big Data: Data Analytics como método para crear valor en la organización. Big Data como tecnología que permite procesar grandes volúmenes.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=679" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:11:19)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Creación de valor y reducción de incertidumbre</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Propósito empresarial: crear valor: Toda actividad empresarial debe evaluarse por su aporte de valor (referencia a Porter). Data Analytics debe responder cómo los datos generan valor.</div>
+                  <div class="content-text">Reducción de incertidumbre como objetivo clave: Análisis de datos orientado a disminuir incertidumbre en decisiones estratégicas. Preguntas centrales: ¿Cómo genero valor? ¿Cómo reduzco la incertidumbre?</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=1000" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:16:40)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Tipos de análisis y herramientas en Big Data</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Tipos de análisis estratégicos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Análisis descriptivo: Identificar qué está pasando mediante tabulación y ordenamiento. Ejemplo: detectar estados con alto desempleo o baja educación; tablas de proporciones y counts.</div>
+                  <div class="content-text">Análisis diagnóstico: Buscar por qué sucede; herramientas básicas: correlación. Advertencia: correlación no implica causalidad.</div>
+                  <div class="content-text">Análisis predictivo: Predecir efectos de acciones o el futuro si no se actúa. Herramienta clásica: regresión (lineal, múltiple). Riesgos: depende de validez de supuestos; gran valor si es robusto.</div>
+                  <div class="content-text">Análisis prescriptivo: Usar predicciones para comparar alternativas A/B/C/D y elegir acción. Importancia de conocer incertidumbre en etapas previas.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=2025" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:33:45)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">4 V del Big Data y técnicas avanzadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Las 4 V: volumen, variedad, velocidad y veracidad: Volumen: millones de registros disponibles (ej. censo). Variedad: datos estructurados y no estructurados en un mismo dataset. Velocidad: posibilidad de análisis en tiempo real/streaming. Veracidad: calidad, consistencia y confiabilidad de datos.</div>
+                  <div class="content-text">Herramientas y técnicas específicas: Técnicas clásicas permanecen (regresión, correlación) pero requieren mayor potencia computacional. Técnicas avanzadas: Random Forest, clasificación, clustering, series temporales, reglas de asociación. Análisis de texto, sentimientos y redes sociales como campos aparte. Machine Learning como recurso cuando métodos tradicionales no funcionan.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=1884" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:31:24)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Exploración y calidad de datos con Python/Pandas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Preparación inicial y carga del dataset</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Instrucciones para comenzar en Colab: Abrir nuevo cuaderno, importar pandas como pd. Cargar CSV del dataset (~15 MB) y verificar con df.head().</div>
+                  <div class="content-text">Descripción general del dataset: Datos de censo por vivienda: tamaño del hogar, región, edad, estado civil, sexo, educación, raza, hispanidad, país de nacimiento, ciudadanía, industria y estatus de empleo. Notas sobre regiones y códigos metropolitanos usados en el dataset.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=2640" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:44:00)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Evaluación de calidad y contexto de valores faltantes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de df.info() y conteo de valores faltantes: Identificar columnas con NA: Metro Area Codes, Industry, marital status, education, employment status. Interpretación contextual de NAs: por ejemplo, ausencia de Metro Area Code puede indicar zona rural.</div>
+                  <div class="content-text">Principios aplicados a imputación y filtrado: No eliminar automáticamente filas con NAs sin entender el contexto. Decidir imputación o exclusión con base en significado del NA (menores de edad, áreas rurales, no fuerza laboral).</div>
+                  <div class="content-text">Análisis de patrones en datos faltantes: Coincidencias observadas: NAs en marital status y education sugieren relación con menores de edad. Industry y employment status requieren investigación adicional antes de imputar.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=3054" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:50:54)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Operaciones básicas y visualización preliminar</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Comprobaciones y medidas iniciales: Contar valores faltantes por columna y usar df.shape para dimensiones del DataFrame. Ejecutar visualizaciones exploratorias y tabulaciones para distribuciones categóricas.</div>
+                  <div class="content-text">Observaciones concretas del instructor: Algunas categorías (race, hispanic, birthplace, citizenship) completas. Employment status e industry con NAs que requieren explicación; posible relación con menores o no fuerza laboral. Recomendación de ejecutar visualizaciones cada vez que se modifica la data para detectar anomalías.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=3373" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(00:56:13)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Análisis descriptivo y visualización práctica con Pandas y Matplotlib</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Tabulaciones y distribuciones básicas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Conteos y proporciones de categorías: Uso de value_counts() para estatus de empleo: ejemplo de proporciones generales (empleados ~58%, retirados ~17%, no en fuerza laboral ~14.4%). Comparar proporciones versus conteos según la pregunta (proporciones para ver distribución relativa; conteos para volumen absoluto).</div>
+                  <div class="content-text">Presentación por estado y top/N: Agrupar por estado y obtener top 10 de mayor o menor proporción/promedio. Ejemplo: estados más envejecidos (Delaware, Vermont, Florida) y más jóvenes (Utah) con interpretación contextual.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=3608" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:00:08)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Gráficos básicos y configuraciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tipos de gráficos y librerías: Uso de Matplotlib (plt) para gráficos de barras, barras horizontales, stacked bars. Atención a errores comunes: mayúsculas/minúsculas en nombres de variables o atributos, índices al extraer nombres.</div>
+                  <div class="content-text">Parámetros recomendados en plots: Tamaño de figura (10x6), títulos, etiquetas de ejes, grid en X, ajustar layout y mostrar. Gráfica apilada (stacked=True) para ver la distribución completa de estados laborales por estado.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=3972" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:06:12)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Cruces, mapeo de variables y análisis comparativo</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Tablas cruzadas y análisis por subgrupos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de crosstab para comparar variables: Tabla cruzada entre estado y estatus de empleo para ver composición (usar top states filtrados). Interpretar proporciones apiladas para detectar patrones más ricos que un simple count de desempleo.</div>
+                  <div class="content-text">Filtrado y selección de subgrupos: Seleccionar desempleados para comparar con variables como educación, industria o región. Ejemplo: comparar promedio de nivel educativo entre desempleados en los 10 estados con mayor desempleo.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=4429" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:13:49)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Mapear variables no numéricas a numéricas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Conversión de factores educativos a escala numérica: Mapear categorías educativas (no high school, high school, some college, associate degree) a 0–3 para obtener promedios. Justificación: obtener medidas numéricas promediables que sugieran relación entre nivel educativo y desempleo.</div>
+                  <div class="content-text">Interpretación de promedios mapeados: Promedio de educación entre desempleados por estado indica diferencias relativas; ausencia de ingresos obliga a usar proxies como educación o empleo. Hallazgo ejemplo: en top 10 estados no se observan diferencias grandes, lo que sugiere relación equitativa entre educación y desempleo a nivel estatal.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=4762" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:19:22)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Exploración adicional: industria, ciudadanía y raza/etnicidad</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Filtrado y conteo en industria</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Limpieza previa y conteo: Eliminar filas con valores 'not a number' en industria mediante dropna para conteos fiables. Mostrar conteos por industria (educación, comercio, manufactura, profesionales) en tabla normalizada o en conteo absoluto según la necesidad.</div>
+                  <div class="content-text">Planteo de preguntas estratégicas: Ejemplos: qué estados tienen menos entrevistados, relación población-entrevistas; usar min/max e índices para identificar estados extremos (Nuevo México menos, California más).</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=5217" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:26:57)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Ciudadanía y ratios relevantes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Proporciones y ratios: Calcular proporción de ciudadanos nativos, naturalizados y no ciudadanos; ejemplo: 15.37 ciudadanos nativos por cada no ciudadano. Posibles combinaciones analíticas: ciudadanos totales vs no ciudadanos; nativos vs naturalizados.</div>
+                  <div class="content-text">Uso para segmentación y políticas: Estos ratios permiten plantear hipótesis sobre integración, mercados laborales y focalización de intervenciones.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=5458" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:30:58)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.3</span>
+                  <span class="subsection-title">Raza y etnicidad dentro de hispanos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Filtrar por hispanidad y contar razas: Identificar razas dentro del subconjunto hispano y filtrar aquellas con al menos 250 entrevistados para análisis robusto. Ejemplo de razas con >250: blancos, negros, multiraciales, indígenas americanos; otras categorías pequeñas se agrupan o se descartan por bajo N.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=5700" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:35:00)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">De patrones a hallazgos y recomendaciones estratégicas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Del patrón al hallazgo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Transformación del patrón en hallazgo y su interpretación: Detectar patrones (alto desempleo y alto nivel educativo en Texas y California) y contextualizarlos antes de proponer acciones. Verificar hipótesis: filtrar desempleados y analizar distribución educativa para ver si los empleados con alto nivel educativo estaban ocupando plazas o si hay subgrupos vulnerables.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=6246" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:44:06)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Priorización y criterios de decisión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Cómo priorizar hallazgos accionables: Criterios: impacto potencial (personas beneficiadas), viabilidad operativa, costo-beneficio y alineamiento estratégico. Considerar diferentes aplicaciones: planificación estratégica, diseño de intervenciones, priorización presupuestal.</div>
+                  <div class="content-text">Ejemplo de recomendación concreta: Propuesta: establecer programas de formación técnica en Nevada por disponibilidad de mano de obra con secundaria completa o superior; justificar con argumento de valor y viabilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=6331" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:45:31)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.3</span>
+                  <span class="subsection-title">Comunicación y venta de la recomendación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estructura de una recomendación basada en datos: Basarse en evidencia (tablas, proporciones, gráficos), proponer acción específica y argumentar valor esperado. Incluir visualizaciones claras; potenciar con técnicas de visualización de datos para mejorar la recepción.</div>
+                  <div class="content-text">Vinculación a acción: Relacionar la recomendación con planificación estratégica, diseño de intervenciones o asignación presupuestal según el objetivo.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=6531" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:48:51)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Proceso ordenado de análisis para la toma de decisiones</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Flujo recomendado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Secuencia general: A partir de los datos, encontrar patrones. Convertir patrones en hallazgos interpretables. Priorizar hallazgos según criterios estratégicos. Tomar decisión estratégica y presentar evidencia. Pasar de la recomendación a la acción vinculada a planificación, intervenciones o presupuesto.</div>
+                  <div class="content-text">Elementos evaluativos: Evaluar impacto potencial, viabilidad operativa, costo-beneficio y rendimiento estratégico antes de priorizar.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=6903" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:55:03)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Cierre y siguientes pasos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aplicaciones futuras y desarrollo del ejercicio completo: Integrar más variables (ingreso si estuviera disponible), realizar correlaciones adicionales y tests de robustez. Profundizar en visualización y presentación para comunicar mejor las recomendaciones.</div>
+                  <div class="content-text">Recomendación pedagógica: Practicar mapeos, crosstabs y filtrados en Pandas; estudiar visualización de datos para mejorar la comunicación de hallazgos.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=6997" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:56:37)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Aplicaciones prácticas: investigar valores faltantes y validar supuestos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Investigación de NAs en marital status</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Preguntas para entender datos faltantes: ¿Por qué hay valores faltantes? ¿Se relacionan con edad, región, ciudadanía o sexo? Procedimiento: aislar filas con marital status NA y cruzarlas con edad, región, sexo y ciudadanía mediante crosstabs.</div>
+                  <div class="content-text">Ejemplos de tablas cruzadas: Crosstab entre región y missing marital status; entre sexo y missing; entre edad y missing; entre ciudadanía y missing. Interpretación: confirmar si NAs corresponden a menores, a una región que no registró la variable o a errores de encuesta antes de imputar o eliminar.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=7023" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:57:03)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Principio reiterado: calidad, acción y contexto</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Revisión final del principio de calidad de datos: Antes de imputar, probar relaciones y entender causas; usar tablas cruzadas y filtros para documentar por qué un NA es significativo o no. Decisión informada: imputar, excluir o mantener NA según contexto y objetivo.</div>
+                  <div class="content-text">Ejemplo aplicado (02:00:00): Análisis de tablas cruzadas entre missing marital status y región, sexo, edad y ciudadanía mostró patrones proporcionales en regiones y sexo. Edad aparece como variable explicativa: faltantes concentrados en grupos de edad bajos; conclusión: no imputar automáticamente si están relacionados con menores.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=7029" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(01:57:09)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Uso de Metro Area Code y decisiones comerciales basadas en ruralidad</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Interpretación y preguntas estratégicas sobre Metro Area Code</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Significado del campo Metro Area Code: Códigos aplicables solo a áreas metropolitanas; NA indica probable residencia rural. Proporción de NA relevante: ejemplo observado ~26% de faltantes en Metro Area Code.</div>
+                  <div class="content-text">Preguntas analíticas útiles: ¿Qué estados tienen todos o ninguno de sus entrevistados en áreas metropolitanas? ¿Qué región presenta mayor proporción de entrevistados en zonas no metropolitanas?</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=7465" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:04:25)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Cálculo de proporciones por región y aplicación comercial</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Procedimiento para obtener proporciones: Contar verdaderos para "no metropolitano" por región y dividir por el total regional para obtener proporciones comparables. Extraer índice y valor para identificar máximos y mínimos (región con mayor proporción rural).</div>
+                  <div class="content-text">Ejemplos de decisiones basadas en resultados: Expansión comercial: tiendas de equipo de supervivencia pueden priorizar estados con alta proporción rural (Alaska, Wyoming). Producto inverso: productos urbanos (autos deportivos) deben buscar regiones con baja proporción rural.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=7756" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:09:16)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="12">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">12</span>
+              <span class="section-title">Recolección automática, almacenamiento y tecnologías para producción</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.1</span>
+                  <span class="subsection-title">Fuentes y técnicas de recolección automática</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Métodos de recolección descritos: Web scraping: uso de pandas para tablas simples; BeautifulSoup y Requests para scraping avanzado. APIs: recolección automatizada y uso de JSON como formato eficiente frente a CSV. IoT: sensores y protocolos como MQTT para datos en streaming.</div>
+                  <div class="content-text">Recomendación práctica: Empezar con APIs y CSV/JSON; automatizar extracción y almacenamiento en la nube para procesos repetibles.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=8572" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:22:52)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.2</span>
+                  <span class="subsection-title">Almacenamiento y herramientas en la nube</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Opciones y consideraciones: Google Cloud Storage (GCS) y servicios en AWS como opciones recomendadas; suelen ofrecer capas gratuitas limitadas. Formatos eficientes para Big Data: Parquet para almacenamiento columnar y compresión.</div>
+                  <div class="content-text">Privacidad e integridad de datos: Herramientas de DLP en GCS o soluciones equivalentes en AWS para proteger datos sensibles. Integridad: uso de hashes para verificar contenido al mover o procesar datos.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=8205" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:16:45)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="13">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">13</span>
+              <span class="section-title">Procesos, tecnologías y recomendaciones finales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">13.1</span>
+                  <span class="subsection-title">Principios reiterados y tecnologías emergentes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Resumen de roles: Data Analytics (valor), Data Science (ciencia), Big Data (tecnología): Adaptar Data Analytics para trabajar con grandes volúmenes; mantener principios de calidad, accionabilidad y contexto.</div>
+                  <div class="content-text">Tecnologías clave: Batch: Hadoop; Streaming: Spark; elección según caso de uso y escalabilidad. Ventajas y limitaciones: Hadoop útil y económico para trabajos pequeños, pero costoso en actualizaciones.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=8405" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:20:05)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">13.2</span>
+                  <span class="subsection-title">Aprendizaje continuo y próximos cursos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Enfoque pedagógico y siguientes pasos: Practicar automatización de recolección, mapeos, crosstabs y visualización en Pandas. Cursos siguientes: análisis predictivo y Machine Learning como herramientas para anticipar y diseñar soluciones.</div>
+                  <div class="content-text">Mensaje final: Profundizar en cada área según la aplicación; priorizar que los datos sean buenos, aporten valor y se conozcan su origen e interpretación.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=8842" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:27:22)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="14">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">14</span>
+              <span class="section-title">Cierre de la clase y logística final</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">14.1</span>
+                  <span class="subsection-title">Resumen y retroalimentación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Repaso breve de contenidos claves: Principios: calidad, acción y contexto; técnicas: tabulaciones, crosstabs, mapeos, visualización y modelado. Propuesta de práctica: implementar los pasos en el cuaderno de Google Colab proporcionado.</div>
+                  <div class="content-text">Solicitud de comentarios y preguntas: Espacio para sugerencias sobre contenido faltante y mejoras pedagógicas. Disponibilidad del instructor para compartir recursos adicionales (correo o LinkedIn).</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=8084" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:14:44)</span> </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">14.2</span>
+                  <span class="subsection-title">Materiales y comunicaciones post-clase</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Entregables y comunicación: Envío del material con correcciones al día siguiente; formulario de asistencia para completar. Compartir relación de la sesión en el grupo directo; contactos de soporte disponibles para dudas.</div>
+                  <div class="content-text">Clausura: Agradecimiento y cierre formal de la sesión.</div>
+                  <div class="content-text">Gracias por participar en la clase y aplicar estos pasos en el cuaderno de Google Colab proporcionado.</div>
+                  <a href="https://www.youtube.com/watch?v=RuNOk_gosZk&start=9023" class="youtube-link" target="_blank"> Ver en YouTube <span class="timestamp">(02:30:23)</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

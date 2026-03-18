@@ -756,7 +756,556 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y objetivo del curso</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Presentación y alcance</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Bienvenida y propósito de la clase sobre optimización basada en datos: Enfoque en recopilación, análisis e interpretación de datos para toma de decisiones. Objetivo: mejora continua y ventaja competitiva mediante adaptación rápida.</div>
+                  <div class="content-text">Integración de Machine Learning e optimización basada en datos: ML para reconocer patrones y realizar predicciones que automatizan procesos. Combinar KPIs definidos con modelos que procesan grandes volúmenes de datos. Importancia de arrancar con pilotos y escalar: iniciar con experimentos reproducibles (semilla aleatoria, p.ej. 42) y documentar resultados.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=256" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:04:16)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Comentarios finales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Resumen: ML como pilar de optimización de procesos y KPIs; técnicas clásicas y avanzadas aplicables según datos y objetivos: Importancia de iterar con PDCA, documentar y escalar con MLOps.</div>
+                  <div class="content-text">Agradecimientos y seguimiento: Profesor agradece la participación y solicita feedback para mejorar clases; recordar completar formulario de asistencia y subir ejercicios según indicaciones.</div>
+                  <div class="content-text">Clausura y contacto final: Confirmación de cierre de sesión y recordatorio de canales de contacto para dudas sobre diplomas o contenidos. Números y datos de contacto visibles en pantalla para consultas posteriores.</div>
+                  <div class="content-text">Despedida y agradecimientos finales: Agradecimientos reiterados a la audiencia y despedida formal; cierre de la sesión con buenos deseos para la noche.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=7095" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:58:15)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Fundamentos de la optimización basada en datos y el ciclo PDCA</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Concepto y beneficios</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Definición: convertir datos operativos en información procesable para mejorar procesos, productos y servicios: Resultados buscados: maximizar eficiencia, reducir costos, mejorar calidad y velocidad de respuesta al mercado. Objetivo comercial: reducir desperdicios y errores, optimizar recursos humanos y tecnológicos.</div>
+                  <div class="content-text">Relevancia en entornos dinámicos y competitivos: Las organizaciones que usan datos como activo estratégico se adaptan con mayor rapidez y precisión. El ciclo PDCA junto con modelos ML permite iterar y monitorear performance constantemente.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=489" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:08:09)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Ciclo Planificar-Hacer-Verificar-Actuar (PDCA)</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Planificar: establecer objetivos, definir metas y métodos, recolectar datos iniciales y diseñar plan de acción: Selección de KPIs alineados con estrategia; uso de herramientas analíticas y ML para pronósticos.</div>
+                  <div class="content-text">Hacer: implementar pilotos a pequeña escala para limitar riesgos y generar datos durante la implementación: Captura de métricas precisas para análisis posteriores; usar entornos reproducibles (Colab) para prototipado.</div>
+                  <div class="content-text">Verificar: comparar métricas con objetivos, detectar desviaciones y analizar causas raíz mediante pruebas estadísticas: Documentar lecciones aprendidas, éxitos y oportunidades de mejora; usar métricas de error y residuales para diagnóstico.</div>
+                  <div class="content-text">Actuar: estandarizar procesos exitosos o iniciar acciones correctivas y reiniciar el ciclo con ajustes: Escalabilidad del proyecto y retroalimentación continua; integrar despliegue mediante microservicios y contenedores.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=653" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:10:53)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Ejemplos y consideraciones operativas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Analogías y casos prácticos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Analogía del chef: ajustar receta mediante PDCA: Planificar cambios (levadura/fermentación), probar lote pequeño, evaluar textura/sabor y estandarizar o ajustar receta.</div>
+                  <div class="content-text">Retail: métricas de visitantes, pedidos y rotación de inventario para proyectar ventas y rotación de productos: Importancia de identificar estacionalidades y ajustar KPIs para evitar sesgos (ej. veranos en banca).</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=1131" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:18:51)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Riesgos y sesgos en medición</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Muestreo y distorsiones en encuestas de satisfacción: Prácticas como solicitar respuestas a conocidos pueden falsear NPS u otras métricas.</div>
+                  <div class="content-text">Importancia de mapear KPIs con objetivo estratégico y participación de áreas: Involucrar departamentos y centros de costo para fijar metas alcanzables y garantizar compromiso operacional.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=2039" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:33:59)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">KPIs: definición, propiedades y clasificación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Características y buenas prácticas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">KPIs SMART: específicos, medibles, alcanzables, relevantes y temporales: Deben ser numéricos, accionables y guiar la toma de decisiones. Revisión y adaptación periódica para reflejar cambios en estrategia o entorno.</div>
+                  <div class="content-text">Definición de targets, umbrales y límites críticos: Establecer valores deseados, rangos de advertencia y puntos críticos que indiquen problemas significativos. Usar KPIs derivados de modelos (probabilidad de falla, score de churn) como inputs operativos.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=1545" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:25:45)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Clasificación por nivel y función</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Nivel organizacional: KPIs estratégicos: Alineados con visión global, medidos típicamente trimestralmente (ej. crecimiento de ingresos, participación de mercado).</div>
+                  <div class="content-text">Nivel táctico: KPIs departamentales: Medición mensual para objetivos de áreas como ventas y marketing; ejemplos: leads, coste por adquisición.</div>
+                  <div class="content-text">Nivel operativo: KPIs diarios/operacionales: Miden eficiencia en procesos diarios (tiempos de ciclo, merma, tiempo de inactividad).</div>
+                  <div class="content-text">Clasificación por función: financieros, ventas/marketing, producción, atención al cliente, mantenimiento, logística, recursos humanos: Ejemplos: ROI y utilidad neta; NPS y tiempo de respuesta; OEE, tasa de rechazo; tasa de morosidad en banca.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=1794" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:29:54)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Aplicación práctica: medición, ETL y gobernanza de datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Fuentes de datos y limpieza</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Fuentes: ERP, CRM, sensores industriales, encuestas y feedback de clientes: Datos estructurados y no estructurados requieren diferentes técnicas (p.ej. NLP para texto).</div>
+                  <div class="content-text">ETL: extracción, transformación y carga: Extracción: conexión a bases de datos y APIs en tiempo real o batch. Transformación: limpieza de faltantes y duplicados, normalización, creación de variables derivadas. Carga: insertar datos limpios en data warehouse o data lake para modelado ML. Importancia de procesos reproducibles y control de versiones de datos para auditoría.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=2769" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:46:09)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Gobernanza, calidad y seguridad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Gobernanza de datos y políticas de calidad: Definir criterios mínimos de confiabilidad antes de incorporar datos como inputs de modelos. ETL robusto asegura limpieza continua, documentación de linaje y auditoría periódica.</div>
+                  <div class="content-text">Seguridad y cumplimiento normativo: Protección de datos sensibles de clientes y cumplimiento de normativas locales. Riesgos operativos por credenciales expuestas y necesidad de equipos de ciberseguridad.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=2934" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:48:54)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Analítica avanzada y modelos de Machine Learning aplicados</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Tipos de modelos y usos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Modelos de clasificación y detección de anomalías: Árboles de decisión, random forests; detección de anomalías (Isolation Forest, autoencoders) para mantenimiento predictivo y fraude. Importancia de balance de clases y técnicas como sobremuestreo/submuestreo o ajuste de pesos.</div>
+                  <div class="content-text">Modelos de series temporales y regresiones para pronóstico: Regresión lineal simple, múltiple y no lineal; incorporar variables externas como estacionalidad y promociones. Modelos ARIMA, SARIMA, Prophet o redes neuronales recurrentes para capturar estacionalidad y autocorrelación.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=3102" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:51:42)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Integración de ML con KPIs y planificación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Incorporación de modelos predictivos en la fase de planificación: Simulación de escenarios (p.ej. Monte Carlo) para anticipar impacto de variables antes de cambios operativos.</div>
+                  <div class="content-text">Requisitos para eficacia de ML sobre KPIs: Datos limpios, consistentes y estructurados; integración con ERPs y BI para alertas automáticas cuando KPIs salen de rango. MLOps y automatización del reentrenamiento para detectar concept drift y mantener performance.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=1496" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:24:56)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Implementación práctica en Python y ejemplo de regresión</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Preparación de datos y modelado básico</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Bibliotecas y flujo en Colab: importación de NumPy, Pandas, matplotlib, scikit-learn: Separación de datos en entrenamiento y prueba con train_test_split; convenciones habituales 80/20 o 70/30 y uso de semilla (p.ej. 42) para reproducibilidad.</div>
+                  <div class="content-text">Ejemplo de regresión lineal sobre datos de ventas: Crear variable mesnum como índice temporal, preparar X e Y, entrenar modelo lineal con fit y calcular errores (MAE, MSE, RMSE). Interpretación: MAE indica error promedio en unidades de ventas; MSE/RMSE penalizan errores grandes; visualizar dispersión y recta de ajuste para evaluar captura de tendencia vs estacionalidad.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=3290" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:54:50)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Evaluación y buenas prácticas de validación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Evitar entrenar y probar con los mismos datos: Uso correcto de división entrenamiento/prueba y validación cruzada para medir generalización del modelo.</div>
+                  <div class="content-text">Métricas de error y diagnóstico: Comparar errores absolutos y cuadráticos para evaluar desempeño predictivo y ajustar modelo según necesidad. Si el error requerido es muy bajo (p.ej. 2% de ventas) considerar modelos que capturen estacionalidad o estructuras temporales más complejas.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=3584" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:59:44)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Clasificación, detección de anomalías y modelos de clasificación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Flujo de entrenamiento y evaluación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">División de datos y reproducibilidad: Uso de split entrenamiento/prueba (p.ej. 80/20 o 70/30) y semilla fija (42) para comparabilidad de experimentos. Entrenamiento con fit ajusta pendiente y sesgo; predicción produce y_pred para comparar con y_test.</div>
+                  <div class="content-text">Evaluación con métricas y visualizaciones: Calcular MAE, MSE, RMSE; menores valores indican mejor ajuste. Visualizar dispersión, línea de predicción y residuales para diagnóstico; recta debe pasar por el centro de la nube de puntos si captura la tendencia.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=3602" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:02)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Modelos de clasificación y reporte</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Random Forest y árboles de decisión: Random Forest es un conjunto de árboles que promedian predicciones; adecuado para clasificación de defectos a partir de sensores.</div>
+                  <div class="content-text">Reporte de clasificación y matriz de confusión: Incluye precisión, recall (sensibilidad), F1 score y support; accuracy puede ser engañosa en datasets desbalanceados. Analizar verdaderos positivos/negativos y falsos positivos/negativos para entender desempeño por clase. En presencia de desbalance (clase minoritaria ~9%) usar sobremuestreo, submuestreo o ajuste de pesos para mejorar detección de la clase defectuosa.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=4149" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:09:09)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Detección de anomalías y mantenimiento predictivo</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Métodos y aplicación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Técnicas no supervisadas: Isolation Forest y autoencoders: Isolation Forest aisla outliers sin asumir forma de anomalía; parametrizar porcentaje de contaminación esperado (p.ej. 1%) y ajustar según realidad. Autoencoders útiles para señales complejas y detectar transacciones inusuales.</div>
+                  <div class="content-text">Visualización y acción operativa: Marcar índices anómalos en series temporales y registrar valores; permitir alertas en tiempo real, detención de máquina o inclusión en historial de mantenimiento proactivo.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=4656" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:17:36)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Beneficios y casos de uso</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Mantenimiento predictivo: Anticipa fallos usando vibración, temperatura y ruido; reduce tiempos de inactividad y costos de reparación.</div>
+                  <div class="content-text">Control de calidad automático: Inspección visual con CNNs para clasificar aceptable/defectuoso; integración con cámaras en línea y procesamiento de imágenes.</div>
+                  <div class="content-text">Detección de fraude y optimización logística: Anomalías en transacciones, optimización de rutas y gestión de inventarios mediante modelos de series temporales y aprendizaje por refuerzo para rutas.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=5239" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:27:19)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Desafíos, buenas prácticas y tendencias en Machine Learning</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Principales desafíos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Calidad y volumen de datos: Modelos tan buenos como sus datos; datos incompletos o ruido complican resultados. ETL robusto, limpieza continua y documentación del linaje son críticos.</div>
+                  <div class="content-text">Interpretabilidad e integración: Modelos complejos pueden ser cajas negras; emplear SHAP u otras técnicas para explicar decisiones. Integración con ERPs y sistemas existentes mediante microservicios (Docker) para despliegue y mantenimiento.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=5637" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:33:57)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Concept drift, MLOps y automatización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Concept drift y reentrenamiento: Monitoreo continuo del desempeño y reentrenamiento periódico con datos recientes; aprendizaje en línea cuando es necesario.</div>
+                  <div class="content-text">Tendencias: AutoML, MLOps y generación de datos sintéticos: Plataformas AutoML automatizan selección de algoritmos y ajuste de hiperparámetros. MLOps facilita ciclo desarrollo-operaciones, despliegue y monitoreo en producción. Modelos generativos para crear datos sintéticos cuando hay poco volumen real.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=5809" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:36:49)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Herramientas prácticas, implementación y recomendaciones operativas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Herramientas y entornos recomendados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Python y librerías: scikit-learn, TensorFlow, PyTorch para prototipado y producción: Uso de Colab para pruebas y entornos con restricciones; permite compartir trabajos sin instalar software localmente.</div>
+                  <div class="content-text">MLOps y despliegue: Contenedores (Docker) y APIs para exponer modelos; considerar latencia y despliegue on-premise vs nube según volumen y privacidad.</div>
+                  <div class="content-text">Plataformas y asistentes IA: Recomendaciones de herramientas complementarias para generación de código y análisis.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=6002" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:40:02)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Implementación en entornos restringidos y empaquetado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Estrategias para empresas con restricciones de instalación o permisos: Prototipado en Colab y presentación de resultados antes de solicitar acceso a infraestructuras on-premise o big data (Hadoop, Spark). Para grandes volúmenes usar Cloudera, Hadoop o Spark; Colab sirve para validar enfoques y preservar privacidad mediante ejemplos anonimizados.</div>
+                  <div class="content-text">Entregables y comunicaciones: Entregar resultados simples (capturas en Word/Excel o Streamlit básico) para facilitar aceptación y escalado posterior.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=6350" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:45:50)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="12">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">12</span>
+              <span class="section-title">Actividad práctica: tarea y cierre</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.1</span>
+                  <span class="subsection-title">Descripción de la tarea</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Análisis predictivo de fuga de clientes (telco): Objetivo: imputar columna churn (1 fuga, 0 retención), limpiar datos, dividir en entrenamiento/prueba y entrenar modelo (regresión logística). Entregable: pantallas en Word mostrando preparación de datos, mapa de calor, modelado, interpretación de coeficientes y, opcional, reporte en Streamlit.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=6216" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:43:36)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.2</span>
+                  <span class="subsection-title">Indicaciones finales y soporte</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Plazos y envío: Tarea no obligatoria pero recomendada; enviar por correo al profesor (contacto compartido por Macarena). Dudas y consultas por correo; material complementario y recursos serán proporcionados.</div>
+                  <div class="content-text">Recomendaciones prácticas: Guiarse en código de referencia (ej. Titanic para imputación) y practicar en plataformas como Kaggle; tarea diseñada para replicar proceso típico en entrevistas y proyectos reales.</div>
+                  <a href="https://www.youtube.com/watch?v=JbKDPjIJqJQ&start=6918" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:55:18)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

@@ -756,7 +756,504 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y objetivos de la sesión</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Propósito de la clase</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Comprender tipos de almacenamiento de datos utilizados en Big Data: Enfatiza la necesidad de soluciones más potentes que el almacenamiento clásico para datos masivos y dinámicos. Menciona proveedores de servicios en la nube (Amazon S3, Google Cloud, Azure) como opciones de escalabilidad y prueba gratuita para experimentación.</div>
+                  <div class="content-text">Identificar componentes clave de una arquitectura moderna de datos: Captura, almacenamiento, procesamiento, consultas, orquestación y visualización distribuidos. Aplicación ejemplar en industria minera: telemetría, sensores geológicos, drones y reportes financieros como tipos de datos con distintos requisitos.</div>
+                  <div class="content-text">Diferenciar arquitecturas Lambda y Kappa: Lambda: dos capas (batch y stream) para manejar histórico y tiempo real. Kappa: solo streaming, indicado si todo se genera en tiempo real; operativamente más complejo. Indicación de que las preguntas evaluarán elección de formatos, librerías y arquitecturas.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=366" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:06:06)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Archivos planos y CSV</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Características y usos principales: Texto tabular simple, valores separados por comas, fácil de leer y generar. Ideal para logs, telemetría y dispositivos IoT en entornos remotos con recursos limitados; captura local y envío periódico a sistemas centrales.</div>
+                  <div class="content-text">Limitaciones y consideraciones prácticas: Difíciles de escalar y consultar eficientemente sin herramientas adicionales. Recomendado usar como captura inicial y luego convertir a formatos más eficientes para análisis.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=750" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:12:30)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Tipos de almacenamiento y formatos de datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Bases de datos relacionales (SQL)</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Modelo y ventajas: Modelo entidad-relación clásico, datos estructurados y normalizados. Robusto, confiable, integridad transaccional que protege duplicidad y coherencia.</div>
+                  <div class="content-text">Aplicaciones y ejemplos: Sistemas donde la integridad y trazabilidad son críticos; herramientas de diseño como diagramas ER.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=982" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:16:22)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Bases de datos no relacionales (NoSQL)</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Características y compensaciones: Menos control transaccional, esquemas flexibles, mayor escalabilidad horizontal. Pérdida parcial de integridad a cambio de velocidad y capacidad para grandes volúmenes.</div>
+                  <div class="content-text">Casos de uso y ejemplos: Análisis de tendencias, almacenamiento masivo de eventos; menciones: MongoDB, Cassandra.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=1168" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:19:28)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.3</span>
+                  <span class="subsection-title">Formatos modernos eficientes: Parquet, Avro</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Parquet: Formato columnar binario, comprimido y optimizado para lectura selectiva y procesamiento analítico a gran escala. Uso recomendado para almacenar grandes volúmenes y consultas con motores como Spark, Presto, Trino o Hive. En archivos pequeños puede parecer más grande por sobrecarga estructural; en volúmenes grandes aporta compresión y velocidad.</div>
+                  <div class="content-text">Avro: Formato en filas, compacto para serialización/streaming; requiere esquema explícito. Uso típico con Kafka y para eventos y pipelines de streaming.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=1460" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:24:20)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Práctica en Colab: transformar y comparar formatos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Flujo práctico mostrado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Lectura de CSV con pandas y conversión a Parquet: Uso de pd.read_csv para crear DataFrame; df.to_parquet para convertir; ejemplo con dataset "Sensores Minas". Conversión entre CSV, JSON y Parquet para comparar tamaños y legibilidad.</div>
+                  <div class="content-text">Exportar múltiples formatos desde un DataFrame: Generación y descarga de CSV, JSON y Parquet; observación de que Parquet optimiza lectura y rendimiento para Big Data mientras CSV/JSON son más legibles.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=1669" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:27:49)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Problemas y consejos operativos en Colab</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Errores comunes al cargar archivos y ejecución en sesiones: Archivos no encontrados, instalaciones pendientes; recomendación de reiniciar kernel y ejecutar celdas en orden.</div>
+                  <div class="content-text">Buenas prácticas para organizar trabajo: Mantener cuadernos separados por propósito, subir archivos al espacio de trabajo o Google Drive antes de leerlos. Montar Drive y manejar rutas con cuidado; usar autorización y claves de servicio para integrar con cloud buckets cuando sea necesario.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=1904" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:31:44)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.3</span>
+                  <span class="subsection-title">Ejemplo práctico: simular un Data Lake combinando archivos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Combinación de fuentes y formatos: Simulación con tres archivos de turnos llegados en distintos momentos (CSV, JSON, Parquet). Uso de glob para listar archivos, bucles para concatenar DataFrames temporales y crear un archivo unificado.</div>
+                  <div class="content-text">Visualización y verificación: Mostrar conteos y métricas simples (p. ej. personas por turno, promedios) para validar el proceso de ingestión y combinación.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=3808" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:03:28)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Arquitecturas de datos: monolito vs distribuida y repositorios</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Evolución de monolitos a arquitecturas distribuidas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Diferencias clave entre arquitectura monolítica y distribuida: Monolito: captura, almacenamiento, procesamiento y visualización en una sola aplicación. Distribuida: componentes separados en clústeres, escalabilidad horizontal y eliminación de punto único de falla.</div>
+                  <div class="content-text">Impacto en procesos ETL y cinco etapas modernas: Evolución de ETL clásico a ELT y pipelines distribuidas. Cinco etapas en Big Data: ingesta, almacenamiento, procesamiento, consultas y orquestación. Orquestación (p. ej. Apache Airflow) coordina cuándo y cómo se ejecutan ingestas, transformaciones y consultas.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=3101" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:51:41)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Repositorios: Data Warehouse, Data Lake y Lakehouse</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Data Warehouse: Estructura centralizada, modelos rígidos, control y trazabilidad para análisis empresarial tradicional. Limitaciones en coste y rendimiento con volúmenes muy grandes.</div>
+                  <div class="content-text">Data Lake: Almacenamiento escalable y económico para datos crudos de cualquier estructura; riesgo de convertirse en "pantano de datos" sin gobernanza.</div>
+                  <div class="content-text">Data Lakehouse: Híbrido que combina flexibilidad del lake con capacidades de consulta y estructura del warehouse; ejemplos: Databricks Lakehouse, Apache Iceberg.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=3357" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:55:57)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Almacenamiento escalable y opciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Necesidad de escalabilidad y proveedores: Crecimiento exponencial de datos (duplicación cada ~2 años) exige infraestructura escalable o servicios gestionados. Opciones: Amazon S3 (ampliamente usado y coste-efectivo), Azure Data Lake, Google Cloud Storage; para “arquitectura abierta” HDFS/Hadoop.</div>
+                  <div class="content-text">Decisión entre servicio gestionado y despliegue propio: Servicios gestionados facilitan la operación; Hadoop/HDFS permite despliegue propio pero con mayor complejidad operativa.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=3660" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:01:00)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Consideraciones operativas y conclusiones prácticas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Ventajas y desventajas de enfoques y servicios</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ventajas de arquitecturas modernas y servicios en la nube: Escalabilidad, velocidad, outsourcing de complejidad, modelos de pago por uso y accesibilidad a capacidades (IA, BigQuery, etc.).</div>
+                  <div class="content-text">Desventajas y decisiones de diseño: Costes, necesidad de gobernanza y riesgo de diseño pobre (pantanos de datos); complejidad operativa si se opta por desplegar local.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=3475" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:57:55)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Aplicación al caso minero y recomendaciones finales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Adaptación al contexto minero: Uso de CSV/telemetría para sensores remotos y dispositivos de bajo consumo; ingestión posterior a lake/lakehouse para análisis. Almacenamiento distribuido y Lakehouse recomendado para mezclar datos de sensores, drones, geología y reportes financieros que requieren consultas rápidas.</div>
+                  <div class="content-text">Recomendaciones prácticas: Elegir formato y arquitectura según requisitos de integridad, latencia y tipo de consulta. Priorizar servicios gestionados y gobernanza clara; usar Parquet para grandes volúmenes y mantener esquemas para interoperabilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=3599" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:59:59)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Herramientas y componentes del ecosistema</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Herramientas por etapa del flujo</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ingesta: Apache Kafka, MQTT para captura de streams y eventos desde sensores, drones y dispositivos IoT.</div>
+                  <div class="content-text">Almacenamiento: HDFS (arquitectura abierta), S3 (Amazon), Azure Data Lake, Google Cloud Storage.</div>
+                  <div class="content-text">Procesamiento: Apache Spark (recomendado), Apache Flink (mencionado).</div>
+                  <div class="content-text">Consultas: Spark SQL para procesamiento; motores ligeros para consultas interactivas: Trino (Presto), Hive, Presto.</div>
+                  <div class="content-text">Orquestación: Apache Airflow como herramienta popular para gestionar pipelines y dependencias entre tareas.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=4693" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:18:13)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Integración práctica de herramientas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recomendación de pila homogénea cuando sea posible: Uso coherente de herramientas (por ejemplo, Apache Kafka + Spark + Airflow) facilita integración y operaciones.</div>
+                  <div class="content-text">Consideraciones de recurso y coste: Con pocos recursos, soluciones basadas en Hadoop pueden ser una alternativa; con escala, preferir servicios cloud gestionados.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=4836" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:20:36)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Resumen de actividades finales y próximos pasos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Actividades prácticas realizadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Combinar archivos de distintos turnos y formatos para simular un Data Lake sencillo: Uso de bucles, glob, pandas y conversión a Parquet; visualización de promedios y conteos.</div>
+                  <div class="content-text">Creación de datos aleatorios para practicar: Generar distribuciones con numpy/pandas y convertir entre pandas DataFrame y Spark DataFrame para ensayar procesamiento distribuido.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=4989" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:23:09)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Próximas sesiones y enfoque</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Profundizar en Spark y pipelines: Trabajar con PySpark en detalle, practicar transformaciones y orquestación de pipelines con Airflow.</div>
+                  <div class="content-text">Desplegar ejemplos en la nube: Mostrar integración completa con Google Cloud Storage y otros servicios, y proporcionar grabaciones o ejercicios guiados para quienes quieran experimentar con sus créditos gratuitos.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=4992" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:23:12)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Prácticas con Spark y Pandas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Pasar de Pandas a Spark y ejemplos básicos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Flujo de trabajo: Crear datos con pandas, convertir a DataFrame de Spark para procesamiento distribuido. Mostrar con show() en Spark vs capacidades de manipulación más ricas en Pandas.</div>
+                  <div class="content-text">Casos de uso y escala: Para volúmenes pequeños (centenas de filas) Pandas es más ágil; para cientos de miles o más, Spark es preferible.</div>
+                  <div class="content-text">Operaciones básicas en Spark: Agregaciones (AVG), groupBy, mostrar primeros N registros; guardar resultados en Parquet para consumo por motores de consulta.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=5296" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:28:16)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Manejo de archivos Parquet con Spark</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Escritura y lectura: Spark suele escribir Parquet como directorios con múltiples archivos de partición. Leer con spark.read.parquet(...) y usar show() para visualización; convertir a pandas cuando convenga.</div>
+                  <div class="content-text">Ventajas prácticas: Parquet facilita consultas por columnas y uso con motores como Trino/Presto/Hive; recomendado para grandes volúmenes.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=5720" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:35:20)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Demostración y recursos en la nube</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Uso de Google Cloud y creación de buckets</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Acceso y prueba gratuita: Google Cloud ofrece créditos y periodo de prueba (registro con tarjeta requerida pero no cobro inmediato) para experimentar con buckets, BigQuery y servicios gestionados.</div>
+                  <div class="content-text">Crear proyecto y bucket: Flujo: crear proyecto → crear bucket (nombre, región, clase de almacenamiento, políticas de acceso y retención) → cargar datos y administrar permisos.</div>
+                  <div class="content-text">Seguridad y claves de servicio: Crear cuentas de servicio y generar claves JSON para autenticación; descargar el JSON y usarlo en scripts o en PySpark para acceder al bucket.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=6433" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:47:13)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Integración práctica pendiente y recomendaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejercicio completo en próximas clases: Plan para mostrar cómo conectar Spark/PySpark con cloud storage usando claves de servicio y cómo desplegar un flujo completo de ingestión, procesamiento y almacenamiento.</div>
+                  <div class="content-text">Observaciones finales sobre compatibilidades: Algunas librerías (p. ej. conectores Hadoop) pueden requerir versiones específicas; prever ajustes cuando se trabaje con entornos locales vs servicios gestionados.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=6904" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:55:04)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Cierre de la sesión y comunicación final</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Conclusión y próximos pasos anunciados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Resumen de cierre y continuidad: Anuncio de que en la siguiente sesión se trabajará un ejemplo completo para tomar decisiones a partir de los resultados, profundizando en Pandas y su integración con Spark. Se invita a enviar consultas, peticiones u opiniones para orientar la siguiente clase.</div>
+                  <div class="content-text">Logística y recursos compartidos: Profesor indica que en minutos se compartirá por el grupo de la clase la relación de la sesión y el formulario que los alumnos deben completar. Recordatorio de canales de contacto para dudas sobre los cursos y la institución.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=7201" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:01)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Modalidad de finalización y despedida</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Cierre formal de la sesión: Se da por concluida la clase tras recordar la disponibilidad de soporte y los números en pantalla para consultas.</div>
+                  <div class="content-text">Interacción y agradecimientos: Comentarios de alumnos sobre la dinámica de la clase y despedida colectiva con indicación de la próxima reunión.</div>
+                  <a href="https://www.youtube.com/watch?v=TOA8WnLM5gU&start=7298" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:01:38)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

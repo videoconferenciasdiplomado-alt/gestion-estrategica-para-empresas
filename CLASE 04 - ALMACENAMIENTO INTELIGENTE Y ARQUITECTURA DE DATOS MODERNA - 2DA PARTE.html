@@ -756,7 +756,594 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Presentación, APIs y formatos de datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Estructura general y metas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Bienvenida y objetivos: profundizar recolección y captura de datos, especialmente APIs: Dos partes: recolección automática mediante APIs y exploración/preparación de datos. Enfoque práctico: uso de Google Colab, Pandas; limpieza, imputación y manejo de datos; ejercicio final con Orange.</div>
+                  <div class="content-text">Principios guía para Data Analytics y Big Data: Calidad de datos: datos bien obtenidos y confiables. Generación de valor: aplicaciones prácticas para ingresos o ahorro en empresas. Contextualización: conocer el origen de los datos y su significado antes de procesarlos.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=209" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:03:29)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Concepto y uso de APIs</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Definición de API: Application Program Interface para acceder a datos de sitios u organizaciones: Uso en Big Data para integrar fuentes externas y automatizar recolección. Diferencia de contexto: desarrolladores web integran APIs en productos; en data analytics se extraen y almacenan datos para análisis.</div>
+                  <div class="content-text">Autenticación y tipos de APIs: API keys y contraseñas secretas para restringir acceso a usuarios autorizados. Públicas (gratuitas) y privadas (de pago); muchas APIs comerciales requieren suscripción y aplican rate limiting.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=675" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:11:15)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.3</span>
+                  <span class="subsection-title">Formatos y estructuras comunes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">JSON como formato predominante: Ventajas: legible, ligero y ampliamente usado para transmitir datos entre servidor y cliente. Alternativa histórica: XML, menos eficiente para muchos casos modernos.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=923" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:15:23)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.4</span>
+                  <span class="subsection-title">Preparación del entorno y librerías</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Herramientas y plataforma: Google Colab para ejecutar código, copiar y ejecutar paso a paso: Librerías principales: requests para solicitudes HTTP y pandas (pd) para manipulación y DataFrames. Atención al entorno de ejecución: cerrar sesiones previas o reiniciar runtime si hay errores persistentes.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=1071" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:17:51)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Ejemplos prácticos y demostraciones en Python/Colab</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Ejemplo: API meteorológica (Open-Meteo)</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Configuración inicial: coordenadas (latitud/longitud) en decimal y construcción del endpoint URL: Coordenadas negativas para sur/oeste; especificar tipo de previsión (horaria, diaria).</div>
+                  <div class="content-text">Flujo de extracción y control de errores: request.get(URL); comprobar response.status_code == 200 antes de parsear. response.json() para convertir JSON y extraer secciones como current_weather.</div>
+                  <div class="content-text">Conversión a DataFrame y visualización: pd.DataFrame() o pd.json_normalize() según la estructura del JSON. Manejar if/else para gestionar errores y evitar fallos en pipelines automáticos.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=1179" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:19:39)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Ejemplo: API de noticias (News API)</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Registro y uso de API key personal: Cada usuario debe registrarse (p. ej. con Gmail) y obtener su API key; introducirla en el notebook como variable segura. Algunos proveedores son gratuitos para pruebas; otros exigen pago.</div>
+                  <div class="content-text">Flujo de consulta y extracción: Construir URL/endpoint según documentación (p. ej. top headlines en tecnología), realizar request, comprobar status_code y extraer "articles". Usar pd.json_normalize(articles) para normalizar, seleccionar columnas útiles (title, source.name, publishedAt) y mostrar resultados parciales.</div>
+                  <div class="content-text">Aplicaciones prácticas: Automatizar ticker de noticias para blogs o apps; integrar en front-ends para mostrar titulares actualizados.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=3630" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:30)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.3</span>
+                  <span class="subsection-title">Ejemplo: recolección periódica y acumulación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Loop de muestreo con time.sleep para crear histórico: Crear dftotal vacío y concatenar cada muestra; añadir timestamp como columna para series temporales. Ajustar intervalo según necesidad (ej. 10 s en demo, 30 min en producción).</div>
+                  <div class="content-text">Uso posterior en Pandas: Procesar, graficar y analizar cambios temporales (temperatura, radiación). Aplicación: monitorización de radiación para gestión de paneles solares.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=2034" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:33:54)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Fuentes, simuladores y APIs específicas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">APIs públicas y recursos para datasets</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recomendaciones de sitios para practicar y datasets: Kaggle: datasets, competiciones y cursos (Python, Pandas, visualización, SQL); posibilidad de descargar datasets grandes y trabajarlos en Colab. World Bank Open Data y otros repositorios institucionales con APIs y metadatos.</div>
+                  <div class="content-text">Competencias y aprendizaje: Participar en retos para practicar Machine Learning y explorar datasets reales; usar ChatGPT para generar código de apoyo pero revisar resultados.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=448" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:07:28)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">APIs de prueba y generación de datos ficticios</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Herramientas para simular APIs: Mockaroo, DummyJSON, DamiJSON: Generan JSONs ficticios para probar extracción y depuración sin depender de proveedores reales. Útiles para desarrollar y depurar lógicas de ingestión y pruebas unitarias.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=2568" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:42:48)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.3</span>
+                  <span class="subsection-title">APIs comerciales, limitaciones y proveedores de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ejemplos de APIs de mercado (p. ej. datos de metales): Proveedores ofrecen datos especializados con planes y precios por acceso; autenticación por API keys.</div>
+                  <div class="content-text">Limitaciones técnicas y de uso: Rate limiting en servicios gratuitos y costos en APIs comerciales; necesidad de leer documentación para endpoints y cuotas.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=3024" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:50:24)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Exploración y preparación de datos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Principios de limpieza y exploración</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Importancia de preparar datos grandes: Big Data requiere depuración antes del análisis: Principio de calidad y principio de contexto: conocer origen y significado de variables antes de tomar decisiones de limpieza.</div>
+                  <div class="content-text">Técnicas de exploración inicial: Estadística básica: medias, medianas, desviación estándar; visualizaciones: histogramas, boxplots, scatter plots. Identificar dos fuentes típicas de error: valores faltantes (NA) y valores atípicos (outliers).</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=4591" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:16:31)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Imputación y manejo de valores faltantes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Valores faltantes: NA, Not Available o formatos heterogéneos en datasets: Opciones: eliminar filas con NA (dropna), reemplazar por media/mediana/moda (imputación) o valores específicos según contexto. Riesgos: imputar altera datos reales; decidir por variable y contexto (p. ej. imputar solo en var1, eliminar si faltan en var2).</div>
+                  <div class="content-text">Valores atípicos y decisión de exclusión: Outliers pueden deberse a errores de medición o variabilidad real; se puede imputar, truncar o eliminar según justificación contextual.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=4689" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:18:09)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.3</span>
+                  <span class="subsection-title">Ejemplos prácticos de imputación y limpieza en Colab</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Flujo para trabajar con imputation.csv en Colab: Subir archivo al entorno (pestaña Archivos → arrastrar), importar con pd.read_csv('content/imputation.csv') y visualizar.</div>
+                  <div class="content-text">Operaciones básicas con Pandas: dropna() para eliminar filas con NA y ver reducción de muestras. fillna(valor) para reemplazar NA (ej.: 100 en demo), con aplicación selectiva por columna usando df['var1'].fillna(). drop_duplicates() para eliminar filas duplicadas según todas las columnas o subset (ej.: eliminar respuestas repetidas en encuestas por DNI o email).</div>
+                  <div class="content-text">Manejo de warnings y versiones: Revisar FutureWarning y compatibilidades de funciones; validar que las operaciones hayan ejecutado el efecto esperado tras cada cambio.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=4915" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:21:55)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Trabajo con datasets grandes: Kaggle y ejemplo práctico</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Descarga e importación de datasets</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de Kaggle para obtener datasets grandes: Descargar dataset como ZIP desde la página (botón Download dataset), suscribirse si es necesario y subir el CSV al entorno de Colab. Ejemplo: cpsdata.csv (~15 MB) con encuestas de demografía y empleo en Estados Unidos (2013).</div>
+                  <div class="content-text">Carga en Pandas y primeras inspecciones: pd.read_csv() a DataFrame; usar df.shape, len(df) y df.describe() para resumen de filas, columnas y estadísticas. Evitar imprimir todo el DataFrame grande: usar head(), tail() y resúmenes.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=5755" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:35:55)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Exploración del dataset CPS</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Contenido y columnas relevantes: Variables: región, estado, código metropolitano, edad, estado civil, sexo, educación, raza, etnicidad (hispanic), país de nacimiento, ciudadanía, estatus de empleo e industria. Notas: industria disponible solo si el entrevistado está empleado; por ello habrá vacíos en empleo/desempleo.</div>
+                  <div class="content-text">Filtrado y conteo por industria: Eliminar NA en columna industria para análisis de sectores (dropna subset sobre industria). Calcular LEN del subset filtrado y counts por industria para identificar sectores más comunes (servicios educacionales y de salud, comercio, manufactura, construcción, finanzas, transporte, agricultura, etc.).</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=6180" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:43:00)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.3</span>
+                  <span class="subsection-title">Planteamiento de hipótesis y análisis orientado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Definir hipótesis antes de analizar (p. ej. qué industrias emplean más a hispanos): Pasos: obtener población general por industria, filtrar por hispanidad y comparar proporciones para detectar sobrerrepresentación. Interpretación: distinguir entre preferencia y necesidad; contextualizar con demografía y factores socioeconómicos.</div>
+                  <div class="content-text">Uso del Big Data para validar intuiciones: Evitar conclusiones por observación anecdótica; respaldar decisiones con datos y métricas (nulo sin verba: datos que soporten afirmaciones).</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=6871" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:54:31)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Otras fuentes y herramientas de apoyo</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Repositorios y buscadores de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Fuentes adicionales: World Bank, OECD, Statista, Data Research, Our World in Data, Arboard/Data Mining agregadores y buscadores especializados. Cada plataforma tiene ventajas (visualizaciones, descargas en PDF/Excel/PNG/PPT, APIs o datos abiertos).</div>
+                  <div class="content-text">Estrategia de búsqueda: Usar Google y ChatGPT como asistentes para encontrar APIs o generar código de extracción; siempre revisar y validar resultados generados automáticamente.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=7050" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:57:30)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Herramientas complementarias y recomendaciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">ChatGPT y asistentes: generar ejemplos de código, explicar APIs y proponer pipelines: Usar con precaución: revisar y validar código; ChatGPT no reemplaza juicio humano ni verificación de resultados. Considerar suscripciones (p. ej. ChatGPT Plus/4o) para mayor capacidad, pero evaluar coste-beneficio.</div>
+                  <div class="content-text">Herramientas y plataformas emergentes: Code editors avanzados, integraciones con colabs y mejoras en ecosistema que facilitan trabajo con datos grandes; explorarlas en tiempo libre.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=7095" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:58:15)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Recursos locales, GIS y bancos de datos nacionales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Bases de datos especializados y académico-industrias</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Repositorios académicos y profesionales: IEEE dataport: colecciones como imágenes de rayos X de pecho útiles para entrenar modelos de visión por computador; posible acceso restringido o pago. GitHub y repositorios públicos con scrapers o APIs para datos específicos (ej.: códigos de viaje, microdatos).</div>
+                  <div class="content-text">Uso y limitaciones de fuentes académicas: Muchos recursos son valiosos para IA y entrenamiento de modelos, pero revisar licencias y costos de acceso.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=7205" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:05)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Datos gubernamentales y GIS</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Portales estatales y sistemas GIS: INEI y Visor Geo Perú: datos de centros poblados, encuestas sobre pobreza, infraestructura, programas sociales y proyectos de inversión pública. Mapas sectoriales (Minem, sistemas eléctricos) con información geoespacial que puede requerir web scraping avanzado o interacción con APIs específicas.</div>
+                  <div class="content-text">Dificultad de extracción y herramientas necesarias: Web scraping de GIS suele requerir conocimientos de JavaScript, manejo de APIs geoespaciales y/o uso de herramientas de automatización; puede ayudar la IA para generar scripts. Algunos visores permiten exportar datos, otros requieren extracción personalizada.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=7319" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:01:59)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.3</span>
+                  <span class="subsection-title">Sectores con datos abiertos relevantes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Energía y sistema interconectado (ESEIN/COES): Datos en tiempo real o casi real sobre generación por centrales, líneas de transmisión, estado de la red, mix renovable vs térmico. Aplicaciones: monitoreo de generación, análisis de integración de renovables, evaluación de proyectos de interconexión.</div>
+                  <div class="content-text">Bancos de inversión y proyectos públicos: Portales con información sobre proyectos de inversión pública y consultas avanzadas útiles para análisis de impacto y planificación.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=7423" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:03:43)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Caso práctico con Orange: importación, filtrado e imputación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Apertura e importación del CPS en Orange</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Carga del CSV en Orange: Importar cpsdata.csv mediante File → Import → CSV; Orange muestra la tabla con todos los registros (ej.: 131.302 instancias, 32k+ registros por segmento). Ver la tabla con Data Table para inspección inicial sin cargar todo en código.</div>
+                  <div class="content-text">Selección de columnas relevantes: Seleccionar columnas industry e hispanic para el análisis comparativo y arrastrarlas a Features en Orange.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=8012" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:13:32)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Filtrado de la población objetivo y manejo de NA</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Filtrar hispanos y remover no hispanos: Usar Select Rows con condición hispanic == 1 para quedarse solo con individuos hispanos. Comprobar salida en Data Table para asegurar que solo queden instancias con hispanic = 1.</div>
+                  <div class="content-text">Manejar registros sin información de industria: Filtrar o usar Select Rows con condición "is one of" para conservar solo categorías de industria válidas. Alternativa: usar Impute → remover instancias con valores desconocidos para eliminar filas con industria ausente. Verificación de conteos después del filtrado (ej.: 8.177 instancias tras eliminar missing en industria).</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=8311" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:18:31)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.3</span>
+                  <span class="subsection-title">Visualización y comparación de distribuciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Distribución por industria de hispanos: Usar widget Distribution en Orange para ver proporciones por industria entre hispanos: educación, ocio y recreo, comercio, gestión y profesionales, construcción, manufactura, etc. Observación preliminar: educación y comercio aparecen con representación notable; manufactura y otros sectores pueden ser menores.</div>
+                  <div class="content-text">Comparación con población general: Repetir el proceso para la población general (sin filtrar hispanic) y comparar proporciones por industria. Interpretación requiere estadísticas y contextualización demográfica para evitar conclusiones sesgadas.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=8605" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:23:25)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Buenas prácticas y consideraciones finales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Calidad, hipótesis y uso racional de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Requisitos para análisis confiable: Datos verídicos y bien ordenados: limpieza e imputación adecuados antes de análisis. Hipótesis racional: formular preguntas con lógica y aportes teóricos; los resultados estadísticos deben interpretarse en contexto.</div>
+                  <div class="content-text">Escala y representatividad: Trabajar con grandes volúmenes implica filtrar y reducir (ej.: de 130k a 80k) para obtener subconjuntos de calidad; esto no invalida el análisis si la muestra resultante es adecuada.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=8825" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:27:05)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Aplicaciones sectoriales y errores comunes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Control y automatización: En sectores de control es habitual filtrar lecturas fuera de rango (errores de sensor) más que ausencias; definir reglas claras para truncado o reemplazo.</div>
+                  <div class="content-text">Limitaciones y validación: No confiar ciegamente en resultados automatizados; validar scripts, scrapers y transformaciones; revisar licencias y límites de APIs.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=8911" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:28:31)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Cierre, tareas sugeridas y próximos pasos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Sugerencias para practicar</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Explorar APIs y datasets relacionados con intereses personales (defensa, movilidad, salud, criptomonedas, ciudades inteligentes, etc.): Inscribirse en Kaggle y descargar cpsdata.csv para los siguientes ejercicios prácticos. Probar simuladores de APIs para depurar flujos sin depender de proveedores externos.</div>
+                  <div class="content-text">Proyecto sugerido y trabajo en equipo: Desarrollar pequeñas aplicaciones o análisis para intereses propios; formar grupos y presentar avances la próxima clase para recibir retroalimentación.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=4356" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:12:36)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Plan para la siguiente clase</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Próxima sesión: procesamiento y análisis más profundo de datos adquiridos: Empezar a aplicar técnicas de limpieza, imputación y análisis exploratorio sobre datasets grandes (ej.: CPS). Preparar preguntas específicas o ejemplos que se quieran revisar con antelación para optimizar la retroalimentación en clase.</div>
+                  <a href="https://www.youtube.com/watch?v=HEaVbou5_No&start=4404" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:13:24)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

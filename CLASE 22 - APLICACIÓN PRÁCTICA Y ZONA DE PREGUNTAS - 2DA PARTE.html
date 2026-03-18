@@ -756,7 +756,233 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Introducción y cierre de interacción con estudiantes</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Comentarios y experiencias de alumnos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Opiniones sobre el curso y temas que más gustaron: Interés en redes neuronales, estructura y desarrollo práctico. Aplicaciones prácticas propuestas por alumnos: ventilación, mantenimiento e inspecciones.</div>
+                  <div class="content-text">Peticiones de seguimiento y contactos posteriores: Profesor ofrece continuar comunicación por WhatsApp para proyectos específicos. Estudiantes expresan disposición a colaborar y a recibir retroalimentación.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=0" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:00:00)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Ruta de aprendizaje y consejos del profesor</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Origen del interés y experiencia profesional del profesor: Formación en electrónica, reencuentro con redes neuronales y enseñanza desde 2011. Integración de trabajo académico y aplicación práctica en empresas y tesis.</div>
+                  <div class="content-text">Recomendaciones para aprender Machine Learning: Practicar con Kaggle y Pandas, participar en competencias para acelerar aprendizaje. Autoentrenamiento: empezar con teoría, luego práctica con datos reales.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=617" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:10:17)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Estructura del pipeline de datos y herramientas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Fases del pipeline y herramientas asociadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Ingesta y captura de datos: APIs, web scraping para retail, IoT y MQTT (Mosquitto) para datos de sensores. Fuentes comunes: CSV y almacenamiento local o en Google Drive.</div>
+                  <div class="content-text">Almacenamiento e integración: Bases SQL, NoSQL, BigQuery; considerar nube solo si es necesario para entrenamiento. Google Cloud ofrece créditos gratuitos para practicar.</div>
+                  <div class="content-text">Procesamiento y modelamiento: Entornos: Python, Google Colab, Visual Studio Code. Librerías: Pandas, Scikit-Learn, TensorFlow, Keras; herramientas visuales: Orange.</div>
+                  <div class="content-text">Consulta, visualización y orquestación: Visualización con Matplotlib, Seaborn; dashboards con Power BI y Tableau para presentación. Integración de modelos en producción mediante backend Python y archivos .pkl para frontend. Orquestación y toma de decisiones automatizada con cuidado según contexto.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=1711" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:28:31)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Consideraciones operativas y ciclo de vida</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Modelos en tiempo real y despliegue: Dificultad de integrar modelos predictivos en Power BI/Tableau; uso de APIs o webapps es más práctico. Guardado de artefactos y modelos entrenados para reutilización (save/load model).</div>
+                  <div class="content-text">MLOps y mantenimiento continuo: Necesidad de ingestión constante, reentrenamiento y reemplazo de modelos. Integración con ERP y procesos organizacionales para maximizar valor.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=1884" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:31:24)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Modelos, técnicas y conceptos clave de Machine Learning</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Tipos de redes y modelos utilizados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Redes y arquitecturas principales: Perceptrón simple y multilayer perceptron (MLP) como base clásica. CNN para datos espaciales e imágenes; RNN/LSTM para series temporales y dependencias a largo plazo.</div>
+                  <div class="content-text">Modelos clásicos y de ensamblado: Regresión lineal y logística para problemas simples y forecasting. Árboles, Random Forest, Gradient Boosting, XGBoost para clasificación y regresión. Ensambles como Stacking y Adaboost para mejorar rendimiento en conjuntos desequilibrados.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=2205" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:36:45)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Entrenamiento, evaluación y problemas comunes</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Proceso de entrenamiento y parámetros relevantes: Backpropagation para ajuste de pesos; hiperparámetros críticos: epochs y learning rate. Funciones de activación: ReLU en capas intermedias, sigmoide para salidas binarias.</div>
+                  <div class="content-text">Problemas como overfitting y técnicas de mitigación: Overfitting por exceso de entrenamiento; soluciones: regularización, más datos, simplificar modelo. Técnicas específicas: dropout para desactivar neuronas y reducir sobreajuste.</div>
+                  <div class="content-text">Métricas y evaluación de modelos: Para variables continuas: métricas de error (RMSE, MAE) y evaluación de precisión en regresión. Para clasificación: matriz de confusión, precisión, recall, F1, verdadera/falso positivo/negativo. Considerar interpretabilidad según algoritmo (p. ej. CN2, decision trees son más transparentes).</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=2454" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:40:54)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Recursos, prácticas y guías para implementación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Materiales de certificación y buenas prácticas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Certificaciones y plataformas recomendadas: AWS Certified Practitioner, Google Cloud Professional ML Engineer, Azure y cursos en Udemy/Datacamp. Uso de Google Cloud Services, Vertex AI para entrenamiento en la nube y organización de artefactos.</div>
+                  <div class="content-text">Guías y estándares: Buenas prácticas de Google Cloud, IBM AI Practice y estándares ISO JTC1/SC42 para IA. Documentos de referencia sobre organización de artefactos, monitoreo y entrenamiento automático.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=2298" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:38:18)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Herramientas prácticas y recomendaciones finales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Herramientas específicas según etapa: Orange para enseñanza visual y prueba rápida de modelos; Kaggle como repositorio de datasets y competencias. Visualización y dashboards: Matplotlib, Seaborn, Power BI, Tableau; integración mediante backend Python.</div>
+                  <div class="content-text">Aplicaciones destacadas y ejemplos de uso: Mantenimiento predictivo y diagnóstico por imágenes (inspecciones) usando Deep Learning y modelos de serie temporal. Casos de uso en scoring crediticio, detección de fraude, secuenciación genética y análisis de sentimiento con Naive Bayes.</div>
+                  <div class="content-text">Consejos operativos finales: Empezar con modelos simples antes de pasar a arquitecturas complejas; experimentar y automatizar búsqueda de hiperparámetros. Aprovechar recursos publicados (GitHub, Kaggle) y herramientas como ChatGPT para búsqueda y aprendizaje de implementaciones existentes.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=1885" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:31:25)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Despliegue en la nube y recomendaciones de plataformas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Integración de modelos y servicios en la nube</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Escenarios y herramientas para despliegue: Modelos entrenados con Scikit-Learn pueden empaquetarse y desplegarse en Google Cloud Services mediante jobs o APIs. Uso de Google Cloud Storage para guardar artefactos y Vertex AI para ejecución y entrenamiento en la nube.</div>
+                  <div class="content-text">Alternativas y consideraciones de proveedor: Google Cloud recomendado por créditos gratuitos y facilidad para aprender la plataforma. IBM como opción genérica fuera de Google para empresas que buscan soluciones específicas y maduras. Elección de plataforma según coste, soporte, requisitos regulatorios y familiaridad del equipo.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=3600" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:00)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Estándares, complejidad y precauciones</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dificultad de estandarización y adopción profesional: Algunos estándares y prácticas avanzadas pueden resultar complejos y requerir especialistas. Evaluar si conviene profundizar en estándares formales o usar soluciones prácticas que faciliten la implementación.</div>
+                  <div class="content-text">Comunicación final y cierre del curso: Profesor comparte grabación y formulario de asistencia; invita a seguir en contacto y felicita por completar el diplomado. Canales de soporte y contacto para dudas sobre diplomados o DMG disponibles tras la sesión.</div>
+                  <a href="https://www.youtube.com/watch?v=BpWIDYU_NxY&start=3630" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:30)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

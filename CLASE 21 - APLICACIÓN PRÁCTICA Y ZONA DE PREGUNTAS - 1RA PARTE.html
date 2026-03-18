@@ -756,7 +756,508 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Inicio y enfoque de implementación</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Presentación y organización de la sesión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Profesor José Chávez asume la clase y coordina pausas y tiempos: Se acuerda que el descanso (break) se definirá según el ritmo de la clase. Se pide que entren más personas y que la mayoría realice la práctica.</div>
+                  <div class="content-text">Objetivo de la sesión: práctica completa y funcional del pipeline: Enfatiza ejecutar un ejemplo realista y utilizable en empresas. Explica razones para evitar implementaciones en la nube que requieran tarjeta o tiempo.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=554" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:09:14)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Decisiones sobre entorno y herramientas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Comparación entre implementación en nube profesional y soluciones sencillas: Plataformas: Google Cloud, Azure, AWS; costos y requisitos (tarjeta, tiempo). Recomendación: aprender a usar nube pero presentar alternativa gratuita y práctica.</div>
+                  <div class="content-text">Elección de herramientas gratuitas y prácticas para el pipeline: Uso de Kaggle para datos y entrenamiento en Colab con pandas. Introducción a Hugging Face: creación rápida de cuenta para integraciones y despliegues ligeros. Posibilidad de exportar a Power BI pero con limitaciones de automatización.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=663" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:11:03)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Automatización, dashboards y consideraciones de despliegue</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Power BI, Excel y presentación de resultados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Opciones de visualización: Power BI y Excel comparadas: Power BI produce dashboards atractivos pero puede ser inflexible y poco automático. Limitaciones de Power BI: cargas manuales, integración con scripts de Python, necesidad de programación para automatizar.</div>
+                  <div class="content-text">Enfoque práctico del curso: dashboards funcionales y directos: Prioridad en un buen modelo por encima de un dashboard estético. Se mostrarán dos enfoques: muy manual en Power BI y uno automatizado más práctico.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=886" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:14:46)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Despliegue y orquestación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Inferencia rápida y ciclo de vida del modelo: Una vez entrenado, un modelo pequeño devuelve predicciones en segundos. El modelo se usa hasta que cambie el entorno; luego se reentrena con nuevos datos.</div>
+                  <div class="content-text">Aplicaciones donde conviene automatizar decisiones: Casos con necesidad de reactividad continua y 24/7 (líneas de producción, transporte aéreo). Ejemplos: ajuste de velocidad de producción en tiempo real, priorización de órdenes, rutas logísticas.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=2382" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:39:42)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Casos prácticos elegidos: mantenimiento predictivo y detección de fraude</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Selección de datasets y motivos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Elegidos: mantenimiento predictivo y detección de fraude con tarjeta de crédito: Motivo: variables numéricas, facilidad de preparación, aplicabilidad y datos reales en Kaggle. Credit Card Fraud Detection muy popular; mantenimiento predictivo relacionado con área del profesor.</div>
+                  <div class="content-text">Preparación del entorno y materiales: Indicación para descargar datasets, abrir cuadernos Colab y crear cuenta en Hugging Face. El instructor compartirá enlaces y el notebook de Colab correspondiente.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=1137" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:18:57)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Caso práctico: predicción de velocidad óptima de producción</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Descripción del dataset y variables clave: Columnas: inventario, demanda proyectada, capacidad disponible, tiempo de entrega, operarios disponibles, velocidad óptima (target). Interpretación: velocidad óptima depende de capacidad, inventario, demanda y recursos humanos.</div>
+                  <div class="content-text">Enfoque de modelado y evaluación: Preprocesado: separar target, escalar variables, split train/test. Modelo propuesto: MLP (regresión) con ajuste de épocas y capas. Métricas: R2 como medida principal; MSE y MAE como referencias dependientes de magnitud. Ejemplos de ajuste: aumentar épocas (50→100), añadir capas densas y seleccionar variables predictivas.</div>
+                  <div class="content-text">Relación con optimización y orquestación: El resultado puede provenir de algoritmos de optimización o heurísticas y luego alimentarse al modelo. Ciclo de vida: entrenar modelo, usar en inferencia rápida, reentrenar con nuevos datos y gestionar despliegue.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=2544" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:42:24)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Pipeline, casos y alternativas técnicas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Pipeline de digitalización y ejemplos aplicados</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Etapas del pipeline: ingesta y captura; almacenamiento e integración; proceso y modelamiento; consulta y análisis; toma de decisiones y orquestación: El modelado (aprendizaje automático) se ubica en proceso y modelamiento. La orquestación gestiona ciclo de vida de modelos y reentrenamiento.</div>
+                  <div class="content-text">Ejemplos sectoriales mencionados (recursos humanos, manufactura, logística, customer churn): Similaridad conceptual entre casos; elección de ejemplos numéricos para prácticas.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=1225" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:20:25)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Alternativas a Machine Learning: algoritmos de optimización</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Problemas clásicos resolvibles por algoritmos (Flowshop Scheduling, shortest path, knapsack): Ventaja: no requieren entrenamiento y son rápidos de integrar en aplicaciones. Referencia a repositorios y comunidades (Inforbix) para código y datasets.</div>
+                  <div class="content-text">Limitaciones de algoritmos clásicos y cuándo usar ML: Algoritmos tradicionales fallan en sistemas extremadamente complejos o muy dinámicos. Métodos heurísticos y metaheurísticos ofrecen soluciones rápidas subóptimas cuando necesario.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=1362" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:22:42)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Detección de fraude: implementación práctica en Hugging Face</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Ingesta, exploración y características del dataset</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Lectura y movimientos de archivos: CSV descargado, traslado al disco de Colab y carga con pandas: Datos vienen mayormente limpios; revisar cabecera y shape para confirmar columnas.</div>
+                  <div class="content-text">Variables y estructura del dataset Credit Card Fraud: Features V1–V28 (variables numéricas), Time (segundos desde la primera transacción), Amount (monto) y Class (0/1). Dimensiones: 93.181 filas × 31 columnas; 92.987 no fraude y 213 fraudes (~0,17%).</div>
+                  <div class="content-text">Implicaciones del desbalance: Clase positiva (fraude) muy rara, lo que complica el split aleatorio y el entrenamiento. Riesgo de que el conjunto de test no contenga casos de fraude si no se maneja adecuadamente.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=3600" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:00)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Preprocesado, balanceo y entrenamiento</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Selección y limpieza de columnas: eliminar categóricas irrelevantes y variables de identificación: Opciones: codificar sectores si aportan, filtrar por sector para modelos específicos o eliminar variables con poca utilidad.</div>
+                  <div class="content-text">Split y escalado: uso típico de train_test_split (0.2) y escalado de Amount: Atención al desbalance al hacer split; emplear random_state para reproducibilidad.</div>
+                  <div class="content-text">Técnicas para desbalance: SMOTE y librerías (Imbalanced-Learn): Generación de ejemplos sintéticos de la clase minoritaria para mejorar el entrenamiento. Precaución: SMOTE introduce datos simulados; usar con criterio y validar cuidadosamente.</div>
+                  <div class="content-text">Modelos y parámetros mostrados: Keras: perceptrón multicapa para clasificación multiclase o binaria (capas densas, ReLU, softmax para multiclase). Random Forest: ejemplo práctico con 100 árboles, random_state=42 y uso de joblib para guardar modelos (modelo.pkl). Hiperparámetros típicos mencionados: epochs (30→50→100 o más), batch_size (16, 32), optimizador Adam.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=4843" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:20:43)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Evaluación, guardado de modelos y despliegue en Hugging Face Spaces</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Evaluación, métricas y guardado de modelos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Métricas relevantes: pérdida y precisión durante entrenamiento, curvas entrenamiento/validación: Para fraude, fijarse en matriz de confusión, verdaderos positivos/negativos y AUC (ROC). Preferencia por minimizar falsos negativos en detección de fraude según el contexto.</div>
+                  <div class="content-text">Persistencia y archivo de modelo: serializar con joblib o pickle (modelo.pkl) para inferencia y despliegue: Guardar predicciones y probabilidades para análisis posterior y dashboards.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=4078" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:07:58)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Despliegue en Hugging Face Spaces y creación del dashboard</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Creación de Space: New Space → nombre, SDK (Gradio/Streamlit), seleccionar hardware y visibilidad pública: Subir archivos a files: app.py, requirements.txt y modelo.pkl; commit y despliegue automático.</div>
+                  <div class="content-text">Contenido del Space: app que carga modelo.pkl y expone interfaz para ingresar features y obtener probabilidad de fraude: Ejemplo interactivo: formulario con entradas (V1–V28, Amount, Time) y botón submit que devuelve probabilidad y etiqueta.</div>
+                  <div class="content-text">Ventajas de este enfoque:: Implementación rápida y gratuita para pruebas; permite compartir enlaces y que terceros prueben el modelo. Facilita tener un dashboard interactivo sin infraestructuras complejas.</div>
+                  <div class="content-text">Alternativa Power BI/Tableau: exportar predicciones a CSV y visualizar, pero con mayor complejidad para automatización y llamadas en tiempo real</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=5123" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:25:23)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Materiales, tareas y cierre de la sesión</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Instrucciones para estudiantes y recursos entregables</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Descarga de datasets y cuadernos (Kaggle, Colab) y apertura de cuenta en Hugging Face: El profesor enviará links y el notebook pendiente de la clase anterior. Se solicita a los estudiantes ejecutar y preparar resultados para la práctica.</div>
+                  <div class="content-text">Archivos compartidos: modelos entrenados (modelo.pkl), app.py y requirements.txt para subir a Hugging Face: Recomendación: descargar modelo.pkl propio o usar el compartido para probar el Space.</div>
+                  <div class="content-text">Recomendaciones finales y validación en clase: Revisar carga de datos y ejecutar celdas del cuaderno; comprobar shapes y conteos de clase. Sugerencia de validar con tres particiones (train/validation/test) para mayor robustez y evitar overfitting.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=3171" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:52:51)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Mantenimiento predictivo: dataset y similitudes con fraude</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Dataset Predictive Maintenance: descargar y revisar columnas principales (fecha, código de dispositivo, número de fallos, métricas de sensores): Estructura típica: muchas observaciones negativas (no falla) y pocas positivas (fallo), similar al problema de fraude.</div>
+                  <div class="content-text">Preparación y uso: mismas técnicas de preprocesado, balanceo (si aplica), modelado y despliegue que en el caso de fraude: Posibles salidas: probabilidad de fallo, tiempo hasta la falla, componente probable a fallar; integración en dashboards y alertas.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=7087" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:58:07)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Ejemplo en clase: flujo práctico con Credit Card Fraud</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Demostración paso a paso</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Descarga y extracción del CSV; carga en Colab; importación de librerías (pandas, seaborn, matplotlib, scikit-learn)</div>
+                  <div class="content-text">Conteo de clases y visualización: confirmar 92.987 no fraude y 213 fraudes; gráfico de barras donde la minoría casi no se nota</div>
+                  <div class="content-text">Preprocesado aplicado en la demostración: quitar Time y Class de X, normalizar Amount, hacer split 0.2 con random_state=42</div>
+                  <div class="content-text">Después balanceo con SMOTE y comprobación de tamaños iguales para ambas clases tras re-muestreo</div>
+                  <div class="content-text">Entrenamiento y guardado: entrenar Random Forest, fit, y guardar modelo.pkl; alternativa de entrenar redes Keras con softmax para multiclase</div>
+                  <div class="content-text">Resultados rápidos y tareas: observar curvas de pérdida/precisión; aumentar épocas o capas como tarea para mejorar resultados</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=4306" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:11:46)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Creación de archivos de despliegue y uso de ChatGPT para acelerar</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Archivos necesarios para el Space: modelo.pkl, app.py y requirements.txt</div>
+                  <div class="content-text">El profesor comparte ejemplos preparados para acelerar la práctica</div>
+                  <div class="content-text">Uso de ChatGPT para generar plantillas: pedir código para app.py, requirements.txt o frontend para Hugging Face y ajustar según necesidades</div>
+                  <div class="content-text">Subida a Space y ejecución: upload files → commit → el espacio instala dependencias y ejecuta app.py automáticamente; verificar status "running"</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=5445" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:30:45)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">Mantenimiento predictivo: ingesta, balanceo, entrenamiento y guardado del dataset</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Ingesta y características del dataset</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Carga del cuaderno y exploración inicial (pandas, seaborn): Dataset: ~124.000 filas y 12 columnas; 9 métricas por sensor; 106 eventos de fallo registrados. Observación: las máquinas generan más datos que humanos y las fallas son muy escasas, por lo que el dataset está fuertemente desbalanceado.</div>
+                  <div class="content-text">Preparado inicial: separar features y target (failure), escalar variables y preparar X e y para entrenamiento: Después del split aparecen tamaños como 87.145 y 37.349 (ejemplo de particionado) lo que evidencia el desbalance.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=7200" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:00)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Balanceo, entrenamiento y guardado</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Aplicación de SMOTE para balancear la clase minoritaria: SMOTE crea instancias sintéticas usando KNN en la vecindad de la clase minoritaria; más sofisticado que duplicar aleatoriamente. Precauciones: sensibilidad a la métrica de distancia y a la dimensionalidad; es preferible a duplicado aleatorio por menor riesgo de overfitting.</div>
+                  <div class="content-text">Entrenamiento con Random Forest y serialización del modelo: Guardado con joblib/pickle a maintenance.rfmodel.pkl para despliegue posterior. Tiempo de entrenamiento y diferencias entre CPU/GPU: GPUs aceleran trabajos más complejos pero en casos sencillos de mantenimiento predictivo la diferencia no siempre es notable.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=7364" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:02:44)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Despliegue en Hugging Face, flujo IoT y buenas prácticas finales</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Despliegue en Hugging Face Spaces y flujo práctico IoT</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Creación de un Space (Gradio, CPU público) y subida de archivos (pkl, app.py, requirements.txt): Commit y despliegue automático; el espacio carga el modelo y expone interfaz interactiva similar al caso de fraude. Se comparten PKL generados por el profesor para quienes quieran saltar el entrenamiento.</div>
+                  <div class="content-text">Integración con IoT y alternativas locales: Opciones: consultas on-demand al Space desde el navegador o integrar con MQTT para publicaciones periódicas (lecturas cada 2 horas). Arquitectura local barata: usar un ESP32 para lecturas de sensores, publicar en MQTT y procesar desde una API/servicio local que consulte el modelo para inferencia. Ventajas: bajo costo, almacenamiento local de históricos en CSV para futuros reentrenamientos, no depender de servicios cloud de pago.</div>
+                  <div class="content-text">Ejemplo de flujo automático: sensores → MQTT → servicio que lee publicaciones → inferencia con modelo cargado → dashboard/alerta en móvil o servidor local</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=7399" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:03:19)</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Buenas prácticas y sugerencias para la práctica final</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recomienda buscar datasets numéricos en Kaggle y reproducir pipeline: limpieza, escalado, SMOTE, Random Forest, guardar PKL y publicar Space: Priorizar datasets con predominio numérico para facilitar preprocesado y prácticas.</div>
+                  <div class="content-text">Uso de ChatGPT para acelerar plantillas de código y app.py; eventualmente depurar en VS Code y publicar en Spaces: Propuesta: traer un desarrollo el martes para revisión y comentarios finales.</div>
+                  <a href="https://www.youtube.com/watch?v=PBMB8LX1xUs&start=7800" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:10:00)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Conclusiones prácticas y recomendaciones</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Principales aprendizajes prácticos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Con herramientas gratuitas (Colab, Kaggle, Hugging Face) se puede implementar un pipeline completo en poco tiempo</div>
+                  <div class="content-text">Desde ingestión hasta dashboard interactivo y despliegue ligero sin infraestructura costosa</div>
+                  <div class="content-text">Importancia del preprocesado, manejo de desbalance y validación para obtener modelos útiles en producción</div>
+                </div>
+              </div>
+            </div>
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Buenas prácticas sugeridas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Priorizar modelos reproducibles y guardados (modelo.pkl) para facilitar deployment y pruebas</div>
+                  <div class="content-text">Usar joblib/pickle, incluir requirements.txt y una app mínima (app.py) para exponer el servicio</div>
+                  <div class="content-text">Elegir la visualización según el caso: Hugging Face/Gradio para prototipos interactivos; Power BI/Tableau para informes, con la salvedad de mayor complejidad para automatizar</div>
+                  <div class="content-text">Documentar decisiones (features usadas, tratamiento de categóricas, balanceo) y dejar tareas claras para mejorar el modelo tras la clase</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">

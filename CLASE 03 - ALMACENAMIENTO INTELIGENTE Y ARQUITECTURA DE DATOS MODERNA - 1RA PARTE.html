@@ -756,7 +756,557 @@
 
     <div class="header-spacer"></div>
 
-    <div class="container"></div>
+    <div class="container">
+      <div class="mind-map animacion-contenido" id="mindMap">
+        <div class="section" data-section="1">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">1</span>
+              <span class="section-title">Apertura y logística</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.1</span>
+                  <span class="subsection-title">Bienvenida y organización de la sesión</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Inicio de la clase con presentación del profesor y asesora académica: Indicaciones para preguntas: levantar la mano o usar el chat. Aclaración de horarios: break a las 21:00 y fin a las 22:00.</div>
+                  <div class="content-text">Objetivo de interacción inicial entre estudiantes: Pedir a quienes no se presentaron en la sesión anterior que se introduzcan. Preguntas guiadas sobre intereses y aplicación práctica del curso.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=221" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:03:41)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">1.2</span>
+                  <span class="subsection-title">Plan de la clase y herramientas a usar</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Resumen del contenido práctico y ejercicios finales: Ejercicio con Orange para visualización y minería de datos. Uso de Python en Colab y librería pandas para manipulación de datos.</div>
+                  <div class="content-text">Recomendaciones de instalación y configuración: Preferencia por versión portable de Orange por facilidad de uso. Instrucciones para abrir Colab y preparar cuadernos en Drive.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=324" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:05:24)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="2">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">2</span>
+              <span class="section-title">Conceptos fundamentales y alcance del curso</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.1</span>
+                  <span class="subsection-title">Objetivo y contenidos principales</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Tema central: estrategias avanzadas de recolección y captura de datos: Cubrir teoría de recolección, web scraping e IoT. Enfoque práctico en Excel, SQL, Web Scraping y MQTT para IoT.</div>
+                  <div class="content-text">Relación entre Big Data, Data Analytics y ciencia de datos: Big Data como componente técnico/infrastructural dentro de Data Analytics. Ciencia de datos como disciplina que integra cómputo, estadística y matemáticas aplicadas.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=410" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:06:50)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">2.2</span>
+                  <span class="subsection-title">Elección de herramientas y justificación</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de Python, Colab y pandas como herramientas principales: Pandas elegido por flexibilidad, amplia comunidad y capacidades de análisis. Colab favorecido por no requerir instalación y ser accesible desde navegador.</div>
+                  <div class="content-text">Ventajas del ecosistema y apoyo con IA: Reuso de soluciones existentes en internet y ayuda de Gemini/ChatGPT/Copilot para programar. Recomendación de buenas prácticas de programación: comentar código, evitar mayúsculas y espacios en nombres de columnas.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=600" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:10:00)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="3">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">3</span>
+              <span class="section-title">Recolección de datos: principios y métodos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.1</span>
+                  <span class="subsection-title">Principios de la disciplina de datos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Principio de calidad: datos fiables para conclusiones acertadas: Importancia de filtrar y limpiar datos corruptos. Técnicas para rellenar huecos evitando corrupción de la información.</div>
+                  <div class="content-text">Principio de inercia: los datos adquieren valor al activarse: No recopilar datos sin propósito para la toma de decisiones.</div>
+                  <div class="content-text">Principio de contexto: significado según origen y uso: Conocer si los datos son comerciales, técnicos, de mantenimiento u operativos.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=1661" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:27:41)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">3.2</span>
+                  <span class="subsection-title">Métodos y fuentes de recolección</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Recolección manual y tradicional: Encuestas y bases de datos tradicionales como punto de partida histórico.</div>
+                  <div class="content-text">APIs y acceso programático a aplicaciones: APIs como protocolo que facilita extracción automatizada de datos. Dependencia de que el proveedor ofrece las APIs y documentación.</div>
+                  <div class="content-text">OPC y herramientas industriales: OPC como protocolo cliente-servidor usado en PLCs y software industrial. Ejemplo: uso de KepServer para integrar tópicos y centralizar datos desde PLCs. Posibilidad de crear servidores OPC con Python o usar clientes en Excel.</div>
+                  <div class="content-text">IoT y sensores: IoT: envío automático de datos de sensores a bases de datos conectadas a Internet. Aplicaciones industriales: PLCs en red, ERP/SAP y supervisión remota. Riesgos de seguridad al exponer dispositivos industriales a Internet.</div>
+                  <div class="content-text">Logs y registro de uso: Recolección de logs de aplicaciones, apps y sitios web para análisis. Requiere acceso a registros y mayor programación para extracción automatizada.</div>
+                  <div class="content-text">MQTT para sensores IoT: Protocolo ligero recomendado para comunicación M2M en entornos IoT. Modelo publicador-suscriptor, brokers públicos y limitaciones de cuentas gratuitas.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=2301" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:38:21)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="4">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">4</span>
+              <span class="section-title">Recursos, prácticas y ejemplos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.1</span>
+                  <span class="subsection-title">Datasets y plataformas públicas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Kaggle como repositorio y comunidad: Ofrece datasets, notebooks y competiciones para entrenar modelos. Uso académico para practicar modelado predictivo (ejemplo: predicción de precios de casas).</div>
+                  <div class="content-text">Statista y AdWordingData como fuentes alternativas: Statista para estadísticas y visualizaciones descargables. APIs disponibles para algunos proveedores que facilitan extracción programática.</div>
+                  <div class="content-text">Ejemplos de datasets útiles: Conjuntos sobre CO2, emisiones históricas, Spotify, IMDB y otros para prácticas de análisis. Visualizaciones integradas y posibilidad de descarga CSV/JSON para uso con pandas.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=2953" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:49:13)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">4.2</span>
+                  <span class="subsection-title">Primeros ejercicios prácticos con pandas y Colab</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Introducción a pandas y su rol en Data Analytics: Librería open source para manipulación, preparación y modelado de datos. Adecuada para volúmenes no excesivamente masivos donde no se requiere infraestructura adicional.</div>
+                  <div class="content-text">Uso básico de Colab y configuración inicial: Crear cuaderno en Drive, gestionar sesiones y ejecutar celdas de código. Importar bibliotecas: ejemplo import pandas as pd y uso de from google.colab import files.</div>
+                  <div class="content-text">Flujo práctico para empezar a leer datasets: Cargar archivos desde Colab usando files.upload y elegir archivos con Choose Files. Leer CSV/JSON y visualizar encabezados con pandas para inspeccionar fecha, hora, temperatura u otras columnas. Guardar cuadernos y nombrar celdas/archivos para uso posterior.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=3535" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(00:58:55)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="5">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">5</span>
+              <span class="section-title">Trabajo práctico en Colab: Excel y SQL desde Python</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.1</span>
+                  <span class="subsection-title">Importar y cargar archivos Excel en Colab</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de files.upload para subir Excel al entorno de Colab: Seleccionar Choose Files y abrir el archivo (ejemplo: datosensor minero) para cargarlo directamente. Visualizar encabezados con pandas y continuar con limpieza y selección de columnas.</div>
+                  <div class="content-text">Recomendaciones para la práctica: Pegar código línea por línea y ejecutar por partes para facilitar debug. Guardar el cuaderno con nombre descriptivo como cargar_Excel para usarlo después.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=3601" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:00:01)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">5.2</span>
+                  <span class="subsection-title">Crear y consultar bases SQL desde Python</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Uso de SQLAlchemy para crear motores y bases de datos en memoria desde Python: Instalar librería sqlalchemy, importar pandas y crear engine con sqlite:///:memory: o similar. Transformar estructuras de datos (lista/array) a DataFrame y volcar a SQL con df.to_sql.</div>
+                  <div class="content-text">Ejecución de queries desde pandas: Recuperar resultados con pandas.read_sql_query y mostrar DataFrame resultante. Buenas prácticas: comentar código, estructura clara y nombres sin espacios para compatibilidad.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=4422" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:13:42)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="6">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">6</span>
+              <span class="section-title">Recursos finales y recomendaciones prácticas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.1</span>
+                  <span class="subsection-title">Herramientas y plataformas recomendadas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Plataformas para bases de datos y despliegue: Supabase, Railway y similares para PostgreSQL y pruebas gratuitas de proyectos. Recomendación de probar proyectos pequeños en estas plataformas antes de escalar.</div>
+                  <div class="content-text">Soporte de IA y documentación: Usar Gemini o asistentes para explicar código, generar scripts de creación de tablas y consultas SQL. Traductores y ejemplos en inglés disponibles si es necesario.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=5169" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:26:09)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">6.2</span>
+                  <span class="subsection-title">Tareas y sugerencias para los alumnos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Actividades propuestas: Importar un Excel propio, explorar selección de columnas y filas, operaciones básicas y limpieza con pandas. Crear una tabla de ejemplo, volcarla a SQL desde Python y recuperar queries con pandas. Practicar web scraping con pandas.read_html y experimentar con BeautifulSoup. Probar una conexión MQTT simple desde la web cliente, publicar y suscribirse a tópicos.</div>
+                  <div class="content-text">Buenas prácticas: Ejecutar código paso a paso, comentar y nombrar archivos de forma descriptiva. Guardar cuadernos y datasets para reutilizarlos en ejercicios siguientes.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=4358" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:12:38)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="7">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">7</span>
+              <span class="section-title">Integración y flujo: desde sensor hasta análisis</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.1</span>
+                  <span class="subsection-title">Pipeline sugerido y demostración final</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Flujo completo propuesto: Sensor publica por MQTT -> Broker recibe mensajes -> Servicio (Supabase, PostgreSQL) almacena datos -> Python/pandas consume para análisis y visualización -> Orange o herramientas de BI para minería y modelado.</div>
+                  <div class="content-text">Ejemplo aplicado al curso: Proyecto propuesto: sensor de temperatura que publica a MQTT, datos almacenados en Supabase y consultados desde web o Colab para análisis.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=5274" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:27:54)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">7.2</span>
+                  <span class="subsection-title">Ejercicio con base de datos simulada y Orange</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Envío de archivo SQL con datos de planta didáctica (hasdbc001.sql): Base simulada de una planta de llenado y envasado con sensores, estaciones y medidas de masa.</div>
+                  <div class="content-text">Conversión y uso en Orange: Orange no extrae SQL directamente; convertir SQL a CSV (herramientas como Rebase Data) y obtener múltiples archivos (ej. 19 tablas). Importar CSV en Orange (File -> CSV file import), analizar tabla mass_table con columnas como mass_id, estación, masa registrada y comparar con especificación (15 g, 30 g, 45 g).</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=6792" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:53:12)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="8">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">8</span>
+              <span class="section-title">Web scraping y extracción de tablas</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.1</span>
+                  <span class="subsection-title">Captura de tablas públicas con pandas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">pandas.read_html para extraer tablas de una URL directamente a DataFrames: Elegir índice de tabla (0,1,2...) cuando la página tiene varias tablas. Ejemplo: extraer tabla de Wikipedia sobre producción de cobre y visualizar países y toneladas.</div>
+                  <div class="content-text">Aplicaciones prácticas: Automatizar extracción de estados financieros públicos (SBS), proyectos estatales o tablas de interés para análisis. Usos periodísticos y académicos: recolección automática para investigaciones.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=5490" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:31:30)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">8.2</span>
+                  <span class="subsection-title">Herramientas adicionales para scraping</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">BeautifulSoup y requests como alternativas para parseo avanzado: BeautifulSoup potente para manejo fino de HTML; requests para obtener el contenido HTTP. Recomendación de experimentar con ambas según complejidad de la página.</div>
+                  <div class="content-text">Buenas prácticas y limitaciones legales: Verificar términos de uso y respetar límites del sitio; preferir APIs si están disponibles.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=5841" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:37:21)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="9">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">9</span>
+              <span class="section-title">IoT práctico: MQTT y brokers públicos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.1</span>
+                  <span class="subsection-title">Uso de brokers y demostración práctica</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Concepto y propósito de MQTT: Mensajería ligera para telemetría, modelo publicador-suscriptor, uso extendido en IoT. Brokers públicos (ejemplo: HiveMQ, broker.hive.com o similares) y clientes WebSocket para pruebas.</div>
+                  <div class="content-text">Ejemplo interactivo con cliente web: Conectar a host y puerto (ejemplo puerto 884), crear ClientID y tópicos; publicar mensajes (ej. Temperatura 22) y suscribirse para recibirlos. Limitaciones de cuentas gratuitas: número de conexiones y tráfico (p. ej. 100 conexiones diarias y ~10 GB/mes en ejemplos).</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=6040" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:40:40)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">9.2</span>
+                  <span class="subsection-title">Hardware, integración y escalabilidad</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Arduino y sensores como dispositivos emisores: Arduino barato y accesible, librerías MQTT disponibles, conexión por Ethernet o Wi‑Fi para publicar telemetría. Ejemplos de uso: sensores de temperatura que publican a un broker y desencadenan acciones remotas.</div>
+                  <div class="content-text">Escalado y almacenamiento: Integración con servicios como Supabase o Railway (PostgreSQL) para almacenar datos publicados. Límites de planes gratuitos y consideraciones para Big Data: uso de arquitecturas y publicación en servicios dedicados cuando crece el volumen.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=6090" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(01:41:30)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="10">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">10</span>
+              <span class="section-title">Ejercicio práctico en Orange: gestión y procesamiento de datos en orange</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.1</span>
+                  <span class="subsection-title">Preparación y carga de datos en Orange</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Importar CSV usando el bloque CSV File Import: Arrastrar y configurar el bloque adecuado para cargar archivos como mass_table. Conectar un Data Table para visualizar los datos cargados y confirmar columnas y registros.</div>
+                  <div class="content-text">Problemas comunes al abrir archivos: Verificar que se usa el bloque correcto y que el archivo fue seleccionado en Data Sample. Abrir Data Table tras la importación para inspeccionar los campos disponibles.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=7200" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:00)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">10.2</span>
+                  <span class="subsection-title">Transformación y filtrado de columnas y filas</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Selección y exclusión de columnas: Mantener solo columnas relevantes como Estación y Masa, ignorando masa_id o producto cuando no son necesarias. Usar bloque de transformación para mostrar únicamente las columnas seleccionadas.</div>
+                  <div class="content-text">Filtrado por filas y condiciones: Aplicar Select Rows para filtrar por estació n (por ejemplo Estación = 2) y reducir el conjunto a registros relevantes. Añadir múltiples condiciones si se requiere y combinar bloques para refinar la selección.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=7208" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:00:08)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="11">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">11</span>
+              <span class="section-title">Análisis visual y directrices de uso de orange</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.1</span>
+                  <span class="subsection-title">Visualización: distribuciones, scatter y boxplots</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Generar distribuciones y entender agrupaciones: Visualizar la distribución de la masa para identificar modos alrededor de 15 g, 30 g y 45 g. Filtrar por producto específico (ej. 45 g) antes de estudiar la distribución para obtener información útil.</div>
+                  <div class="content-text">Interpretación de sesgos y métricas: Identificar sesgo de la distribución (por ejemplo sesgo a la izquierda) que puede indicar necesidad de recalibrado de balanzas o sensores. Usar boxplot para ver media, mediana, desviación estándar, mínimo y máximo.</div>
+                  <div class="content-text">Scatter plots y relaciones entre variables: Construir scatter entre campo masa y otras variables (estación, producto) para explorar correlaciones. Reconocer cuándo la relación no aporta valor y probar distintas combinaciones de ejes.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=7570" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:06:10)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">11.2</span>
+                  <span class="subsection-title">Alcance y recomendaciones sobre uso de Orange</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Limitaciones y ventajas de Orange: Orange es útil para aprender recopilación y transformación sin programar; limitado en flexibilidad para producción. Recomendado para prototipos rápidos, exposiciones y enseñanza de conceptos básicos.</div>
+                  <div class="content-text">Sugerencias para profundizar: Usar Orange para ejercicios iniciales y luego pasar a Python/Colab para análisis y modelado más avanzados. Consultar tutoriales y videos para aprender modelos (árboles, regresiones, clustering) después de dominar la recolección.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=7805" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:10:05)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" data-section="12">
+          <div class="section-header" onclick="toggleSection(this)">
+            <div style="display: flex; align-items: center">
+              <span class="section-number">12</span>
+              <span class="section-title">Cierre y próximos pasos</span>
+            </div>
+            <span class="toggle-icon">▼</span>
+          </div>
+          <div class="section-content">
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.1</span>
+                  <span class="subsection-title">Extensión de sesiones y contenido futuro</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Solicitud de profundizar en recolección de datos: Propuesta de extender una sesión adicional para APIs, web scraping y MQTT según interés de los alumnos. Plan original: sesiones sobre adquisición, almacenamiento en la nube y análisis estratégico; se moduló para añadir más recolección.</div>
+                  <div class="content-text">Confirmación y planificación: Acordado profundizar recolección el jueves y terminar con los demás temas la semana siguiente.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=7933" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:12:13)</span></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="subsection">
+              <div class="subsection-header" onclick="toggleSubsection(this)">
+                <div style="display: flex; align-items: center">
+                  <span class="subsection-number">12.2</span>
+                  <span class="subsection-title">Despedida y recursos compartidos</span>
+                </div>
+                <span class="toggle-icon">▼</span>
+              </div>
+              <div class="subsection-content">
+                <div class="content-item">
+                  <div class="content-text">Envío de grabación y formulario de asistencia: Recordatorio de que la grabación se compartirá y de completar el formulario de asistencia.</div>
+                  <div class="content-text">Canales de soporte y cierre: Información de contacto en pantalla para dudas sobre cursos o la plataforma. Agradecimientos finales y despedida de la sesión.</div>
+                  <a href="https://www.youtube.com/watch?v=kLuyI1Le0eU&start=8037" class="youtube-link" target="_blank">Ver en YouTube <span class="timestamp">(02:13:57)</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="footer">
       <a href="https://www.edumin.pe/" target="_blank">
